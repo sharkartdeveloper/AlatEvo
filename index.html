@@ -135,6 +135,67 @@ body{background-size:cover;background-position:center;background-attachment:fixe
 #abody{display:grid;gap:14px}#acode{min-height:120px;font:12px monospace}#abody .opt{margin:0}
 .blogger-hidden{display:none}
 @media(max-width:480px){.ctabs{gap:8px}.ctabs button{padding:9px 12px}#mgrid{grid-template-columns:repeat(2,1fr)}#sbody{padding:14px 12px 28px}}
+
+@keyframes naik{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.top,#notice{animation:naik .4s ease both}
+.tiles button{animation:naik .4s ease backwards;transition:transform .18s ease,box-shadow .18s ease,border-color .18s}
+.tiles button:nth-child(2){animation-delay:.05s}.tiles button:nth-child(3){animation-delay:.1s}.tiles button:nth-child(4){animation-delay:.15s}.tiles button:nth-child(5){animation-delay:.2s}.tiles button:nth-child(n+6){animation-delay:.25s}
+.tiles button:hover{transform:translateY(-4px);box-shadow:0 8px 18px rgba(0,0,0,.12)}
+.btn,.ctabs button,.sub button,.sel button,#mgrid button,#sclose{transition:transform .15s ease,background-color .2s,border-color .2s,filter .2s}
+.btn:hover,.ctabs button:hover,.sel button:hover,#mgrid button:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn:active,.ctabs button:active,.sub button:active,.sel button:active,.tiles button:active,#mgrid button:active,#sclose:active{transform:scale(.95)}
+#panel section.on,#kal:not([hidden]),#math:not([hidden]),#uconv:not([hidden]),#imt:not([hidden]),#mform>*,#konv .body>*,.pv>div{animation:naik .28s ease backwards}
+#panel{transition:transform .35s cubic-bezier(.22,1,.36,1)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+#curlist{list-style:none;padding:0;margin:8px 0 0;max-height:320px;overflow:auto}#curlist li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid var(--ln)}#curlist li>span:last-child{white-space:nowrap}
+#allcur{margin-top:16px}#curq{width:100%}
+#pad{display:block;width:100%;height:auto;background:#fff;border:2px dashed var(--ln);border-radius:12px;touch-action:none;cursor:crosshair;margin-top:6px}
+.padbar{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:6px}.opt .padbar label{display:flex;align-items:center;gap:6px}.opt .padbar select,.opt .padbar input{width:auto}
+.pv{margin-top:8px}.pv canvas,.pv img,.pv video{display:block;max-width:100%;height:auto;margin:0 auto 10px;border:1px solid var(--ln);border-radius:8px;background:#fff}.pv audio{width:100%}
+.pvf{width:100%;height:60vh;border:1px solid var(--ln);border-radius:8px;background:#fff}
+.pvt{max-height:60vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);border:1px solid var(--ln);border-radius:8px;padding:12px;font:12px/1.5 ui-monospace,Consolas,monospace}
+
+.g button{aspect-ratio:auto;min-height:74px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:14px 1px 4px;line-height:1.1;overflow:hidden}
+.g .dm{font-size:26px;font-weight:700}.g .jw{font-size:10px;opacity:.75;white-space:nowrap;text-align:center}
+.g .hj{position:absolute;top:2px;right:5px;font-size:13px;opacity:.8;font-family:"Noto Naskh Arabic","Amiri",serif}
+.g button.n::after{bottom:auto;top:6px;left:8px}
+#csub{font-size:13px;margin:-4px 0 8px}
+#cother{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0 0 10px;font-size:13px}#cother dt{color:var(--mut)}#cother dd{margin:0}
+@media(max-width:480px){.g{gap:2px}#cal .card{padding:8px}.g button{min-height:60px;border-radius:7px}.g .dm{font-size:20px}.g .jw{font-size:8px;white-space:normal}.g .hj{font-size:11px;right:3px}.g button.n::after{left:4px;top:4px}}
+.pgset{border:1px solid var(--ln);border-radius:10px;padding:10px 12px;margin:12px 0}.pgset summary{font-weight:600;cursor:pointer}
+.pggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:10px 0 6px}.pggrid label{display:grid;gap:4px;font-weight:600}.pggrid select,.pggrid input{width:100%}
+.opt label.chk{display:flex;align-items:center;gap:8px;font-weight:400}.opt label.chk input{width:auto}
+.rdp{position:relative;margin-bottom:10px;touch-action:none;cursor:crosshair;max-width:720px}.rdp canvas{display:block;width:100%;height:auto;border:1px solid var(--ln)}.rdp span{position:absolute;background:#000;cursor:pointer}
+
+.wide{width:100%;margin-bottom:10px}
+.list{display:grid;gap:8px}.list.grid{grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.item{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;font:inherit;background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:12px;padding:10px 12px;cursor:pointer;min-width:0;overflow-wrap:anywhere;transition:transform .15s ease,border-color .2s}
+.item:hover{transform:translateY(-2px);border-color:var(--ac)}
+.bk{display:flex;gap:10px;align-items:center}.bk .item{flex:1}
+.pager{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;margin:10px 0}.pager input{width:80px}
+.page{white-space:pre-wrap;overflow-wrap:anywhere;font:17px/1.8 Georgia,serif;max-width:70ch;margin:0 auto}
+.ayat{border-bottom:1px solid var(--ln);padding:12px 0}.ayat p{margin:8px 0}.ayat .foot{display:block;white-space:pre-line}
+.arab{font:30px/2.2 "Amiri","Noto Naskh Arabic","Scheherazade New",serif;text-align:right}
+#bout{line-height:1.8}
+
+.how{margin:10px 0;border:1px solid var(--ac);border-radius:10px;padding:8px 12px;text-align:left;font-size:14px;line-height:1.7}.how summary{cursor:pointer;font-weight:600}.how ol{margin:8px 0 0;padding-left:22px;overflow-wrap:anywhere}.how li{margin-bottom:4px}
+.hh{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}.hh h3{margin:0}
+#whour{display:flex;gap:8px;overflow-x:auto;padding:8px 0 10px;margin-bottom:8px}
+#whour div{flex:0 0 76px;display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--bg);border-radius:10px;padding:8px 4px}#whour span{font-size:24px}#whour small{color:var(--mut);font-size:11px;white-space:nowrap}
+
+.btn:disabled{opacity:.45;cursor:default}
+.opt.mopt{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;align-items:end}.mopt .pggrid{display:contents}
+#ur{font-size:22px;font-weight:700;overflow-wrap:anywhere}
+.kv{list-style:none;padding:0;margin:10px 0;max-height:420px;overflow:auto}.kv li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid var(--ln)}
+
+#mgrid{display:flex!important;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+#mgrid button{font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--ln);border-radius:999px;padding:8px 14px;background:var(--card,#fff);color:var(--ink);width:auto;display:inline-block}
+#mgrid button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+#panel button[data-e]::before{content:attr(data-e) " "}
+#docutil>section{display:block;padding:0;margin:0}#docutil>section[hidden]{display:none}#docutil>section>h2{display:none}
+#dtabs{margin-bottom:12px;flex-wrap:wrap}
+
+button.lk{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:10px 16px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;margin:4px 6px 4px 0}
 </style>
 </head>
 <body>
@@ -145,7 +206,7 @@ body{background-size:cover;background-position:center;background-attachment:fixe
 <footer><span id='fauth'>SharkArt.evo</span> · <span id='fname'>Alat Evo</span> · <span id='ver'></span></footer>
 </main>
 <div id='sheet' role='dialog' aria-modal='true' inert=''><div id='panel'>
-<div id='grab'><i></i><button id='sclose' type='button'>⌄ Geser ke bawah untuk menutup</button></div>
+<div id='grab'><i></i><button id='sclose' type='button'>Geser ke bawah untuk menutup</button></div>
 <div id='sbody'>
 <section id='calc'>
  <h2>Kalkulator</h2>
@@ -157,8 +218,8 @@ body{background-size:cover;background-position:center;background-attachment:fixe
  <div id='uconv' class='card' hidden='hidden'><h3 id='uct'>Konversi satuan</h3><div class='opt'>
   <label id='cvcl'>Kategori<select id='cvc'></select></label>
   <div class='cvr'><label>Dari<input id='cva' inputmode='decimal' value='1'><select id='cvf'></select></label><button class='btn' id='cvs' aria-label='Tukar'>⇄</button><label>Ke<input id='cvr' readonly='readonly'><select id='cvt'></select></label></div>
-  <small id='cvn' class='mut'></small></div></div>
-<div id='math' hidden='hidden'><button id='mdd' type='button'></button><div id='mgrid'></div><div id='mform' class='card'></div></div>
+  <small id='cvn' class='mut'></small><ul id='uall' class='kv'></ul><div id='allcur' hidden='hidden'><h3 id='curh'>Nilai di semua mata uang</h3><input id='curq' placeholder='Cari mata uang, mis. yen atau USD' aria-label='Cari mata uang'/><ul id='curlist'></ul></div></div></div>
+<div id='math' hidden='hidden'><div id='mgrid'></div><div id='mform' class='card'></div></div>
  <div id='imt' class='card' hidden='hidden'><h3>Indeks Massa Tubuh</h3><div class='opt'><label>Berat badan (kg)<input id='iw' inputmode='decimal'></label><label>Tinggi badan (cm)<input id='ih' inputmode='decimal'></label></div><div id='ires' role='status'>Isi berat dan tinggi badan.</div><small class='mut'>Untuk orang dewasa. Bukan diagnosis medis.</small></div>
 </section>
 
@@ -167,10 +228,10 @@ body{background-size:cover;background-position:center;background-attachment:fixe
  <div class='cal'>
   <div class='card'>
    <div class='ch'><button id='cp' aria-label='Bulan sebelumnya'>‹</button><h3 id='ct'></h3><button id='cn' aria-label='Bulan berikutnya'>›</button><button id='cto'>Hari ini</button></div>
-   <div id='cg' class='g'></div><ul id='mlist'></ul><small id='cnote' class='mut'></small>
+   <div id='csub' class='mut'></div><div id='cg' class='g'></div><ul id='mlist'></ul><small id='cnote' class='mut'></small>
   </div>
   <div>
-   <div class='card'><h3 id='cd'></h3><div id='chol' class='mut'></div><textarea id='note' placeholder='Tulis catatan untuk tanggal ini'></textarea></div>
+   <div class='card'><h3 id='cd'></h3><div id='chol' class='mut'></div><dl id='cother'></dl><textarea id='note' placeholder='Tulis catatan untuk tanggal ini'></textarea></div>
    <div class='card' style='margin-top:16px'><h3>Selisih tanggal</h3>
     <div class='opt'><input type='date' id='d1'><input type='date' id='d2'></div><div id='dres' class='mut'>Pilih dua tanggal.</div></div>
   </div>
@@ -189,6 +250,13 @@ body{background-size:cover;background-position:center;background-attachment:fixe
  <div class='card' id='wout'>Memuat cuaca…</div>
 </section>
 
+<section id='view'><h2>Pelihat Dokumen</h2><div class='card'><label class='drop'><input type='file' id='vf'/><span>Seret file apa saja ke sini atau klik untuk memilih. File tidak diunggah ke mana pun.</span></label><p id='vinfo' class='mut'></p><a id='vdl' class='lk' hidden='hidden'>Unduh file</a><div id='vout'></div></div></section>
+<section id='lib'><h2>Perpustakaan</h2><div class='sub' id='ltabs'></div><div class='card' id='lbody'></div></section>
+<section id='sdata'><h2>Spreadsheet &amp; Data</h2><div class='card body'></div></section>
+<section id='doctext'><h2>Dokumen ke Teks/HTML</h2><div class='card body'></div></section>
+<section id='epub'><h2>Ebook (EPUB)</h2><div class='card body'></div></section>
+<section id='zone'><h2>Konversi Zona Waktu</h2><div class='card'><div class='pggrid'><label>Tanggal dan jam<input type='datetime-local' id='zt'/></label><label>Zona asal<select id='zf'></select></label></div><button type='button' class='lk' id='znow'>Pakai waktu sekarang</button><ul id='zlist' class='kv'></ul><div class='pggrid'><label>Tambah zona lain<select id='zadd'></select></label></div><button type='button' class='btn' id='zbtn'>Tambahkan</button></div></section>
+<section id='docutil'><h2>Dokumen &amp; Utilitas</h2><div class='ctabs' id='dtabs'></div></section>
 <section id='sup'>
  <h2>Informasi Kami</h2>
  <div class='card sq'><p id='about'></p><p id='contact'></p>
@@ -207,11 +275,12 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 const SITE={}; /* GANTI baris ini dengan kode dari panel Admin agar berlaku untuk semua pengunjung */
 const DEF={name:'Alat Evo',author:'SharkArt.evo',accent:'#7c3aed',bg:'',notice:'',
  about:'Alat Evo adalah kumpulan alat gratis: kalkulator, kalender, konversi file, dan cuaca. Dikembangkan oleh SharkArt.evo. Dukung pengembangan berikutnya lewat QRIS di bawah ini.',
- contact:'',qris:'',events:'',links:'',pin:'',offMath:[],offTabs:[],
- menus:[{id:'calc',icon:'🧮',label:'Kalkulator',on:true},{id:'cal',icon:'📅',label:'Kalender',on:true},{id:'konv',icon:'🔄',label:'Konversi',on:true},{id:'wx',icon:'⛅',label:'Cuaca',on:true},{id:'sup',icon:'ℹ️',label:'Informasi Kami',on:true}]};
+ contact:'',qris:'',books:'',hoff:'0',events:'',links:'',pin:'',offMath:[],offTabs:[],
+ menus:[{id:'calc',icon:'🧮',label:'Kalkulator',on:true},{id:'cal',icon:'📅',label:'Kalender',on:true},{id:'konv',icon:'🔄',label:'Konversi',on:true},{id:'wx',icon:'⛅',label:'Cuaca',on:true},{id:'docutil',icon:'🗂️',label:'Dokumen & Utilitas',on:true},{id:'lib',icon:'📚',label:'Perpustakaan',on:true},{id:'sup',icon:'ℹ️',label:'Informasi Kami',on:true}]};
 const clean=o=>{const c=JSON.parse(JSON.stringify(DEF));if(!o||typeof o!='object')return c;
  for(const k in DEF){if(k=='menus')continue;if(Array.isArray(DEF[k])){if(Array.isArray(o[k]))c[k]=o[k].map(String)}else if(typeof o[k]=='string')c[k]=o[k]}
  if(Array.isArray(o.menus)){const m=[];o.menus.forEach(x=>{const d=c.menus.find(y=>y.id===(x&&x.id));if(d&&!m.includes(d)){m.push(Object.assign(d,{icon:String(x.icon||d.icon),label:String(x.label||d.label),on:x.on!==false}))}});c.menus=m.concat(c.menus.filter(y=>!m.includes(y)))}
+ c.menus.sort((a,b)=>(a.id=='sup')-(b.id=='sup'));
  return c};
 let CFG=clean(SITE);
 try{const s=ls.get('alatEvoCfg');if(s)CFG=clean(JSON.parse(s))}catch(e){}
@@ -262,6 +331,7 @@ $('#keys').innerHTML=KEYS.map(k=>`<button class="${k[2]||''}" data-v="${esc(k[1]
 $('#keys').onclick=e=>{const b=e.target.closest('button');if(b)b.dataset.v[0]=='@'?act(b.dataset.v):add(b.dataset.v)};
 const run=()=>calc(ex.replace(/Ans/g,'('+ans+')'),deg);
 function draw(){
+  noHow($('#rs'));
   $('#ex').textContent=ex||'0';
   let p='';
   if(ex&&!done){try{p=fmt(run())}catch(e){}}
@@ -280,7 +350,7 @@ function act(a){
   else if(a=='@eq'){
     if(!ex)return;
     try{
-      const s=fmt(run());
+      const s=fmt(run()),src=ex.replace(/Ans/g,'('+ans+')');how($('#rs'),()=>sciSteps(src,deg));
       hist.unshift([ex,s]);hist=hist.slice(0,30);ls.set('evoHist',JSON.stringify(hist));
       ans=s;$('#ex').textContent=ex+' =';ex=s.replace('-','−');done=true;$('#rs').textContent=s;renderHist();return;
     }catch(e){$('#rs').textContent='Error';return}
@@ -343,8 +413,52 @@ function info(y,m,d){
 let notes={};try{notes=JSON.parse(ls.get('evoNotes')||'{}')}catch(e){}
 let now=new Date(),cy=now.getFullYear(),cm=now.getMonth(),sel=null,selD=null;
 const key=(y,m,d)=>y+'-'+(m+1)+'-'+d;
+/* ---------- penanggalan lain ---------- */
+const PASARAN=['Legi','Pahing','Pon','Wage','Kliwon'];
+const JBULAN=['Sura','Sapar','Mulud','Bakda Mulud','Jumadil Awal','Jumadil Akhir','Rejeb','Ruwah','Pasa','Sawal','Sela','Besar'];
+const JTAHUN=['Alip','Ehe','Jimawal','Je','Dal','Be','Wawu','Jimakir'];
+const dayNo=d=>Math.round(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5);
+/* aritmetika Sultan Agungan, kurup Alip Selasa Pon: 1 Sura 1867 = 24 Maret 1936 */
+function jawa(date){
+  const pas=PASARAN[(((dayNo(date)-Math.round(Date.UTC(1945,7,17)/864e5))%5)+5)%5];
+  let n=dayNo(date)-Math.round(Date.UTC(1936,2,24)/864e5);
+  if(n<0||date>new Date(2052,7,25,23))return{pas};
+  let y=1867+8*Math.floor(n/2835),i=0;n%=2835;
+  const len=k=>[1,4,7].includes(k)?355:354;
+  while(n>=len(i)){n-=len(i);i++;y++}
+  let m=0;const ml=k=>k==11&&len(i)==355?30:k%2?29:30;
+  while(n>=ml(m)){n-=ml(m);m++}
+  return{pas,d:n+1,m:JBULAN[m],y,th:JTAHUN[i]};
+}
+const cal_=(name,opt)=>{try{return new Intl.DateTimeFormat('id-ID-u-ca-'+name,opt||{day:'numeric',month:'long',year:'numeric'})}catch(e){return null}};
+const hijriF=(()=>{try{return new Intl.DateTimeFormat('en-u-ca-islamic-umalqura',{day:'numeric',month:'numeric',year:'numeric'})}catch(e){return null}})();
+const HBULAN=['Muharam','Safar','Rabiulawal','Rabiulakhir','Jumadilawal','Jumadilakhir','Rajab','Syakban','Ramadan','Syawal','Zulkaidah','Zulhijah'];
+function hijri(date){
+  if(!hijriF)return null;
+  const t=new Date(date.getFullYear(),date.getMonth(),date.getDate()+Math.max(-2,Math.min(2,parseInt(CFG.hoff,10)||0)),12),o={};
+  hijriF.formatToParts(t).forEach(x=>o[x.type]=parseInt(x.value,10));
+  return{d:o.day,m:HBULAN[o.month-1],y:o.year};
+}
+const arab=n=>String(n).replace(/\d/g,c=>'٠١٢٣٤٥٦٧٨٩'[c]);
+function cellHtml(date,d){
+  const h=hijri(date),j=jawa(date);
+  return`${h?`<span class="hj" lang="ar">${arab(h.d)}</span>`:''}<span class="dm">${d}</span><span class="jw">${j.d?j.d+' ':''}${j.pas}</span>`;
+}
+function monthSub(y,m){
+  const a=new Date(y,m,1,12),b=new Date(y,m+1,0,12),span=(p,q)=>p&&q?(p.m==q.m&&p.y==q.y?p.m+' '+p.y:p.m+(p.y!=q.y?' '+p.y:'')+' – '+q.m+' '+q.y):'';
+  const h=span(hijri(a),hijri(b)),ja=jawa(a),jb=jawa(b);
+  return[h&&h+' H',ja.d&&jb.d&&'Jawa: '+span(ja,jb)].filter(Boolean).join(' · ');
+}
+function others(date){
+  const h=hijri(date),j=jawa(date),rows=[];
+  if(h)rows.push(['Hijriah',`${h.d} ${h.m} ${h.y} H`]);
+  rows.push(['Jawa',j.d?`${j.d} ${j.m} ${j.y} ${j.th}`:'di luar jangkauan'],['Weton',date.toLocaleDateString('id-ID',{weekday:'long'})+' '+j.pas]);
+  const cn=cal_('chinese',{day:'numeric',month:'numeric'});if(cn&&cn.resolvedOptions().calendar=='chinese'){const o={};cn.formatToParts(date).forEach(x=>o[x.type]=x.value);rows.push(['Imlek',`tanggal ${o.day} bulan ${parseInt(o.month,10)}${/bis|L/i.test(o.month)?' (kabisat)':''}`])}
+  [['Saka (India)','indian'],['Persia','persian'],['Buddhis','buddhist']].forEach(([l,c])=>{const f=cal_(c);if(f&&f.resolvedOptions().calendar==c)rows.push([l,f.format(date)])});
+  return rows.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')
+}
 function drawCal(){
-  $('#ct').textContent=MN[cm]+' '+cy;
+  $('#ct').textContent=MN[cm]+' '+cy;$('#csub').textContent=monthSub(cy,cm);
   let h=['Sen','Sel','Rab','Kam','Jum','Sab','Min'].map(d=>`<b>${d}</b>`).join(''),ml='';
   const off=(new Date(cy,cm,1).getDay()+6)%7,n=new Date(cy,cm+1,0).getDate(),cells=Math.ceil((off+n)/7)*7;
   for(let i=0;i<cells;i++){
@@ -355,13 +469,13 @@ function drawCal(){
     if(k==key(now.getFullYear(),now.getMonth(),now.getDate()))c.push('t');
     if(sel==k)c.push('s');
     if(notes[k]||l.length)c.push('n');
-    h+=`<button class="${c.join(' ')}" data-d="${y}-${m}-${d}" title="${esc(l.map(e=>e.n).join(', '))}">${d}</button>`;
+    h+=`<button class="${c.join(' ')}" data-d="${y}-${m}-${d}" title="${esc(l.map(e=>e.n).join(', '))}">${cellHtml(dt,d)}</button>`;
     if(m==cm&&l.length)ml+=l.map(e=>`<li class="${e.h||e.c?'h':''}"><b>${d} ${MN[cm]}</b> ${e.c?'Cuti bersama: ':''}${esc(e.c?e.n.replace(/^Cuti bersama /,''):e.n)}</li>`).join('');
   }
   $('#cg').innerHTML=h;$('#mlist').innerHTML=ml;
   $('#cnote').textContent=SKB[cy]?'Libur dan cuti bersama sesuai SKB 3 Menteri '+cy+'.':'Tahun '+cy+': tanggal keagamaan hanya perkiraan; Nyepi, Waisak, dan cuti bersama tidak dihitung.';
 }
-function dayInfo(){$('#chol').textContent=info(...selD).map(e=>e.n).join('\n')}
+function dayInfo(){$('#chol').textContent=info(...selD).map(e=>e.n).join('\n');$('#cother').innerHTML=others(new Date(selD[0],selD[1],selD[2],12))}
 function pickDay(y,m,d){
   if(y===undefined){y=now.getFullYear();m=now.getMonth();d=now.getDate()}
   else if(m===undefined){d=y;y=cy;m=cm}
@@ -440,9 +554,9 @@ Object.assign(T,{
  meta:{n:'Edit metadata',d:'Ubah judul, penulis, subjek, dan kata kunci PDF.',acc:'.pdf',
   o:'<label>Judul<input id="mt1"></label><label>Penulis<input id="mt2"></label><label>Subjek<input id="mt3"></label><label>Kata kunci (pisah koma)<input id="mt4"></label>',
   run:async fs=>{const d=await loadPdf(fs[0]);d.setTitle(v('mt1'));d.setAuthor(v('mt2'));d.setSubject(v('mt3'));d.setKeywords(v('mt4').split(',').map(x=>x.trim()).filter(Boolean));return[['metadata.pdf',await d.save()]]}},
- sign:{n:'Tambah gambar / tanda tangan',d:'Pilih satu PDF dan satu gambar (tanda tangan, logo, stempel). Gambar PNG transparan paling bagus.',acc:'.pdf,image/*',multi:1,
-  o:'<label>Halaman (0 = semua)<input id="sp" type="number" min="0" value="1"></label><label>Posisi<select id="sx"><option value="br">Kanan bawah</option><option value="bl">Kiri bawah</option><option value="c">Tengah</option><option value="tr">Kanan atas</option><option value="tl">Kiri atas</option></select></label><label>Lebar gambar (% halaman)<input id="sw" type="number" min="5" max="100" value="25"></label>',
-  run:async fs=>{const pf=fs.find(f=>/pdf/i.test(f.type+f.name)),imf=fs.find(f=>f!==pf&&f.type.startsWith('image/'));if(!pf||!imf)throw'Pilih satu PDF dan satu gambar.';const d=await loadPdf(pf);let b=new Uint8Array(await buf(imf)),im;if(imf.type=='image/jpeg')im=await d.embedJpg(b);else{if(imf.type!='image/png'){const bm=await createImageBitmap(imf),c=document.createElement('canvas');c.width=bm.width;c.height=bm.height;c.getContext('2d').drawImage(bm,0,0);b=new Uint8Array(await(await toPng(c)).arrayBuffer())}im=await d.embedPng(b)}
+ sign:{n:'Tambah gambar / tanda tangan',d:'Pilih satu PDF, lalu gambar tanda tangan di kotak di bawah. Atau unggah gambar (logo, stempel) bersama PDF-nya.',acc:'.pdf,image/*',multi:1,
+  o:'<div><b>Gambar tanda tangan</b><canvas id="pad" width="600" height="220" aria-label="Area tanda tangan"></canvas><div class="padbar"><label>Warna <select id="pc"><option value="#111111">Hitam</option><option value="#1d4ed8">Biru</option><option value="#b91c1c">Merah</option></select></label><label>Tebal <input id="pw" type="range" min="2" max="12" value="4"></label><button type="button" class="lk" id="pundo">Urungkan</button><button type="button" class="lk" id="pclr">Bersihkan</button></div></div><label>Halaman (0 = semua)<input id="sp" type="number" min="0" value="1"></label><label>Posisi<select id="sx"><option value="br">Kanan bawah</option><option value="bl">Kiri bawah</option><option value="c">Tengah</option><option value="tr">Kanan atas</option><option value="tl">Kiri atas</option></select></label><label>Lebar gambar (% halaman)<input id="sw" type="number" min="5" max="100" value="25"></label>',
+  run:async fs=>{const pf=fs.find(f=>/pdf/i.test(f.type+f.name)),imf=await padImage()||fs.find(f=>f!==pf&&f.type.startsWith('image/'));if(!pf||!imf)throw'Pilih satu PDF, lalu gambar tanda tangan atau unggah gambar.';const d=await loadPdf(pf);let b=new Uint8Array(await buf(imf)),im;if(imf.type=='image/jpeg')im=await d.embedJpg(b);else{if(imf.type!='image/png'){const bm=await createImageBitmap(imf),c=document.createElement('canvas');c.width=bm.width;c.height=bm.height;c.getContext('2d').drawImage(bm,0,0);b=new Uint8Array(await(await toPng(c)).arrayBuffer())}im=await d.embedPng(b)}
    const n=+v('sp'),pos=v('sx'),ps=d.getPages();ps.forEach((p,i)=>{if(n&&i!=n-1)return;const W=p.getWidth(),H=p.getHeight(),w=W*(+v('sw')||25)/100,h=w*im.height/im.width,m=24;p.drawImage(im,{x:pos=='c'?(W-w)/2:pos[1]=='l'?m:W-w-m,y:pos=='c'?(H-h)/2:pos[0]=='b'?m:H-h-m,width:w,height:h})});return[['bertanda.pdf',await d.save()]]}},
  pdf2txt:{n:'PDF ke teks',d:'Ambil teks dari PDF (PDF hasil scan tanpa teks tidak terbaca; OCR tidak tersedia).',acc:'.pdf',o:'',
   run:async fs=>[['teks.txt',new Blob([(await pdfText(fs[0])).join('\n\n')],{type:'text/plain'})]]},
@@ -497,7 +611,7 @@ const IT={
 };
 
 /* ---------- konversi dokumen (dua arah) ---------- */
-const h2p=async(html,css)=>{const d=document.createElement('div');d.style.cssText='width:794px;background:#fff;color:#000;font:14px/1.5 Arial,sans-serif';d.innerHTML=(css?'<style>'+css+'</style>':'')+html;return html2pdf().set({margin:10,image:{type:'jpeg',quality:.95},html2canvas:{scale:2,useCORS:true},jsPDF:{unit:'mm',format:'a4'},pagebreak:{mode:['css','legacy']}}).from(d).outputPdf('blob')};
+const h2p=async(html,css)=>{const p=PG(),size=SIZES[p.s||'A4'],dim=p.o=='l'?[size[1],size[0]]:size,m=p.m||10,q=p.q||.95;const d=document.createElement('div');d.style.cssText='width:'+Math.round((dim[0]-2*m)*96/25.4)+'px;background:#fff;color:#000;font:14px/1.5 Arial,sans-serif';d.innerHTML=(css?'<style>'+css+'</style>':'')+html;return html2pdf().set({margin:m,image:{type:'jpeg',quality:q},html2canvas:{scale:q>.8?2:q>.6?1.5:1.1,useCORS:true},jsPDF:{unit:'mm',format:dim,orientation:dim[0]>dim[1]?'landscape':'portrait'},pagebreak:{mode:['css','legacy']}}).from(d).outputPdf('blob')};
 const xe=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,'');
 const tblCss='table{border-collapse:collapse;font-size:12px}td,th{border:1px solid #999;padding:3px 5px}img{max-width:100%}';
 Object.assign(T,{
@@ -515,7 +629,7 @@ Object.assign(T,{
   run:async fs=>{const pg=await pdfText(fs[0]),z=new JSZip(),b=pg.map((t,i)=>t.split('\n').map(l=>'<w:p><w:r><w:t xml:space="preserve">'+xe(l)+'</w:t></w:r></w:p>').join('')+(i<pg.length-1?'<w:p><w:r><w:br w:type="page"/></w:r></w:p>':'')).join('');
    z.file('[Content_Types].xml','<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/></Types>');
    z.file('_rels/.rels','<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>');
-   z.file('word/document.xml','<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+b+'</w:body></w:document>');
+   z.file('word/document.xml','<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+b+docxSect(PG())+'</w:body></w:document>');
    return[[bn(fs[0])+'.docx',await z.generateAsync({type:'blob',mimeType:'application/vnd.openxmlformats-officedocument.wordprocessingml.document'})]]}},
  pdf2xls:{n:'PDF ke Excel',d:'Ekstrak teks PDF ke tabel .xlsx berdasarkan posisi baris dan kolom. Paling cocok untuk PDF berisi tabel.',acc:'.pdf',o:'',
   run:async fs=>{const d=await pdfDoc(fs[0]),wb=XLSX.utils.book_new();
@@ -524,8 +638,8 @@ Object.assign(T,{
     XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(a),'Hal '+i)}
    return[[bn(fs[0])+'.xlsx',new Blob([XLSX.write(wb,{type:'array',bookType:'xlsx'})],{type:'application/octet-stream'})]]}},
  pdf2ppt:{n:'PDF ke PowerPoint',d:'Setiap halaman PDF menjadi satu slide berupa gambar (teks tidak bisa diedit).',acc:'.pdf',o:'',
-  run:async fs=>{const d=await pdfDoc(fs[0]),b=(await d.getPage(1)).getViewport({scale:1}),pp=new PptxGenJS(),W=b.width/72,H=b.height/72;pp.defineLayout({name:'PDF',width:W,height:H});pp.layout='PDF';
-   for(let i=1;i<=d.numPages;i++){const p=await d.getPage(i),vp=p.getViewport({scale:1.5}),c=mc(vp.width,vp.height),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);await p.render({canvasContext:x,viewport:vp}).promise;pp.addSlide().addImage({data:c.toDataURL('image/jpeg',.85),x:0,y:0,w:W,h:H})}
+  run:async fs=>{const d=await pdfDoc(fs[0]),b=(await d.getPage(1)).getViewport({scale:1}),pp=new PptxGenJS(),P_=PG(),[W,H]=target(P_,b.width/72,b.height/72,1/25.4);pp.defineLayout({name:'PDF',width:W,height:H});pp.layout='PDF';
+   for(let i=1;i<=d.numPages;i++){const p=await d.getPage(i),vp=p.getViewport({scale:1.5}),c=mc(vp.width,vp.height),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);await p.render({canvasContext:x,viewport:vp}).promise;const g_=fit(vp.width,vp.height,W,H,P_.m/25.4);pp.addSlide().addImage({data:c.toDataURL('image/jpeg',P_.q||.85),x:g_.x,y:g_.y,w:g_.w,h:g_.h})}
    return[[bn(fs[0])+'.pptx',await pp.write({outputType:'blob'})]]}},
  pdf2img:{n:'PDF ke gambar',d:'Ubah setiap halaman PDF menjadi gambar JPG atau PNG.',acc:'.pdf',
   o:'<label>Format<select id="pf2"><option value="image/png">PNG</option><option value="image/jpeg">JPG</option></select></label><label>Ketajaman<select id="ps2"><option value="1.5">Normal</option><option value="2" selected="selected">Tajam</option><option value="3">Sangat tajam</option></select></label>',
@@ -536,9 +650,303 @@ Object.assign(T,{
   run:async fs=>{const w=await Tesseract.createWorker('ind+eng'),o=[];try{for(const f of fs){let t='';if(/pdf/i.test(f.type+f.name)){const d=await pdfDoc(f);for(let i=1;i<=d.numPages;i++){const p=await d.getPage(i),vp=p.getViewport({scale:2}),c=mc(vp.width,vp.height),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);await p.render({canvasContext:x,viewport:vp}).promise;t+=(await w.recognize(c)).data.text+'\n\n'}}else t=(await w.recognize(f)).data.text;o.push([bn(f)+'-ocr.txt',new Blob([t],{type:'text/plain'})])}}finally{await w.terminate()}return o}}
 });
 
+/* ---------- pengaturan halaman (semua alat konversi) ---------- */
+const SIZES={A3:[297,420],A4:[210,297],A5:[148,210],Letter:[215.9,279.4],Legal:[215.9,355.6],F4:[210,330]};
+const pageUI=()=>`<details class="pgset" open><summary>Ukuran halaman, orientasi, margin, kualitas</summary><div class="pggrid">
+<label>Ukuran halaman<select id="pg_s"><option value="">Asli / otomatis</option>${Object.keys(SIZES).map(k=>`<option>${k}</option>`).join('')}</select></label>
+<label>Orientasi<select id="pg_o"><option value="">Otomatis</option><option value="p">Potret</option><option value="l">Lanskap</option></select></label>
+<label>Margin (mm)<input id="pg_m" type="number" min="0" max="50" placeholder="otomatis"></label>
+<label>Kualitas<select id="pg_q"><option value="">Asli</option><option value=".92">Tinggi</option><option value=".7">Sedang</option><option value=".45">Rendah</option></select></label></div>
+<small class="mut">Berlaku untuk hasil PDF, gambar, Word, PowerPoint, dan HTML (hasil teks polos tidak punya halaman). Pada PDF, kualitas selain "Asli" mengubah halaman menjadi gambar sehingga teksnya tidak bisa dipilih.</small></details>`;
+const PG=()=>({s:v('pg_s'),o:v('pg_o'),m:Math.min(50,Math.max(0,+v('pg_m')||0)),q:+v('pg_q')||0});
+const changedPg=p=>!!(p.s||p.o||p.m||p.q);
+/* ukuran halaman tujuan (satuan sama dengan w,h; k = satuan per mm) */
+const target=(p,w,h,k)=>{let[W,H]=p.s?SIZES[p.s].map(x=>x*k):[w,h];const o=p.o||(p.s?(w>h?'l':'p'):'');if(o&&(o=='l')!=(W>H))[W,H]=[H,W];return[W,H]};
+const fit=(w,h,W,H,m)=>{const k=Math.min((W-2*m)/w,(H-2*m)/h);return{x:(W-w*k)/2,y:(H-h*k)/2,w:w*k,h:h*k}};
+const jpg=(c,q)=>new Promise(r=>c.toBlob(r,'image/jpeg',q)).then(b=>b.arrayBuffer());
+async function render(d,i,scale){const p=await d.getPage(i),vp=p.getViewport({scale}),c=mc(vp.width,vp.height),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);await p.render({canvasContext:x,viewport:vp}).promise;const b=p.getViewport({scale:1});return{c,w:b.width,h:b.height}}
+const openPdf=async(data,password)=>{pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';return pdfjsLib.getDocument({data,password}).promise};
+/* susun ulang PDF; selalu lewat pdf.js agar rotasi dan isian formulir ikut */
+async function layoutPdf(bytes,p){
+  const d=await openPdf(bytes.slice()),out=await PDFDocument.create(),k=72/25.4;
+  if(!p.q){
+    const src=await PDFDocument.load(bytes,{ignoreEncryption:true});
+    try{src.getForm().flatten()}catch(e){}
+    const pages=src.getPages();
+    for(const pg of pages){
+      const box=pg.getCropBox(),rot=((pg.getRotation().angle%360)+360)%360,side=rot%180!=0,w=side?box.height:box.width,h=side?box.width:box.height;
+      const[W,H]=target(p,w,h,k),r=fit(w,h,W,H,p.m*k),np=out.addPage([W,H]);
+      if(!pg.node.Contents())continue;
+      const em=await out.embedPage(pg,{left:box.x,bottom:box.y,right:box.x+box.width,top:box.y+box.height}),s=r.w/w;
+      const at={0:[r.x,r.y],90:[r.x,r.y+r.h],180:[r.x+r.w,r.y+r.h],270:[r.x+r.w,r.y]}[rot];
+      np.drawPage(em,{x:at[0],y:at[1],xScale:s,yScale:s,rotate:degrees(-rot)});
+    }
+  }else{
+    for(let i=1;i<=d.numPages;i++){
+      const g=await render(d,i,p.q>.8?2:p.q>.6?1.5:1.1),[W,H]=target(p,g.w,g.h,k),r=fit(g.w,g.h,W,H,p.m*k),im=await out.embedJpg(await jpg(g.c,p.q));
+      out.addPage([W,H]).drawImage(im,{x:r.x,y:r.y,width:r.w,height:r.h});
+    }
+  }
+  return out.save();
+}
+async function applyPage(res,p){
+  if(!changedPg(p))return res;
+  const o=[];
+  for(const[n,b]of res){
+    const blob=b instanceof Blob?b:new Blob([b],{type:'application/pdf'});
+    if(/\.pdf$/i.test(n))o.push([n,await layoutPdf(new Uint8Array(await blob.arrayBuffer()),p)]);
+    else if(/\.(png|jpe?g|webp)$/i.test(n)){
+      const i=await li(new File([blob],n)),px=150/25.4,[W,H]=target(p,i.width,i.height,px),m=p.m*px,c=mc(W,H),x=c.getContext('2d'),r=fit(i.width,i.height,c.width,c.height,m);
+      const type=p.q?'image/jpeg':ot(blob);
+      if(type=='image/jpeg'||p.s||p.m){x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height)}
+      x.drawImage(i,r.x,r.y,r.w,r.h);
+      o.push([bn({name:n})+'.'+EX[type],await tb(c,type,p.q||.92)]);
+    }
+    else if(/\.html$/i.test(n)){const css=`<style>@page{${p.s||p.o?'size:'+(p.s?SIZES[p.s].join('mm ')+'mm':'auto')+';':''}margin:${p.m||15}mm}body{max-width:${p.s?SIZES[p.s][p.o=='l'?1:0]:210}mm;margin:auto;padding:${p.m}mm}</style>`;
+      let t=await blob.text();if(p.s&&p.o=='l')t=t.replace('</head>','');const sz=p.s?`<style>@page{size:${(p.o=='l'?[...SIZES[p.s]].reverse():SIZES[p.s]).join('mm ')}mm}</style>`:'';o.push([n,new Blob([t.replace('<body>',css+sz+'<body>')],{type:'text/html'})])}
+    else o.push([n,b]);
+  }
+  return o;
+}
+const docxSect=p=>{if(!p.s&&!p.o&&!p.m)return'';const[w,h]=target(p,210,297,1),t=x=>Math.round(x*56.6929),m=t(p.m||25);return`<w:sectPr><w:pgSz w:w="${t(w)}" w:h="${t(h)}"${w>h?' w:orient="landscape"':''}/><w:pgMar w:top="${m}" w:right="${m}" w:bottom="${m}" w:left="${m}"/></w:sectPr>`};
+
+/* ---------- alat PDF tambahan ---------- */
+const stem=f=>bn(f),txt=(n,t,type)=>[n,new Blob([t],{type:type||'text/plain'})];
+const needText=a=>{if(!a.join('').trim())throw'PDF ini tidak berisi teks (mungkin hasil scan). Jalankan "OCR PDF" dulu.';return a};
+const STOP=new Set('yang dan di ke dari untuk pada dengan ini itu adalah dalam akan atau juga tidak sebagai oleh bisa dapat telah sudah ada saja kita kami mereka ia dia anda apa siapa kapan mana bagaimana mengapa berapa the a an of to in and is are for on with that this be as by or it at from was were what who when where how why'.split(' '));
+const words=s=>(s.toLowerCase().match(/[\p{L}\p{N}]+/gu)||[]).filter(w=>w.length>1&&!STOP.has(w));
+const sentences=t=>t.replace(/-\n/g,'').replace(/\s+/g,' ').split(/(?<=[.!?])\s+/).map(s=>s.trim()).filter(s=>s.length>20);
+let EncLib=null;
+async function encLib(){
+  if(EncLib)return EncLib;
+  const old=window.PDFLib;
+  await new Promise((r,j)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@cantoo/pdf-lib@2.11.1/dist/pdf-lib.min.js';s.onload=r;s.onerror=()=>{s.remove();j('Modul pengunci PDF gagal dimuat. Periksa koneksi internet.')};document.head.appendChild(s)});
+  EncLib=window.PDFLib;window.PDFLib=old;return EncLib;
+}
+async function lockPdf(bytes,pw){const L=await encLib(),d=await L.PDFDocument.load(bytes);await d.encrypt({userPassword:pw,ownerPassword:pw,permissions:{printing:'highResolution',copying:true,modifying:true}});return d.save()}
+async function rasterPdf(d,scale,q,edit){const out=await PDFDocument.create();for(let i=1;i<=d.numPages;i++){const g=await render(d,i,scale);if(edit)edit(g.c,i);const im=await out.embedJpg(await jpg(g.c,q));out.addPage([g.w,g.h]).drawImage(im,{x:0,y:0,width:g.w,height:g.h})}return out.save()}
+const pageLines=async(d,i)=>{const c=await(await d.getPage(i)).getTextContent(),L=[];let cur={t:'',s:0};c.items.forEach(x=>{cur.t+=x.str;if(x.str.trim())cur.s=Math.max(cur.s,Math.hypot(x.transform[2],x.transform[3]));if(x.hasEOL){L.push(cur);cur={t:'',s:0}}});L.push(cur);return L.filter(l=>l.t.trim())};
+function lineDiff(a,b){const n=a.length,m=b.length,t=Array.from({length:n+1},()=>new Uint16Array(m+1));for(let i=n-1;i>=0;i--)for(let j=m-1;j>=0;j--)t[i][j]=a[i]===b[j]?t[i+1][j+1]+1:Math.max(t[i+1][j],t[i][j+1]);const o=[];let i=0,j=0;while(i<n||j<m){if(i<n&&j<m&&a[i]===b[j]){o.push([' ',a[i]]);i++;j++}else if(j<m&&(i>=n||t[i][j+1]>=t[i+1][j]))o.push(['+',b[j++]]);else o.push(['-',a[i++]])}return o}
+const marks=[];
+async function translate(t,from,to,say){
+  const parts=[];for(const s of t.replace(/\s+/g,' ').match(/[^.!?]+[.!?]*\s*/g)||[]){for(let i=0;i<s.length;i+=450){const x=s.slice(i,i+450);if(parts.length&&parts[parts.length-1].length+x.length<=450)parts[parts.length-1]+=x;else parts.push(x)}}
+  if(self.Translator){try{
+    const limit=(p,ms)=>Promise.race([p,new Promise((r,j)=>setTimeout(j,ms))]),opt={sourceLanguage:from,targetLanguage:to};
+    if(await limit(self.Translator.availability(opt),3000)=='available'){const tr=await limit(self.Translator.create(opt),8000),o=[];for(const p of parts)o.push(await limit(tr.translate(p),15000));return o.join(' ')}
+  }catch(e){}}
+  const o=[];let n=0;
+  for(const p of parts){say(`Menerjemahkan ${++n}/${parts.length}…`);const r=await(await fetch(`https://api.mymemory.translated.net/get?langpair=${from}|${to}&q=${encodeURIComponent(p)}`)).json();if(r.responseStatus!=200)throw'Layanan terjemahan menolak permintaan (kuota harian mungkin habis).';o.push(r.responseData.translatedText)}
+  return o.join(' ');
+}
+const LANG=sel=>[['id','Indonesia'],['en','Inggris'],['ar','Arab'],['zh','Mandarin'],['ja','Jepang'],['ko','Korea'],['fr','Prancis'],['de','Jerman'],['es','Spanyol'],['nl','Belanda']].map(([c,n])=>`<option value="${c}"${c==sel?' selected':''}>${n}</option>`).join('');
+const chosen=id=>{const e=$('#konv #'+id);return!!e&&e.checked};
+Object.assign(T,{
+ unlock:{n:'🔓 Buka kunci PDF',d:'Hapus kata sandi dari PDF yang kata sandinya Anda ketahui. Halaman hasil berupa gambar.',acc:'.pdf',o:'<label>Kata sandi PDF<input id="upw" type="password" autocomplete="off"></label>',
+  run:async fs=>{let d;try{d=await openPdf(new Uint8Array(await buf(fs[0])),v('upw'))}catch(e){throw e.name=='PasswordException'?'Kata sandi salah atau belum diisi.':e}return[[stem(fs[0])+'-terbuka.pdf',await rasterPdf(d,2,.92)]]}},
+ protect:{n:'🔒 Kunci PDF',d:'Beri kata sandi pada PDF (enkripsi AES-256). Simpan kata sandinya, karena tidak bisa dipulihkan.',acc:'.pdf',own:1,o:'<label>Kata sandi baru<input id="npw" type="password" autocomplete="new-password"></label><label>Ulangi kata sandi<input id="npw2" type="password" autocomplete="new-password"></label>',
+  run:async fs=>{const a=v('npw');if(a.length<4)throw'Kata sandi minimal 4 karakter.';if(a!=v('npw2'))throw'Kata sandi tidak sama.';let b=new Uint8Array(await buf(fs[0]));if(changedPg(PG()))b=await layoutPdf(b,PG());return[[stem(fs[0])+'-terkunci.pdf',await lockPdf(b,a)]]}},
+ redact:{n:'⬛ Sensor PDF',d:'Seret di atas halaman untuk menutup bagian rahasia. Hasilnya berupa gambar, jadi teks di bawah kotak hitam benar-benar hilang.',acc:'.pdf',o:'<div id="rdx"></div>',
+  changed:async fs=>{const box=$('#konv #rdx');marks.length=0;box.innerHTML='';const f=fs[0];if(!f)return;const id=String(Math.random());box.dataset.id=id;
+    try{const d=await openPdf(new Uint8Array(await buf(f)));if(d.numPages>30)note(box,'Hanya 30 halaman pertama yang bisa ditandai.');
+     for(let i=1;i<=Math.min(30,d.numPages);i++){const g=await render(d,i,1.2);if(box.dataset.id!=id)return;const w=mk('div','rdp');w.appendChild(g.c);box.appendChild(w);let st=null,el=null;
+      const at=e=>{const r=w.getBoundingClientRect();return[Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)),Math.min(1,Math.max(0,(e.clientY-r.top)/r.height))]};
+      const set=(n,a,b)=>{const m={p:i,x:Math.min(a[0],b[0]),y:Math.min(a[1],b[1]),w:Math.abs(a[0]-b[0]),h:Math.abs(a[1]-b[1])};Object.assign(n.style,{left:m.x*100+'%',top:m.y*100+'%',width:m.w*100+'%',height:m.h*100+'%'});n.m=m};
+      w.onpointerdown=e=>{if(e.target.tagName=='SPAN'){marks.splice(marks.indexOf(e.target.m),1);e.target.remove();return}e.preventDefault();w.setPointerCapture(e.pointerId);st=at(e);el=mk('span');w.appendChild(el);set(el,st,st)};
+      w.onpointermove=e=>{if(st)set(el,st,at(e))};
+      w.onpointerup=w.onpointercancel=()=>{if(!st)return;st=null;if(el.m.w<.005||el.m.h<.003)el.remove();else marks.push(el.m)}}
+     note(box,'Ketuk kotak hitam untuk menghapusnya.')}catch(e){note(box,'Halaman tidak bisa ditampilkan.')}},
+  run:async fs=>{if(!marks.length)throw'Tandai dulu bagian yang akan disensor.';const d=await openPdf(new Uint8Array(await buf(fs[0])));return[[stem(fs[0])+'-sensor.pdf',await rasterPdf(d,2,.92,(c,i)=>{const x=c.getContext('2d');x.fillStyle='#000';marks.filter(m=>m.p==i).forEach(m=>x.fillRect(m.x*c.width,m.y*c.height,m.w*c.width,m.h*c.height))})]]}},
+ compare:{n:'🆚 Bandingkan PDF',d:'Pilih dua PDF (lama lalu baru). Laporan menandai baris teks yang berubah dan perbedaan tampilan (merah) pada 10 halaman pertama.',acc:'.pdf',multi:1,o:'',
+  run:async fs=>{if(fs.length!=2)throw'Pilih tepat dua file PDF.';const[a,b]=await Promise.all(fs.map(async f=>openPdf(new Uint8Array(await buf(f)))));
+    const lines=async d=>{const o=[];for(let i=1;i<=d.numPages&&o.length<3000;i++)(await pageLines(d,i)).forEach(l=>o.push(l.t.trim()));return o.slice(0,3000)};
+    const df=lineDiff(await lines(a),await lines(b)),add=df.filter(x=>x[0]=='+').length,del=df.filter(x=>x[0]=='-').length;
+    let h=`<h2>Perbandingan</h2><p>${esc(fs[0].name)} → ${esc(fs[1].name)}<br>Halaman: ${a.numPages} → ${b.numPages}. Baris ditambah: ${add}, dihapus: ${del}.</p><pre>${df.map(([t,s])=>t==' '?'  '+esc(s):`<span style="background:${t=='+'?'#c6f6c6':'#ffd0d0'}">${t} ${esc(s)}</span>`).join('\n')}</pre><h3>Perbedaan tampilan</h3>`;
+    for(let i=1;i<=Math.min(10,Math.max(a.numPages,b.numPages));i++){if(i>a.numPages||i>b.numPages){h+=`<p>Halaman ${i} hanya ada di salah satu file.</p>`;continue}
+      const x=(await render(a,i,1)).c,y=(await render(b,i,1)).c,W=Math.max(x.width,y.width),H=Math.max(x.height,y.height);
+      const data=c=>{const n=mc(W,H),g=n.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,W,H);g.drawImage(c,0,0);return[n,g.getImageData(0,0,W,H)]};
+      const[,p]=data(x),[n,q]=data(y);let diff=0;for(let k=0;k<q.data.length;k+=4){if(Math.abs(p.data[k]-q.data[k])+Math.abs(p.data[k+1]-q.data[k+1])+Math.abs(p.data[k+2]-q.data[k+2])>60){q.data[k]=230;q.data[k+1]=0;q.data[k+2]=0;diff++}}
+      n.getContext('2d').putImageData(q,0,0);h+=`<p>Halaman ${i}: ${diff?'ada perbedaan':'sama'}</p>`+(diff?`<img src="${n.toDataURL('image/jpeg',.8)}">`:'')}
+    return[txt('perbandingan.html','<!DOCTYPE html><html><head><meta charset="utf-8"><title>Perbandingan</title></head><body>'+h+'</body></html>','text/html')]}},
+ summary:{n:'🧠 Ringkas PDF',d:'Ambil kalimat terpenting dari PDF berdasarkan kata yang sering muncul. Diproses di perangkat; bukan AI generatif.',acc:'.pdf',o:'<label>Jumlah kalimat<input id="sk" type="number" min="1" max="40" value="7"></label>',
+  run:async fs=>{const s=sentences(needText(await pdfText(fs[0])).join(' ')),fr={};words(s.join(' ')).forEach(w=>fr[w]=(fr[w]||0)+1);const k=Math.max(1,Math.min(40,+v('sk')||7));
+    const top=s.map((x,i)=>{const w=words(x);return[w.reduce((t,y)=>t+fr[y],0)/Math.sqrt(w.length||1),i]}).sort((a,b)=>b[0]-a[0]).slice(0,k).map(x=>x[1]).sort((a,b)=>a-b);
+    return[txt(stem(fs[0])+'-ringkasan.txt',top.map(i=>'• '+s[i]).join('\n\n')||'Teks terlalu pendek untuk diringkas.')]}},
+ translate:{n:'🌍 Terjemahkan PDF',d:'Terjemahkan teks PDF (maks. 5.000 karakter pertama). Jika browser tidak punya penerjemah bawaan, teks dikirim ke layanan MyMemory; jangan pakai untuk dokumen rahasia.',acc:'.pdf',o:`<label>Dari<select id="lf">${LANG('en')}</select></label><label>Ke<select id="lt">${LANG('id')}</select></label>`,
+  run:async fs=>{const t=needText(await pdfText(fs[0])).join('\n');if(v('lf')==v('lt'))throw'Pilih dua bahasa berbeda.';const r=await translate(t.slice(0,5000),v('lf'),v('lt'),m=>{$('#konv .pst').textContent=m});return[txt(stem(fs[0])+'-'+v('lt')+'.txt',r+(t.length>5000?'\n\n[Hanya 5.000 karakter pertama yang diterjemahkan.]':''))]}},
+ ask:{n:'💬 Tanya PDF',d:'Tulis pertanyaan, lalu dapatkan bagian dokumen yang paling cocok. Pencarian kata kunci di perangkat; bukan AI generatif.',acc:'.pdf',o:'<label>Pertanyaan<input id="qa" placeholder="mis. kapan batas pembayaran?"></label>',
+  run:async fs=>{const q=[...new Set(words(v('qa')))];if(!q.length)throw'Tulis pertanyaan terlebih dahulu.';const pages=needText(await pdfText(fs[0])),hit=[];pages.forEach((t,p)=>{const s=sentences(t);if(!s.length&&t.trim())s.push(t.trim());s.forEach((x,i)=>{const low=x.toLowerCase(),n=q.filter(w=>low.includes(w)).length;if(n)hit.push([n,p+1,[x,s[i+1]].filter(Boolean).join(' ')])})});hit.sort((a,b)=>b[0]-a[0]);
+    return[txt('jawaban.txt','Pertanyaan: '+v('qa')+'\n\n'+(hit.slice(0,5).map(h=>`[Halaman ${h[1]}] ${h[2]}`).join('\n\n')||'Tidak ditemukan bagian yang cocok.'))]}},
+ ocrpdf:{n:'🔎 OCR PDF',d:'Jadikan PDF hasil scan bisa dicari dan disalin teksnya (Indonesia dan Inggris). Pertama kali perlu mengunduh data bahasa.',acc:'.pdf',o:'',
+  run:async fs=>{const d=await openPdf(new Uint8Array(await buf(fs[0]))),w=await Tesseract.createWorker('ind+eng'),out=await PDFDocument.create();try{for(let i=1;i<=d.numPages;i++){$('#konv .pst').textContent=`Membaca halaman ${i}/${d.numPages}…`;const g=await render(d,i,2),r=await w.recognize(g.c,{},{pdf:true}),one=await PDFDocument.load(new Uint8Array(r.data.pdf)),em=await out.embedPage(one.getPages()[0]);out.addPage([g.w,g.h]).drawPage(em,{x:0,y:0,width:g.w,height:g.h})}}finally{await w.terminate()}return[[stem(fs[0])+'-ocr.pdf',await out.save()]]}},
+ pdf2md:{n:'🧾 PDF ke Markdown',d:'Ubah teks PDF menjadi Markdown; huruf yang lebih besar dianggap judul.',acc:'.pdf',o:'',
+  run:async fs=>{const d=await openPdf(new Uint8Array(await buf(fs[0]))),all=[];for(let i=1;i<=d.numPages;i++)all.push(await pageLines(d,i));needText(all.flat().map(l=>l.t));const sz=all.flat().flatMap(l=>Array(l.t.length).fill(l.s)).sort((a,b)=>a-b),base=sz[sz.length>>1]||10;
+    return[txt(stem(fs[0])+'.md',all.map(p=>p.map(l=>{const t=l.t.trim();return l.s>base*1.6?'\n# '+t+'\n':l.s>base*1.2?'\n## '+t+'\n':t.replace(/^[•●▪]\s*/,'- ')}).join('\n')).join('\n\n---\n\n'),'text/markdown')]}},
+ pextract:{n:'📤 Ekstrak isi PDF',d:'Keluarkan teks (JSON per halaman) dan gambar yang tertanam di PDF.',acc:'.pdf',o:'<label>Ambil<select id="xk"><option value="all">Teks dan gambar</option><option value="img">Gambar saja</option><option value="txt">Teks saja</option></select></label>',
+  run:async fs=>{const k=v('xk'),o=[];if(k!='img')o.push(txt(stem(fs[0])+'.json',JSON.stringify((await pdfText(fs[0])).map((t,i)=>({halaman:i+1,teks:t})),null,2),'application/json'));
+    if(k!='txt'){const d=await openPdf(new Uint8Array(await buf(fs[0]))),seen=new Set;let n=0;for(let i=1;i<=d.numPages&&n<50;i++){const p=await d.getPage(i),ops=await p.getOperatorList();await render(d,i,.5);
+      for(let j=0;j<ops.fnArray.length&&n<50;j++){if(ops.fnArray[j]!=pdfjsLib.OPS.paintImageXObject)continue;const id=ops.argsArray[j][0];if(seen.has(id))continue;seen.add(id);const store=id.startsWith('g_')?p.commonObjs:p.objs,im=await new Promise(r=>store.get(id,r));if(!im)continue;const c=mc(im.width,im.height),x=c.getContext('2d');
+        if(im.bitmap)x.drawImage(im.bitmap,0,0);else if(im.data){const dd=x.createImageData(c.width,c.height),s=im.data,N=c.width*c.height;if(im.kind==1){const row=(c.width+7)>>3;for(let q=0;q<N;q++){const on=s[(q/c.width|0)*row+((q%c.width)>>3)]&(128>>(q%c.width%8));dd.data.set(on?[255,255,255,255]:[0,0,0,255],q*4)}}else{const step=im.kind==3?4:3;for(let q=0;q<N;q++)dd.data.set([s[q*step],s[q*step+1],s[q*step+2],step==4?s[q*step+3]:255],q*4)}x.putImageData(dd,0,0)}else continue;
+        o.push(['gambar-'+(++n)+'.png',await toPng(c)])}}}
+    if(!o.length)throw'Tidak ada gambar tertanam di PDF ini.';return o}},
+ forms:{n:'📋 Formulir PDF',d:'Isi kolom formulir PDF. PDF tanpa kolom isian tidak bisa diisi di sini.',acc:'.pdf',o:'<div id="fmx" class="opt"></div><label class="chk"><input type="checkbox" id="flat"> Kunci isian (tidak bisa diubah lagi)</label>',
+  changed:async fs=>{const box=$('#konv #fmx');box.innerHTML='';box.fields=[];if(!fs[0])return;
+    try{const d=await loadPdf(fs[0]),L=window.PDFLib;d.getForm().getFields().forEach(f=>{const name=f.getName(),lab=mk('label',null,name);let el;
+      if(f instanceof L.PDFTextField){el=mk(f.isMultiline()?'textarea':'input');el.value=f.getText()||''}
+      else if(f instanceof L.PDFCheckBox){el=mk('input');el.type='checkbox';el.checked=f.isChecked()}
+      else if(f instanceof L.PDFDropdown||f instanceof L.PDFRadioGroup||f instanceof L.PDFOptionList){el=mk('select');['',...f.getOptions()].forEach(o=>{const x=mk('option',null,o);x.value=o;el.appendChild(x)});const s=f.getSelected();el.value=(Array.isArray(s)?s[0]:s)||''}
+      else return;lab.appendChild(el);box.appendChild(lab);box.fields.push([name,el])});
+     if(!box.fields.length)note(box,'PDF ini tidak punya kolom isian.')}catch(e){note(box,'Formulir tidak bisa dibaca.')}},
+  run:async fs=>{const box=$('#konv #fmx');if(!box.fields||!box.fields.length)throw'Tidak ada kolom yang bisa diisi.';const d=await loadPdf(fs[0]),form=d.getForm(),L=window.PDFLib;
+    for(const[n,el]of box.fields){const f=form.getField(n);if(f instanceof L.PDFTextField)f.setText(el.value);else if(f instanceof L.PDFCheckBox)el.checked?f.check():f.uncheck();else if(el.value)f.select(el.value)}
+    if(chosen('flat'))form.flatten();return[[stem(fs[0])+'-terisi.pdf',await d.save()]]}},
+ scan:{n:'📷 Scan ke PDF',d:'Foto dokumen dengan kamera atau pilih foto, lalu jadikan satu PDF.',acc:'image/*',multi:1,o:'<label class="drop"><input type="file" id="cam" accept="image/*" capture="environment"><span>📷 Ambil foto dengan kamera (bisa berulang)</span></label><label>Mode<select id="sm"><option value="">Warna asli</option><option value="g">Abu-abu</option><option value="b">Hitam putih (teks)</option></select></label>',
+  ui:add=>{$('#konv #cam').onchange=e=>{add(e.target.files);e.target.value=''}},
+  run:async fs=>{const out=await PDFDocument.create(),mode=v('sm');for(const f of fs){const i=await li(f),k=Math.min(1,2200/Math.max(i.width,i.height)),c=mc(i.width*k,i.height*k),x=c.getContext('2d');x.drawImage(i,0,0,c.width,c.height);
+      if(mode){const d=x.getImageData(0,0,c.width,c.height),a=d.data;let sum=0;for(let q=0;q<a.length;q+=4){const g=.3*a[q]+.59*a[q+1]+.11*a[q+2];a[q]=a[q+1]=a[q+2]=g;sum+=g}if(mode=='b'){const t=sum/(a.length/4)*.85;for(let q=0;q<a.length;q+=4)a[q]=a[q+1]=a[q+2]=a[q]>t?255:0}x.putImageData(d,0,0)}
+      const im=await out.embedJpg(await jpg(c,.85)),w=c.width>c.height?841.89:595.28,h=w*c.height/c.width;out.addPage([w,h]).drawImage(im,{x:0,y:0,width:w,height:h})}return[['scan.pdf',await out.save()]]}},
+ workflow:{n:'⚙️ Alur kerja',d:'Jalankan beberapa langkah sekaligus pada satu atau banyak PDF. Langkah berjalan dari atas ke bawah.',acc:'.pdf',multi:1,own:1,
+  o:'<label class="chk"><input type="checkbox" id="w1"> 1. Gabungkan semua file</label><label class="chk"><input type="checkbox" id="w2"> 2. Putar 90°</label><label class="chk"><input type="checkbox" id="w3"> 3. Tambah nomor halaman</label><label class="chk"><input type="checkbox" id="w4"> 4. Tambah watermark</label><label>Teks watermark<input id="wm" value="RAHASIA"></label><label class="chk"><input type="checkbox" id="w5"> 5. Kompres</label><label>6. Kunci dengan kata sandi (opsional)<input id="wpw" type="password" autocomplete="new-password"></label>',
+  run:async fs=>{const p=PG(),pw=v('wpw');if(pw&&pw.length<4)throw'Kata sandi minimal 4 karakter.';if(!['w1','w2','w3','w4','w5'].some(chosen)&&!pw&&!changedPg(p))throw'Pilih minimal satu langkah.';
+    const one=async(t,b)=>new Uint8Array((await T[t].run([new File([b],'a.pdf',{type:'application/pdf'})]))[0][1]);
+    let list=fs.map(f=>[stem(f),f]);if(chosen('w1')&&fs.length>1)list=[['gabungan',new File([(await T.merge.run(fs))[0][1]],'g.pdf')]];
+    const o=[];for(const[n,f]of list){let b=new Uint8Array(await buf(f));
+      if(chosen('w2')){const d=await PDFDocument.load(b,{ignoreEncryption:true});d.getPages().forEach(x=>x.setRotation(degrees((x.getRotation().angle+90)%360)));b=await d.save()}
+      if(chosen('w3'))b=await one('pagenum',b);if(chosen('w4'))b=await one('mark',b);
+      if(chosen('w5'))b=await rasterPdf(await openPdf(b.slice()),1.4,.6);
+      if(changedPg(p))b=await layoutPdf(b,p);if(pw)b=await lockPdf(b,pw);o.push([n+'-hasil.pdf',b])}
+    return o}}
+});
+T.sign.n='✍️ Tanda tangani PDF';
+/* ---------- video & audio (FFmpeg di browser) ---------- */
+const FF_BASE='https://cdn.jsdelivr.net/npm/@ffmpeg/core@0.12.6/dist/umd/';
+const FF_WORKER=`let core,logs=[];
+onmessage=async e=>{const{base,files,args,out,probe}=e.data;try{
+ if(!core){importScripts(base+'ffmpeg-core.js');core=await self.createFFmpegCore({mainScriptUrlOrBlob:base+'ffmpeg-core.js#'+btoa(JSON.stringify({wasmURL:base+'ffmpeg-core.wasm',workerURL:''}))});
+  core.setLogger(l=>{logs.push(l.message);if(logs.length>400)logs.shift();const m=l.message.match(/time=(\\d+:\\d+:[\\d.]+)/);if(m)postMessage({time:m[1]})})}
+ for(const[n,d]of files)core.FS.writeFile(n,d);
+ logs=[];core.exec(...args);const code=core.ret;core.reset();
+ let data=null;if(out){try{data=core.FS.readFile(out)}catch(x){}try{core.FS.unlink(out)}catch(x){}}
+ for(const[n]of files)try{core.FS.unlink(n)}catch(x){}
+ postMessage({done:true,code,data,log:logs.join('\\n')},data?[data.buffer]:[]);
+}catch(x){postMessage({error:String(x&&x.message||x)})}}`;
+let ffw=null,ffStop=null;
+const mst=t=>{const p=$('#konv .pst');if(p){p.textContent=t;p.style.color=''}};
+function killFF(){if(ffw){ffw.terminate();ffw=null}if(ffStop){ffStop('Dibatalkan.');ffStop=null}}
+async function ff(files,args,out,probe){
+  if(!ffw){mst('Memuat mesin video (±31 MB, pertama kali saja)…');ffw=new Worker(URL.createObjectURL(new Blob([FF_WORKER],{type:'text/javascript'})))}
+  const data=[];for(const[n,f]of files)data.push([n,new Uint8Array(await f.arrayBuffer())]);
+  if(!ffw)throw'Dibatalkan.';
+  return new Promise((res,rej)=>{ffStop=rej;
+    ffw.onmessage=e=>{const m=e.data;if(m.time)return mst('Memproses… posisi '+m.time.slice(0,-3));ffStop=null;
+      if(m.error){killFF();return rej('Mesin video gagal. File mungkin terlalu besar atau internet terputus.')}
+      if(!probe&&(m.code!==0||!m.data||!m.data.length))return rej('Konversi gagal. Format atau codec file ini mungkin tidak didukung.');res(m)};
+    ffw.onerror=()=>{killFF();rej('Mesin video tidak bisa dimuat. Periksa koneksi internet.')};
+    mst('Memproses…');
+    ffw.postMessage({base:FF_BASE,files:data,args,out,probe},data.map(d=>d[1].buffer));
+  });
+}
+const MIME={mp4:'video/mp4',mov:'video/quicktime',mkv:'video/x-matroska',avi:'video/x-msvideo',webm:'video/webm',wmv:'video/x-ms-wmv',flv:'video/x-flv',mpg:'video/mpeg','3gp':'video/3gpp',mp3:'audio/mpeg',wav:'audio/wav',m4a:'audio/mp4',ogg:'audio/ogg',flac:'audio/flac',opus:'audio/ogg',gif:'image/gif'};
+const extOf=f=>((f.name.match(/\.([a-z0-9]{1,5})$/i)||[,'bin'])[1]).toLowerCase();
+const VACC='.mp4,.mov,.mkv,.avi,.webm,.wmv,.flv,.mpg,.mpeg,.3gp,.m4v,.ogv',AACC='.mp3,.wav,.m4a,.aac,.ogg,.flac,.opus,.wma,.amr';
+const isAudio=f=>AACC.split(',').includes('.'+extOf(f));
+const sec=t=>{t=t.trim();if(!t)return null;if(!/^(\d+:){0,2}\d+(\.\d+)?$/.test(t))throw'Format waktu: detik, m:dd, atau j:mm:dd. Contoh 1:30';return t.split(':').reduce((a,x)=>a*60+ +x,0)};
+const trimArgs=()=>{const a=sec(v('t1')),b=sec(v('t2'));if(a!=null&&b!=null&&b<=a)throw'Waktu "Sampai" harus lebih besar dari "Mulai".';return[a?['-ss',String(a)]:[],b!=null?['-t',String(b-(a||0))]:[]]};
+const urlField='<div class="opt"><label>Tautan file video/audio langsung (opsional)<input id="murl" type="url" placeholder="https://contoh.sch.id/video.mp4"></label></div>';
+const timeFields='<div class="pggrid"><label>Mulai dari (opsional)<input id="t1" placeholder="mis. 0:10"></label><label>Sampai (opsional)<input id="t2" placeholder="mis. 1:30"></label></div>';
+const selectF=(id,label,items)=>`<label>${label}<select id="${id}">${items.map(([v_,t,on])=>`<option value="${v_}"${on?' selected':''}>${t}</option>`).join('')}</select></label>`;
+const qualF=selectF('mq','Kualitas',[['h','Tinggi'],['m','Sedang',1],['l','Rendah (kecil)']]);
+const resF=selectF('mr','Resolusi (tinggi)',[['','Asli'],['1080','1080p'],['720','720p',1],['480','480p'],['360','360p'],['240','240p']]);
+const scaleTo=h=>h?`scale=-2:trunc(min(${h}\\,ih)/2)*2`:'scale=trunc(iw/2)*2:trunc(ih/2)*2';
+const VF=['mp4','mov','mkv','avi','webm','wmv','flv','mpg','3gp'];
+function vcodec(fmt,q){
+  const i={h:0,m:1,l:2}[q||'m'],x=['-q:v',['3','6','11'][i]];
+  if(fmt=='webm')return['-c:v','libvpx','-deadline','realtime','-cpu-used','5','-b:v',['2M','1M','500k'][i],'-c:a','libvorbis'];
+  if(fmt=='avi')return['-c:v','mpeg4',...x,'-c:a','libmp3lame'];
+  if(fmt=='wmv')return['-c:v','wmv2','-b:v',['3M','1500k','700k'][i],'-c:a','wmav2'];
+  if(fmt=='flv')return['-c:v','flv',...x,'-c:a','libmp3lame','-ar','44100'];
+  if(fmt=='mpg')return['-c:v','mpeg2video',...x,'-r','25','-c:a','mp2','-ar','44100'];
+  if(fmt=='3gp')return['-c:v','mpeg4',...x,'-c:a','aac','-ac','1','-ar','32000'];
+  return['-c:v','libx264','-preset','veryfast','-crf',['20','26','32'][i],'-pix_fmt','yuv420p','-c:a','aac','-b:a',['192k','128k','96k'][i]];
+}
+const acodec=(fmt,br)=>({mp3:['-c:a','libmp3lame','-b:a',br],m4a:['-c:a','aac','-b:a',br],ogg:['-c:a','libvorbis','-b:a',br],opus:['-c:a','opus','-strict','-2','-ar','48000','-ac','2','-b:a',br],wav:['-c:a','pcm_s16le'],flac:['-c:a','flac']})[fmt];
+/* ambil file dari tautan bila tidak ada file dipilih */
+async function source(fs){
+  if(fs.length)return fs;
+  const u=v('murl').trim();
+  if(!u)throw'Pilih file atau isi tautan.';
+  if(/youtu\.?be/i.test(u))throw'YouTube tidak didukung. Pakai tautan langsung ke file, atau unggah file milik Anda.';
+  if(!/^https?:\/\//i.test(u))throw'Tautan harus diawali http:// atau https://';
+  mst('Mengunduh dari tautan…');
+  let b;try{const r=await fetch(u);if(!r.ok)throw 0;b=await r.blob()}catch(e){throw'Tautan tidak bisa diunduh (situsnya mungkin melarang). Unduh dulu, lalu pilih filenya.'}
+  return[new File([b],decodeURIComponent(u.split(/[?#]/)[0].split('/').pop())||'video.mp4',{type:b.type})];
+}
+async function convert(file,pre,post,ext,suffix){
+  if(file.size>800*1048576)throw'File lebih dari 800 MB terlalu besar untuk diproses di browser.';
+  const inp='in.'+extOf(file),out='out.'+ext,r=await ff([[inp,file]],[...pre,'-i',inp,...post,'-y',out],out);
+  return[bn(file)+suffix+'.'+ext,new Blob([r.data],{type:MIME[ext]||'application/octet-stream'})];
+}
+const M=(n,d,acc,o,run,extra)=>Object.assign({n,d,acc,o,media:1,nopage:1,url:1,run},extra);
+const one=fn=>async fs=>[await fn((await source(fs))[0])];
+const VT={
+ v2v:M('🎬 Video ke video','Ubah format video: MP4, MOV, MKV, AVI, WebM, WMV, FLV, MPG, 3GP.',VACC,selectF('mf','Format tujuan',VF.map(f=>[f,f.toUpperCase()]))+resF+qualF+timeFields,
+   one(f=>{const[a,b]=trimArgs(),fmt=v('mf');return convert(f,a,[...b,'-vf',scaleTo(v('mr')),...vcodec(fmt,v('mq'))],fmt,'-konversi')})),
+ audio:M('🎵 Ubah / ekstrak audio','Ubah format audio atau ambil suara dari video.',VACC+','+AACC,selectF('mf','Format tujuan',['mp3','wav','m4a','ogg','flac','opus'].map(f=>[f,f.toUpperCase()]))+selectF('mb','Bitrate',[['320k','320 kbps'],['192k','192 kbps',1],['128k','128 kbps'],['64k','64 kbps']])+timeFields,
+   one(f=>{const[a,b]=trimArgs();return convert(f,a,[...b,'-vn',...acodec(v('mf'),v('mb'))],v('mf'),'-audio')})),
+ v2gif:M('🖼️ Video ke GIF','Buat GIF dari potongan video. Pilih durasi pendek agar tidak terlalu besar.',VACC,selectF('gw','Lebar',[['320','320 px'],['480','480 px',1],['640','640 px']])+selectF('gf','Frame per detik',[['8','8'],['12','12',1],['20','20']])+timeFields,
+   one(f=>{const[a,b]=trimArgs();return convert(f,a,[...b,'-vf',`fps=${v('gf')},scale=${v('gw')}:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse`,'-loop','0'],'gif','')})),
+ vcomp:M('🗜️ Kompres','Perkecil ukuran video (hasil MP4) atau audio (hasil MP3).',VACC+','+AACC,selectF('mq','Tingkat kompresi',[['28','Ringan'],['32','Sedang',1],['37','Kuat']])+resF,
+   one(f=>isAudio(f)?convert(f,[],['-vn',...acodec('mp3',{28:'128k',32:'96k',37:'64k'}[v('mq')])],'mp3','-kompres'):convert(f,[],['-vf',scaleTo(v('mr')),'-c:v','libx264','-preset','veryfast','-crf',v('mq'),'-pix_fmt','yuv420p','-c:a','aac','-b:a','96k'],'mp4','-kompres'))),
+ trim:M('✂️ Potong (trim)','Ambil bagian tertentu dari video (hasil MP4) atau audio (hasil MP3).',VACC+','+AACC,timeFields,
+   one(f=>{const[a,b]=trimArgs();if(!a.length&&!b.length)throw'Isi waktu mulai atau sampai.';return isAudio(f)?convert(f,a,[...b,'-vn',...acodec('mp3','192k')],'mp3','-potong'):convert(f,a,[...b,'-vf',scaleTo(''),...vcodec('mp4','h')],'mp4','-potong')})),
+ vcrop:M('📐 Crop video','Potong bingkai video dari tengah sesuai rasio.',VACC,selectF('cx','Rasio',[['1/1','1:1 (persegi)'],['16/9','16:9'],['9/16','9:16 (cerita/reels)'],['4/5','4:5'],['4/3','4:3']]),
+   one(f=>{const[p,q]=v('cx').split('/');return convert(f,[],['-vf',`crop=trunc(min(iw\\,ih*${p}/${q})/2)*2:trunc(min(ih\\,iw*${q}/${p})/2)*2`,...vcodec('mp4','h')],'mp4','-crop')})),
+ vrot:M('🔄 Putar & balik video','Putar video atau balik seperti cermin.',VACC,selectF('vr','Aksi',[['transpose=1','Putar 90° kanan'],['transpose=2','Putar 90° kiri'],['hflip,vflip','Putar 180°'],['hflip','Balik horizontal'],['vflip','Balik vertikal']]),
+   one(f=>convert(f,[],['-vf',v('vr')+','+scaleTo(''),...vcodec('mp4','h')],'mp4','-putar'))),
+ mute:M('🔇 Hapus suara video','Buang audio tanpa mengubah gambar.',VACC,'',
+   one(f=>{const e=extOf(f);return convert(f,[],['-an','-c:v','copy'],VF.includes(e)?e:'mp4','-tanpa-suara')})),
+ vjoin:M('🔗 Gabung video / audio','Sambung beberapa video, atau beberapa audio, sesuai urutan daftar. Video disamakan menjadi 720p.',VACC+','+AACC,'',
+   async fs=>{if(fs.length<2)throw'Pilih minimal dua file.';const aud=fs.every(isAudio);if(!aud&&fs.some(isAudio))throw'Gabungkan video dengan video, atau audio dengan audio.';
+     if(fs.reduce((t,f)=>t+f.size,0)>600*1048576)throw'Total file terlalu besar (maks. 600 MB).';
+     const files=fs.map((f,i)=>[`in${i}.${extOf(f)}`,f]),inputs=files.flatMap(x=>['-i',x[0]]);let filter='',extra=[],next=fs.length;
+     if(aud){filter=fs.map((_,i)=>`[${i}:a]`).join('')+`concat=n=${fs.length}:v=0:a=1[a]`;const r=await ff(files,[...inputs,'-filter_complex',filter,'-map','[a]',...acodec('mp3','192k'),'-y','out.mp3'],'out.mp3');return[['gabungan.mp3',new Blob([r.data],{type:MIME.mp3})]]}
+     const info=[];for(const[n,f]of files){const r=await ff([[n,f]],['-i',n],null,true),d=r.log.match(/Duration: (\d+):(\d+):([\d.]+)/);info.push({audio:/Stream #.*Audio:/.test(r.log),dur:d?+d[1]*3600+ +d[2]*60+ +d[3]:0})}
+     let chain='';info.forEach((x,i)=>{filter+=`[${i}:v]scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30,format=yuv420p[v${i}];`;
+       if(x.audio)filter+=`[${i}:a]aresample=44100,aformat=channel_layouts=stereo[a${i}];`;else{if(!x.dur)throw'Durasi salah satu video tidak terbaca.';extra.push('-f','lavfi','-t',String(x.dur),'-i','anullsrc=r=44100:cl=stereo');filter+=`[${next++}:a]anull[a${i}];`}chain+=`[v${i}][a${i}]`});
+     filter+=chain+`concat=n=${fs.length}:v=1:a=1[v][a]`;
+     const r=await ff(files,[...inputs,...extra,'-filter_complex',filter,'-map','[v]','-map','[a]',...vcodec('mp4','m'),'-y','out.mp4'],'out.mp4');return[['gabungan.mp4',new Blob([r.data],{type:MIME.mp4})]]},{multi:1,url:0}),
+ gifmk:M('🎞️ GIF maker (gambar ke GIF)','Susun beberapa gambar menjadi GIF animasi sesuai urutan daftar.','image/*',selectF('gd','Lama tiap gambar',[['0.1','0,1 detik'],['0.3','0,3 detik'],['0.5','0,5 detik',1],['1','1 detik'],['2','2 detik']])+selectF('gw','Lebar',[['320','320 px'],['480','480 px',1],['640','640 px'],['800','800 px']]),
+   async fs=>{if(fs.length<2)throw'Pilih minimal dua gambar.';if(fs.length>100)throw'Maksimal 100 gambar.';const first=await li(fs[0]),W=+v('gw'),H=Math.max(2,Math.round(W*first.height/first.width)),files=[];
+     for(let i=0;i<fs.length;i++){const im=await li(fs[i]),c=mc(W,H),x=c.getContext('2d'),r=fit(im.width,im.height,W,H,0);x.fillStyle='#fff';x.fillRect(0,0,W,H);x.drawImage(im,r.x,r.y,r.w,r.h);files.push([`f${String(i).padStart(3,'0')}.png`,await toPng(c)])}
+     const r=await ff(files,['-framerate',String(1/+v('gd')),'-i','f%03d.png','-vf','split[a][b];[a]palettegen[p];[b][p]paletteuse','-loop','0','-y','out.gif'],'out.gif');return[['animasi.gif',new Blob([r.data],{type:MIME.gif})]]},{multi:1,url:0}),
+ gif2mp4:M('🎥 GIF ke MP4','Ubah GIF animasi menjadi video MP4.','.gif','',
+   one(f=>convert(f,[],['-vf',scaleTo(''),'-c:v','libx264','-preset','veryfast','-crf','23','-pix_fmt','yuv420p','-movflags','+faststart'],'mp4','')),{url:0})
+};
+
+/* ---------- arsip ---------- */
+const tarMake=files=>{const enc=new TextEncoder(),parts=[];for(const[name,data]of files){let n=enc.encode(name),prefix=new Uint8Array(0);if(n.length>100)n=n.slice(-100);const h=new Uint8Array(512),put=(s,o)=>h.set(typeof s=='string'?enc.encode(s):s,o),oct=(x,len)=>x.toString(8).padStart(len-1,'0')+'\0';
+  put(n,0);put(oct(420,8),100);put(oct(0,8),108);put(oct(0,8),116);put(oct(data.length,12),124);put(oct(Math.floor(Date.now()/1000),12),136);put('        ',148);put('0',156);put('ustar\u000000',257);put(oct(h.reduce((a,b)=>a+b,0),7)+' ',148);parts.push(h,data,new Uint8Array((512-data.length%512)%512))}parts.push(new Uint8Array(1024));return new Blob(parts)};
+const gz=(blob,Stream)=>{if(!window[Stream])throw'Browser ini belum mendukung GZIP.';return new Response(blob.stream().pipeThrough(new window[Stream]('gzip'))).blob()};
+function tarRead(u){const dec=new TextDecoder(),str=(o,n)=>dec.decode(u.subarray(o,o+n)).replace(/\0.*$/s,''),out=[];let long='';
+  for(let p=0;p+512<=u.length;){let name=str(p,100);if(!name)break;const size=parseInt(str(p+124,12).trim()||'0',8),type=str(p+156,1),pre=str(p+257,5)=='ustar'?str(p+345,155):'';if(isNaN(size))throw'Arsip TAR rusak.';const data=u.subarray(p+512,p+512+size);p+=512+Math.ceil(size/512)*512;
+    if(type=='L'){long=dec.decode(data).replace(/\0.*$/s,'');continue}if(type&&type!='0'){long='';continue}out.push([long||(pre?pre+'/':'')+name,new Blob([data])]);long=''}
+  return out}
+const typed=(name,b)=>new Blob([b],{type:MIME[extOf({name})]||({png:'image/png',jpg:'image/jpeg',jpeg:'image/jpeg',pdf:'application/pdf',txt:'text/plain'})[extOf({name})]||'application/octet-stream'});
+const AT={
+ zipmk:{n:'🗜️ Buat arsip',d:'Satukan beberapa file menjadi ZIP atau TAR.GZ.',acc:'',multi:1,nopage:1,o:'<label>Nama arsip<input id="an" value="arsip"></label><label>Format<select id="af"><option value="zip">ZIP</option><option value="tgz">TAR.GZ</option><option value="tar">TAR</option></select></label>',
+  run:async fs=>{const used=new Set,names=fs.map(f=>{let n=f.name,i=1;while(used.has(n))n=f.name.replace(/(\.[^.]*)?$/,`-${i++}$1`);used.add(n);return n}),base=v('an').trim().replace(/[\\/:*?"<>|]/g,'')||'arsip';
+    if(v('af')=='zip'){const z=new JSZip();fs.forEach((f,i)=>z.file(names[i],f));return[[base+'.zip',await z.generateAsync({type:'blob',compression:'DEFLATE'})]]}
+    const list=[];for(let i=0;i<fs.length;i++)list.push([names[i],new Uint8Array(await buf(fs[i]))]);const tar=tarMake(list);
+    return v('af')=='tar'?[[base+'.tar',tar]]:[[base+'.tar.gz',await gz(tar,'CompressionStream')]]}},
+ unzip:{n:'📂 Ekstrak arsip',d:'Keluarkan isi ZIP, TAR, TAR.GZ, atau GZ. RAR, 7z, dan ZIP berkata sandi belum didukung.',acc:'.zip,.tar,.gz,.tgz',nopage:1,o:'',
+  run:async fs=>{const f=fs[0];if(f.size>500*1048576)throw'Arsip terlalu besar (maks. 500 MB).';let list=[];
+    if(/\.zip$/i.test(f.name)){let z;try{z=await JSZip.loadAsync(await buf(f))}catch(e){throw'ZIP rusak atau berkata sandi.'}for(const e of Object.values(z.files)){if(e.dir)continue;list.push([e.name,await e.async('blob')]);if(list.length>=300)break}}
+    else if(/\.tar$/i.test(f.name))list=tarRead(new Uint8Array(await buf(f)));
+    else{const raw=await gz(f,'DecompressionStream');list=/\.(tar\.gz|tgz)$/i.test(f.name)?tarRead(new Uint8Array(await raw.arrayBuffer())):[[f.name.replace(/\.gz$/i,''),raw]]}
+    if(!list.length)throw'Arsip kosong.';return list.slice(0,300).map(([n,b])=>[n.replace(/^\/+/,''),typed(n,b)])}}
+};
 /* ---------- mesin alat (PDF & Gambar) ---------- */
-const TT={konv:Object.assign({},T,IT)},S={konv:{cur:'word2pdf',files:[]}},GR={'Dokumen ke PDF':['word2pdf','xls2pdf','ppt2pdf','html2p','txt2pdf','img2pdf'],'PDF ke dokumen':['pdf2doc','pdf2xls','pdf2ppt','pdf2img','pdf2txt','pdf2html','ocr'],'Atur dan edit PDF':['merge','split','extract','remove','organize','rotate','crop','compress','repair','meta','pagenum','mark','sign'],'Gambar':['comp','resize','icrop','iconv','rot','wm','edit','meme','up']};
-const ok=(f,acc)=>acc.split(',').some(a=>a.startsWith('.')?f.name.toLowerCase().endsWith(a):f.type.startsWith(a.replace('*','')));
+const TT={konv:Object.assign({},T,IT,VT,AT)},S={konv:{cur:'word2pdf',files:[]}},GR={'Dokumen ke PDF':['word2pdf','xls2pdf','ppt2pdf','html2p','txt2pdf','img2pdf'],'PDF ke dokumen':['pdf2doc','pdf2xls','pdf2ppt','pdf2img','pdf2txt','pdf2html','ocr'],'Atur dan edit PDF':['merge','split','extract','remove','organize','rotate','crop','compress','repair','meta','pagenum','mark'],'Keamanan dan tanda tangan':['unlock','protect','sign','redact','compare'],'Pintar dan otomatis':['summary','translate','ask','ocrpdf','pdf2md','pextract','forms','scan','workflow'],'Video dan audio':['v2v','audio','v2gif','vcomp','trim','vcrop','vrot','mute','vjoin','gifmk','gif2mp4'],'Arsip':['zipmk','unzip'],'Gambar':['comp','resize','icrop','iconv','rot','wm','edit','meme','up']};
+const ok=(f,acc)=>!acc||acc.split(',').some(a=>a.startsWith('.')?f.name.toLowerCase().endsWith(a):f.type.startsWith(a.replace('*','')));
 function build(sec){
   const sl=$('#'+sec+' .sel');
   sl.innerHTML=Object.entries(GR).map(([g,ks])=>`<div class="grp"><h4>${g}</h4><div>${ks.map(k=>`<button data-k="${k}">${TT[sec][k].n}</button>`).join('')}</div></div>`).join('');
@@ -549,30 +957,42 @@ function pick(sec,k){
   const s=S[sec],t=TT[sec][k],R=x=>$('#'+sec+' '+x);s.cur=k;s.files=[];
   document.querySelectorAll('#'+sec+' .sel button').forEach(b=>b.classList.toggle('on',b.dataset.k==k));
   R('.body').innerHTML=`<h3>${t.n}</h3><p class="mut">${t.d}</p>
-   <label class="drop"><input type="file" class="pf" accept="${t.acc}" ${t.multi?'multiple':''}><span>Seret file ke sini atau klik untuk memilih</span></label>
-   <ul class="flist"></ul><div class="opt">${t.o}</div>
-   <button class="btn prun">Proses</button><p class="pst mut" role="status"></p><div class="pout"></div>`;
+   ${t.url?urlField:''}<label class="drop"><input type="file" class="pf" accept="${t.acc}" ${t.multi?'multiple':''}><span>Seret file ke sini atau klik untuk memilih</span></label>
+   <ul class="flist"></ul><div class="opt${t.media?' mopt':''}">${t.o}</div>${t.nopage?'':pageUI()}
+   <button class="btn prun">${t.media?'▶ Konversi':'Proses'}</button> ${t.media?'<button type="button" class="btn pstop" disabled>■ Batalkan</button>':''} <button type="button" class="lk pclear">Kosongkan</button><p class="pst mut" role="status"></p><div class="pout"></div><h3 class="ph" hidden>Pratinjau hasil</h3><div class="sub ptabs"></div><div class="prev"></div>`;
   const st=(m,e)=>{const p=R('.pst');p.textContent=m;p.style.color=e?'var(--red)':''};
-  const fl=()=>{R('.flist').innerHTML=s.files.map((f,i)=>`<li><span>${esc(f.name)} <small class="mut">${Math.ceil(f.size/1024)} KB</small></span><span>${t.multi?`<button data-u="${i}" aria-label="Naikkan">↑</button>`:''}<button data-x="${i}" aria-label="Hapus">✕</button></span></li>`).join('')};
+  const fl=()=>{if(t.changed)t.changed(s.files);R('.flist').innerHTML=s.files.map((f,i)=>`<li><span>${esc(f.name)} <small class="mut">${Math.ceil(f.size/1024)} KB</small></span><span>${t.multi?`<button data-u="${i}" aria-label="Naikkan">↑</button>`:''}<button data-x="${i}" aria-label="Hapus">✕</button></span></li>`).join('')};
   const add=l=>{l=[...l].filter(f=>ok(f,t.acc));if(!l.length)return st('Jenis file tidak sesuai untuk alat ini.',1);s.files=t.multi?s.files.concat(l):l.slice(0,1);st('');fl()};
+  if(k=='sign')signPad();
+  if(t.ui)t.ui(add);
   R('.pf').onchange=e=>{add(e.target.files);e.target.value=''};
   const z=R('.body');
-  ['dragenter','dragover'].forEach(n=>z.addEventListener(n,e=>{e.preventDefault();z.classList.add('dg')}));
-  ['dragleave','drop'].forEach(n=>z.addEventListener(n,e=>{e.preventDefault();z.classList.remove('dg')}));
-  z.addEventListener('drop',e=>add(e.dataTransfer.files));
+  z.ondragenter=z.ondragover=e=>{e.preventDefault();z.classList.add('dg')};
+  z.ondragleave=e=>{e.preventDefault();z.classList.remove('dg')};
+  z.ondrop=e=>{e.preventDefault();z.classList.remove('dg');add(e.dataTransfer.files)};
   R('.flist').onclick=e=>{const b=e.target.closest('button');if(!b)return;
     if(b.dataset.x!=null)s.files.splice(+b.dataset.x,1);
     if(b.dataset.u!=null){const i=+b.dataset.u;if(i>0)[s.files[i-1],s.files[i]]=[s.files[i],s.files[i-1]]}
     fl()};
+  R('.pclear').onclick=()=>{if(t.media)killFF();pick(sec,k)};
+  if(t.media)R('.pstop').onclick=killFF;
   R('.prun').onclick=async()=>{
-    if(!s.files.length)return st('Pilih file terlebih dahulu.',1);
-    st('Memproses…');R('.pout').innerHTML='';CS=sec;
+    const run_=R('.prun'),stop_=R('.pstop');
+    if(!s.files.length&&!(t.url&&v('murl').trim()))return st('Pilih file terlebih dahulu.',1);
+    if(t.media&&ffStop)return st('Tunggu proses video lain selesai atau batalkan dulu.',1);run_.disabled=true;if(stop_)stop_.disabled=false;st('Memproses…');R('.pout').innerHTML='';R('.ph').hidden=true;R('.ptabs').innerHTML='';R('.prev').innerHTML='';R('.prev').dataset.pv='';CS=sec;
     try{
-      const r=await t.run(s.files);
+      CS=sec;let r=await t.run(s.files);if(!t.own&&!/^(word2pdf|xls2pdf|ppt2pdf|txt2pdf|html2p)$/.test(k))r=await applyPage(r,k=='pdf2ppt'?{}:PG());
       R('.pout').innerHTML=r.map(([n,b])=>{const bl=b instanceof Blob?b:new Blob([b],{type:'application/pdf'}),u=URL.createObjectURL(bl);
         return`<a href="${u}" download="${esc(n)}">${bl.type.startsWith('image')?`<img src="${u}" alt="" height="40"> `:''}Unduh ${esc(n)}</a>`}).join('');
       st('Selesai. '+r.length+' file siap diunduh.');
+      if(s.cur!=k)return;
+      const pb=R('.prev'),pt_=R('.ptabs'),go=i=>{const[n,b]=r[i];pt_.querySelectorAll('button').forEach((x,j)=>x.classList.toggle('on',j==i));preview(b instanceof Blob?b:new Blob([b],{type:'application/pdf'}),n,pb)};
+      R('.ph').hidden=false;
+      pt_.innerHTML=r.length>1?r.map(([n])=>`<button type="button">${esc(n)}</button>`).join(''):'';
+      pt_.onclick=e=>{const x=e.target.closest('button');if(x)go([...pt_.children].indexOf(x))};
+      go(0);
     }catch(e){st('Gagal: '+(e.message||e),1)}
+    finally{run_.disabled=false;if(stop_)stop_.disabled=true}
   };
 }
 build('konv');
@@ -596,22 +1016,22 @@ let rates=null;
 const units=c=>c=='Suhu'?['°C','°F','K','°Re']:c=='Basis angka'?['Desimal','Biner','Oktal','Heksadesimal']:c=='Mata uang'?CUR:Object.keys(U[c]);
 function cv(){
   const c=$('#cvc').value,a=$('#cva').value.trim().replace(',','.'),f=$('#cvf').value,t=$('#cvt').value;let r='';
-  if(a===''){$('#cvr').value='';return}
+  if(a===''){noHow($('#cvn'));$('#cvr').value='';allCur();return}
   if(c=='Basis angka'){const B={Desimal:10,Biner:2,Oktal:8,Heksadesimal:16},n=parseInt(a,B[f]);r=isNaN(n)?'Input tidak valid':n.toString(B[t]).toUpperCase()}
   else{
     const n=parseFloat(a);if(isNaN(n)){$('#cvr').value='Input tidak valid';return}
     if(c=='Suhu'){const k=f=='°C'?n+273.15:f=='°F'?(n-32)*5/9+273.15:f=='K'?n:n*1.25+273.15;r=fmt(t=='°C'?k-273.15:t=='°F'?(k-273.15)*9/5+32:t=='K'?k:(k-273.15)*.8)}
-    else if(c=='Mata uang'){if(!rates){$('#cvr').value='';return}r=fmt(n/rates[f]*rates[t])}
+    else if(c=='Mata uang'){if(!rates){$('#cvr').value='';allCur();return}r=fmt(n/rates[f]*rates[t])}
     else r=fmt(n*U[c][f]/U[c][t]);
   }
-  $('#cvr').value=r;
+  $('#cvr').value=r;allCur();how($('#cvn'),cvSteps);
 }
 function cvFill(){
-  const c=$('#cvc').value,u=units(c),o=u.map(x=>`<option>${x}</option>`).join('');
+  const c=$('#cvc').value,u=c=='Mata uang'&&rates?Object.keys(rates):units(c),o=u.map(x=>`<option>${x}</option>`).join('');
   $('#cvf').innerHTML=o;$('#cvt').innerHTML=o;$('#cvt').selectedIndex=Math.min(1,u.length-1);$('#cvn').textContent='';
   if(c=='Mata uang'&&!rates){
     $('#cvn').textContent='Memuat kurs…';
-    fetch('https://open.er-api.com/v6/latest/USD').then(r=>r.json()).then(d=>{rates=d.rates;$('#cvn').textContent='Kurs dari open.er-api.com, diperbarui '+(d.time_last_update_utc||'').slice(0,16);cv()}).catch(()=>$('#cvn').textContent='Kurs tidak bisa dimuat. Periksa koneksi internet.');
+    fetch('https://open.er-api.com/v6/latest/USD').then(r=>r.json()).then(d=>{rates=d.rates;if($('#cvc').value=='Mata uang'){const a=$('#cvf').value,b=$('#cvt').value,o=Object.keys(rates).map(x=>`<option>${esc(x)}</option>`).join('');$('#cvf').innerHTML=o;$('#cvt').innerHTML=o;$('#cvf').value=a;$('#cvt').value=b}$('#cvn').textContent='Kurs dari open.er-api.com, diperbarui '+(d.time_last_update_utc||'').slice(0,16);cv()}).catch(()=>$('#cvn').textContent='Kurs tidak bisa dimuat. Periksa koneksi internet.');
   }
   cv();
 }
@@ -627,16 +1047,27 @@ function wc(c){
   if(c<=48)return['🌫️','Berkabut'];if(c<=57)return['🌦️','Gerimis'];if(c<=67)return['🌧️','Hujan'];
   if(c<=77)return['❄️','Salju'];if(c<=82)return['🌧️','Hujan lebat lokal'];return['⛈️','Badai petir'];
 }
+/* cuaca per jam */
+function hourly(d){
+  const h=d.hourly,box=$('#whour'),sel=$('#wday');if(!h||!box)return;
+  const start=d.current.time.slice(0,13);
+  const draw=()=>{const day=sel.value;let idx=h.time.map((_,i)=>i).filter(i=>day?h.time[i].startsWith(day):h.time[i].slice(0,13)>=start);if(!day)idx=idx.slice(0,24);
+    box.innerHTML=idx.map(i=>{const x=wc(h.weather_code[i]);return`<div><b>${!day&&h.time[i].slice(0,13)==start?'Kini':h.time[i].slice(11,16)}</b><span title="${x[1]}">${x[0]}</span><strong>${Math.round(h.temperature_2m[i])}°</strong><small>💧 ${h.precipitation_probability[i]??0}%</small><small>${Math.round(h.wind_speed_10m[i])} km/j</small></div>`}).join('');box.scrollLeft=0};
+  sel.innerHTML='<option value="">24 jam ke depan</option>'+d.daily.time.map(t=>`<option value="${esc(t)}">${new Date(t+'T12:00').toLocaleDateString('id-ID',{weekday:'long',day:'numeric',month:'short'})}</option>`).join('');
+  sel.onchange=draw;draw();
+}
 async function loadW(lat,lon,name){
   $('#wout').textContent='Memuat cuaca…';
   try{
-    const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=7`);
+    const r=await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&hourly=temperature_2m,weather_code,precipitation_probability,wind_speed_10m&timezone=auto&forecast_days=7`);
     const d=await r.json(),c=d.current,w=wc(c.weather_code);
     $('#wout').innerHTML=`<h3>${esc(name)}</h3>
      <div class="now"><div class="big">${w[0]}</div><div><div class="tp">${Math.round(c.temperature_2m)}°C</div><div>${w[1]}</div></div>
      <div class="stats"><span>Terasa ${Math.round(c.apparent_temperature)}°C</span><span>Lembap ${c.relative_humidity_2m}%</span><span>Angin ${Math.round(c.wind_speed_10m)} km/j</span></div></div>
+     <div class="hh"><h3>Cuaca per jam</h3><select id="wday" aria-label="Pilih hari"></select></div><div id="whour"></div><h3>7 hari</h3>
      <div class="fc">${d.daily.time.map((t,i)=>{const x=wc(d.daily.weather_code[i]);
       return`<div><b>${new Date(t).toLocaleDateString('id-ID',{weekday:'short',day:'numeric'})}</b><span title="${x[1]}">${x[0]}</span>${Math.round(d.daily.temperature_2m_max[i])}° / ${Math.round(d.daily.temperature_2m_min[i])}°<br><small class="mut">Hujan ${d.daily.precipitation_probability_max[i]??0}%</small></div>`}).join('')}</div>`;
+    hourly(d);
   }catch(e){$('#wout').textContent='Cuaca tidak bisa dimuat. Periksa koneksi internet lalu coba lagi.'}
 }
 async function search(){
@@ -655,6 +1086,135 @@ $('#wme').onclick=()=>{
 };
 loadW(-6.2088,106.8456,'Jakarta, Indonesia');
 
+/* ---------- cara penyelesaian ---------- */
+function how(anchor,fn){
+  let d=anchor.parentNode.querySelector('.how');let open=d?d.open:false;
+  let lines;try{lines=fn()}catch(e){lines=null}
+  if(!lines||!lines.length){if(d)d.remove();return}
+  if(!d){d=mk('details','how');d.appendChild(mk('summary',null,'📘 Lihat cara penyelesaian'));d.appendChild(mk('ol'));anchor.after(d)}
+  d.open=open;const ol=d.querySelector('ol');ol.innerHTML='';lines.forEach(l=>ol.appendChild(mk('li',null,l)));
+}
+const noHow=el=>{const d=el.parentNode.querySelector('.how');if(d)d.remove()};
+/* kalkulator ilmiah: hitung satu operasi tiap langkah */
+function sciSteps(src,deg){
+  const t=src.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').match(/\d+\.?\d*|\.\d+|asin|acos|atan|sin|cos|tan|log|ln|[a-zA-Z]|π|√|\S/g)||[];let i=0;
+  const E=()=>{let v=T_();while(t[i]=='+'||t[i]=='-'){const o=t[i++];v={o,k:[v,T_()]}}return v};
+  const T_=()=>{let v=U_();for(;;){const c=t[i];if(c=='*'||c=='/'){i++;v={o:c,k:[v,U_()]}}else if(c&&/^[\d.a-zπ√(]/i.test(c))v={o:'*',k:[v,U_()]};else return v}};
+  const U_=()=>{if(t[i]=='-'){i++;return{o:'neg',k:[U_()]}}if(t[i]=='+'){i++;return U_()}return P_()};
+  const P_=()=>{const v=Q_();if(t[i]=='^'){i++;return{o:'^',k:[v,U_()]}}return v};
+  const Q_=()=>{let v=A_();while(t[i]=='!'||t[i]=='%')v={o:t[i++],k:[v]};return v};
+  const A_=()=>{const c=t[i++];if(c===undefined)throw 0;if(/^[\d.]/.test(c))return{v:parseFloat(c)};if(c=='('){const x=E();if(t[i]==')')i++;return{o:'()',k:[x]}}if(c=='π'||c=='e')return{v:c=='π'?Math.PI:Math.E,s:c};return{o:'fn',f:c,k:[A_()]}};
+  const tree=E();
+  const n=x=>{const s=x.s||R(x.v);return(x.v<0?'('+s+')':s).replace('-','−')};
+  const SIGN={'+':' + ','-':' − ','*':' × ','/':' ÷ '};
+  const str=x=>'v'in x?n(x):x.o=='()'?'('+str(x.k[0])+')':x.o=='neg'?'−'+str(x.k[0]):x.o=='fn'?x.f+(x.k[0].o=='()'?str(x.k[0]):'('+str(x.k[0])+')'):x.o=='^'?str(x.k[0])+'^'+str(x.k[1]):x.k.length==1?str(x.k[0])+x.o:str(x.k[0])+SIGN[x.o]+str(x.k[1]);
+  const WHY={'+':'Jumlahkan','-':'Kurangkan','*':'Kalikan','/':'Bagi','^':'Hitung pangkat','!':'Hitung faktorial','%':'Ubah persen (bagi 100)',neg:'Beri tanda negatif'};
+  const out=['Soal: '+str(tree)+'. Urutan: kurung, fungsi dan pangkat, kali-bagi, lalu tambah-kurang.'];
+  const step=x=>{
+    if('v'in x)return null;
+    for(const c of x.k){const w=step(c);if(w!==null)return w}
+    const a=x.k[0],b=x.k[1];let v,why=WHY[x.o];
+    if(x.o=='()'){Object.assign(x,{v:a.v,s:a.s});delete x.o;return''}
+    if(x.o=='fn'){const rad=y=>deg?y*Math.PI/180:y,inv=y=>deg?y*180/Math.PI:y;v={sin:y=>Math.sin(rad(y)),cos:y=>Math.cos(rad(y)),tan:y=>Math.tan(rad(y)),asin:y=>inv(Math.asin(y)),acos:y=>inv(Math.acos(y)),atan:y=>inv(Math.atan(y)),ln:Math.log,log:Math.log10,'√':Math.sqrt}[x.f](a.v);why=x.f=='√'?'Hitung akar':`Hitung ${x.f}${/sin|cos|tan/.test(x.f)?' (mode '+(deg?'derajat':'radian')+')':''}`}
+    else if(x.o=='!'){v=1;for(let k=2;k<=a.v;k++)v*=k}
+    else v={'+':()=>a.v+b.v,'-':()=>a.v-b.v,'*':()=>a.v*b.v,'/':()=>a.v/b.v,'^':()=>a.v**b.v,'%':()=>a.v/100,neg:()=>-a.v}[x.o]();
+    const before=str(x);x.v=v;delete x.o;return`${why}: ${before} = ${n(x)}`;
+  };
+  let guard=0,w;
+  while(!('v'in tree)&&guard++<80){w=step(tree);if(w)out.push(w+('v'in tree?'':'  →  '+str(tree)))}
+  out.push('Hasil akhir: '+n(tree));return out;
+}
+/* eliminasi Gauss-Jordan dengan catatan operasi baris */
+function rowSteps(m){
+  const a=m.map(r=>[...r]),o=[],line=()=>a.map(r=>'['+r.map(R).join('  ')+']').join(' ');let row=0;o.push('Mulai: '+line());
+  for(let c=0;c<a[0].length&&row<a.length&&o.length<60;c++){let p=row;while(p<a.length&&Math.abs(a[p][c])<1e-10)p++;if(p==a.length)continue;
+    if(p!=row){[a[p],a[row]]=[a[row],a[p]];o.push(`Tukar baris ${p+1} dan ${row+1}: ${line()}`)}
+    const v_=a[row][c];if(v_!=1){a[row]=a[row].map(x=>x/v_);o.push(`Baris ${row+1} dibagi ${R(v_)}: ${line()}`)}
+    for(let i=0;i<a.length;i++){const f=a[i][c];if(i!=row&&Math.abs(f)>1e-10){a[i]=a[i].map((x,j)=>x-f*a[row][j]);o.push(`Baris ${i+1} − (${R(f)}) × baris ${row+1}: ${line()}`)}}row++}
+  return o;
+}
+const nums=v=>v.map(x=>num(x));
+const g_=x=>x<0?'('+R(x)+')':R(x);
+const factors=n=>{const o=[];for(let p=2;p*p<=n;p++)while(n%p==0){o.push(p);n/=p}if(n>1)o.push(n);return o};
+const rumus=(r,sub,hasil)=>['Rumus: '+r,'Masukkan angka: '+sub,'Hasil: '+hasil];
+const HOW={
+dasar:[
+ v=>sciSteps(v[0].replace(/,/g,'.'),false),
+ v=>{const[p,n]=nums(v),h=p*n/100;return[`${R(p)}% artinya ${R(p)} ÷ 100 = ${R(p/100)}`,`Kalikan dengan angkanya: ${R(p/100)} × ${R(n)} = ${R(h)}`,`Ditambah: ${R(n)} + ${R(h)} = ${R(n+h)}`,`Dikurangi: ${R(n)} − ${R(h)} = ${R(n-h)}`]},
+ v=>{const[a,b,c,d]=nums(v);return[`Samakan penyebut: ${a}/${b} = ${a*d}/${b*d} dan ${c}/${d} = ${c*b}/${b*d}`,`Jumlah: (${a*d} + ${c*b})/${b*d} = ${a*d+c*b}/${b*d} = ${frac(a*d+c*b,b*d)}`,`Kurang: (${a*d} − ${c*b})/${b*d} = ${frac(a*d-c*b,b*d)}`,`Kali: pembilang × pembilang, penyebut × penyebut = ${a*c}/${b*d} = ${frac(a*c,b*d)}`,c?`Bagi: balik pecahan kedua lalu kalikan: ${a}/${b} × ${d}/${c} = ${frac(a*d,b*c)}`:'Pembagian dengan nol tidak terdefinisi.','Sederhanakan dengan membagi atas dan bawah dengan FPB-nya.']}],
+pra:[
+ v=>{const a=list(v[0]),f=a.map(factors),all=[...new Set(f.flat())].sort((x,y)=>x-y),cnt=p=>f.map(x=>x.filter(y=>y==p).length),show=(p,k)=>k>1?p+'^'+k:''+p;
+   return a.map((n,i)=>`Faktorisasi ${n} = ${f[i].join(' × ')||n}`).concat([`FPB: ambil faktor yang dimiliki semua, pangkat terkecil: ${all.filter(p=>Math.min(...cnt(p))).map(p=>show(p,Math.min(...cnt(p)))).join(' × ')||'1'} = ${a.reduce(gcd)}`,`KPK: ambil semua faktor, pangkat terbesar: ${all.map(p=>show(p,Math.max(...cnt(p)))).join(' × ')||'1'} = ${a.reduce((x,y)=>x/gcd(x,y)*y)}`])},
+ v=>{let n=num(v[0]),p=2;const o=['Bagi terus dengan bilangan prima terkecil yang bisa.'];while(n>1&&o.length<50){if(p*p>n)p=n;if(n%p==0){o.push(`${n} ÷ ${p} = ${n/p}`);n/=p}else p++}o.push('Kumpulkan semua pembaginya.');return o},
+ v=>{const[a,b,c]=nums(v);return[`Perbandingan: ${R(a)} : ${R(b)} = ${R(c)} : x`,`Kali silang: ${R(a)} × x = ${g_(b)} × ${g_(c)} = ${R(b*c)}`,`x = ${R(b*c)} ÷ ${g_(a)} = ${R(b*c/a)}`]},
+ v=>{const[a,n]=nums(v);return[`Pangkat: ${R(a)} dikalikan dirinya sebanyak ${R(n)} kali = ${R(a**n)}`,`Akar pangkat ${R(n)} dari ${R(a)} adalah bilangan yang jika dipangkatkan ${R(n)} menghasilkan ${R(a)}.`,`Sama dengan ${g_(a)}^(1/${R(n)})`]}],
+aljabar:[
+ v=>{const[a,b,c]=nums(v);return[`${R(a)}x + ${g_(b)} = ${R(c)}`,`Pindahkan ${R(b)} ke kanan: ${R(a)}x = ${R(c)} − ${g_(b)} = ${R(c-b)}`,`Bagi kedua ruas dengan ${R(a)}: x = ${R((c-b)/a)}`,`Periksa: ${R(a)} × ${g_((c-b)/a)} + ${g_(b)} = ${R(c)}`]},
+ v=>{const[a,b,c]=nums(v);if(!a)return['Karena a = 0, ini persamaan linear: x = −c ÷ b'];const D=b*b-4*a*c,o=[`a = ${R(a)}, b = ${R(b)}, c = ${R(c)}`,`Diskriminan D = b² − 4ac = ${g_(b)}² − 4 × ${g_(a)} × ${g_(c)} = ${R(D)}`,'Rumus ABC: x = (−b ± √D) ÷ 2a'];
+   if(D>=0)o.push(`x₁ = (${R(-b)} + √${R(D)}) ÷ ${R(2*a)} = ${R((-b+Math.sqrt(D))/(2*a))}`,`x₂ = (${R(-b)} − √${R(D)}) ÷ ${R(2*a)} = ${R((-b-Math.sqrt(D))/(2*a))}`);else o.push('D < 0, jadi akarnya bilangan imajiner (i = √−1).');o.push(`Titik puncak: x = −b ÷ 2a = ${R(-b/(2*a))}, lalu masukkan ke persamaan.`);return o},
+ v=>{const[a,b,c,d,e,f]=nums(v),D=a*e-b*d;return[`(1) ${R(a)}x + ${g_(b)}y = ${R(c)}`,`(2) ${R(d)}x + ${g_(e)}y = ${R(f)}`,`Determinan D = a₁b₂ − b₁a₂ = ${R(D)}`,D?`x = (c₁b₂ − b₁c₂) ÷ D = ${R(c*e-b*f)} ÷ ${g_(D)} = ${R((c*e-b*f)/D)}`:'D = 0: garisnya sejajar atau berimpit.',D?`y = (a₁c₂ − c₁a₂) ÷ D = ${R(a*f-c*d)} ÷ ${g_(D)} = ${R((a*f-c*d)/D)}`:'Tidak ada solusi tunggal.']}],
+trigo:[
+ v=>{const d=num(v[0]),r=d*Math.PI/180;return[`Ubah ke radian: ${R(d)} × π ÷ 180 = ${R(r)}`,`Pada lingkaran satuan, sin = tinggi titik (${R(Math.sin(r))}) dan cos = jarak mendatar (${R(Math.cos(r))}).`,'tan = sin ÷ cos','csc = 1 ÷ sin, sec = 1 ÷ cos, cot = cos ÷ sin','Pembagian dengan 0 berarti tidak terdefinisi.']},
+ v=>{const[a,b]=nums(v);return[`Pythagoras: c² = a² + b² = ${R(a*a)} + ${R(b*b)} = ${R(a*a+b*b)}`,`c = √${R(a*a+b*b)} = ${R(Math.hypot(a,b))}`,`tan θ = tegak ÷ alas = ${R(b/a)}, jadi θ = arctan = ${R(Math.atan(b/a)*180/Math.PI)}°`,'Sudut lainnya = 90° − θ']},
+ v=>{const[a,b,C]=nums(v),k=Math.cos(C*Math.PI/180);return rumus('c² = a² + b² − 2ab·cos C',`c² = ${R(a*a)} + ${R(b*b)} − 2 × ${R(a)} × ${R(b)} × ${R(k)} = ${R(a*a+b*b-2*a*b*k)}`,`c = ${R(Math.sqrt(a*a+b*b-2*a*b*k))}`).concat(['Luas = ½ × a × b × sin C'])}],
+prakal:[
+ v=>{const x=num(v[1]),s=v[0].replace(/^\s*[yf](\(x\))?\s*=/i,'').replace(/(\d)\s*x/g,'$1×x').replace(/x/g,'('+x+')');return[`Ganti setiap x dengan ${R(x)}: ${s}`].concat(sciSteps(s.replace(/,/g,'.'),false).slice(1))},
+ v=>{const[a,d,n]=nums(v);return[`Aritmetika: Uₙ = a + (n−1)b = ${R(a)} + ${R(n-1)} × ${g_(d)} = ${R(a+(n-1)*d)}`,`Sₙ = n/2 × (2a + (n−1)b) = ${R(n/2)} × (${R(2*a)} + ${R((n-1)*d)}) = ${R(n/2*(2*a+(n-1)*d))}`,`Geometri: Uₙ = a × r^(n−1) = ${R(a)} × ${g_(d)}^${R(n-1)} = ${R(a*d**(n-1))}`,d==1?'Karena r = 1: Sₙ = a × n':`Sₙ = a × (r^n − 1) ÷ (r − 1) = ${R(a*(d**n-1)/(d-1))}`]},
+ v=>{const[b,x]=nums(v);return[`Cari pangkat y sehingga ${R(b)}^y = ${R(x)}`,`Ubah basis: y = log ${R(x)} ÷ log ${R(b)} = ${R(Math.log10(x))} ÷ ${R(Math.log10(b))}`,`y = ${R(Math.log(x)/Math.log(b))}`]}],
+kalkulus:[
+ v=>{const f=chk(v[0]),x=num(v[1]),h=.001;return['Turunan = kemiringan garis singgung: f′(x) = limit (f(x+h) − f(x−h)) ÷ 2h',`Ambil h kecil = ${h}: f(${R(x+h)}) = ${R(f(x+h))}, f(${R(x-h)}) = ${R(f(x-h))}`,`Selisih ÷ ${2*h} = ${R((f(x+h)-f(x-h))/(2*h))}`,'Cara aljabar untuk pangkat: turunan axⁿ adalah n·a·xⁿ⁻¹.']},
+ v=>{const f=chk(v[0]),a=num(v[1]),b=num(v[2]),n=6,h=(b-a)/n,o=['Aturan Simpson: ∫ ≈ h/3 × [f₀ + 4f₁ + 2f₂ + … + fₙ]',`Contoh dengan ${n} bagian: h = (${R(b)} − ${g_(a)}) ÷ ${n} = ${R(h)}`];for(let i=0;i<=n;i++)o.push(`f(${R(a+i*h)}) = ${R(f(a+i*h))}, bobot ${i==0||i==n?1:i%2?4:2}`);o.push(`Jumlah berbobot × h/3 = ${R(simpson(f,a,b,n))}. Hasil di atas memakai 1.000 bagian agar lebih teliti.`);return o},
+ v=>{const f=chk(v[0]),a=num(v[1]),o=[`Dekati x = ${R(a)} dari kiri dan kanan.`];[.1,.01,.001].forEach(h=>o.push(`x = ${R(a-h)} → ${R(f(a-h))}   |   x = ${R(a+h)} → ${R(f(a+h))}`));o.push('Jika kedua sisi menuju angka yang sama, itulah limitnya.');return o}],
+statistik:[
+ v=>{const t=stats(list(v[0]));return[`Urutkan data: ${t.s.map(R).join(', ')}`,`Jumlah = ${R(t.sum)}, banyak data n = ${t.n}`,`Mean = jumlah ÷ n = ${R(t.sum)} ÷ ${t.n} = ${R(t.m)}`,t.n%2?`Median = data ke-${(t.n+1)/2} = ${R(t.med)}`:`Median = rata-rata data ke-${t.n/2} dan ke-${t.n/2+1} = ${R(t.med)}`,`Modus = nilai paling sering muncul: ${t.mode}`,'Q1 dan Q3 = median setengah bawah dan setengah atas',`Varians = jumlah (x − mean)² ÷ n = (${t.s.slice(0,8).map(x=>`(${R(x)}−${R(t.m)})²`).join(' + ')}${t.n>8?' + …':''}) ÷ ${t.n} = ${R(t.vp)}`,`Simpangan baku = √varians = ${R(Math.sqrt(t.vp))} (untuk sampel, bagi dengan n−1)`]}],
+berhingga:[
+ v=>{const[n,r]=nums(v);return[`C(n,r) = n! ÷ (r! × (n−r)!) = ${n}! ÷ (${r}! × ${n-r}!) = ${nCr(n,r)}`,`P(n,r) = n! ÷ (n−r)! = ${r?Array.from({length:Math.min(r,12)},(_,i)=>n-i).join(' × ')+(r>12?' × …':''):'1'}`,'Kombinasi tidak memperhatikan urutan; permutasi memperhatikan urutan.']},
+ v=>{const[n,k,p]=nums(v),c=nCr(n,k);return rumus('P(X=k) = C(n,k) × p^k × (1−p)^(n−k)',`${c} × ${R(p)}^${k} × ${R(1-p)}^${n-k}`,`${c} × ${R(p**k)} × ${R((1-p)**(n-k))} = ${R(c*p**k*(1-p)**(n-k))}`)},
+ v=>{const[M,r,t,m]=nums(v);return rumus('A = M × (1 + r/m)^(m×t)',`${R(M)} × (1 + ${R(r/100)}/${R(m)})^(${R(m)}×${R(t)}) = ${R(M)} × ${R((1+r/100/m)**(m*t))}`,`A = ${R(M*(1+r/100/m)**(m*t))}. Bunga = A − M`)}],
+linear:[
+ v=>{const m=mat(v[0]),o=['Transpose: baris dijadikan kolom.','Rank dan invers: lakukan operasi baris (Gauss-Jordan).'];if(m.length==2&&m[0].length==2)o.push(`Determinan 2×2 = ad − bc = ${R(m[0][0])}×${g_(m[1][1])} − ${g_(m[0][1])}×${g_(m[1][0])} = ${R(m[0][0]*m[1][1]-m[0][1]*m[1][0])}`,'Invers 2×2 = (1/det) × [d −b; −c a]');return o.concat(rowSteps(m.length==m[0].length?m.map((r,i)=>r.concat(r.map((_,j)=>+(i==j)))):m))},
+ v=>{const a=mat(v[0]),b=mat(v[1]),o=['Tambah/kurang: operasikan elemen pada posisi yang sama (ukuran harus sama).','Kali: baris A dikali kolom B, lalu dijumlahkan.'];if(a[0].length==b.length)a.forEach((r,i)=>b[0].forEach((_,j)=>{if(o.length<20)o.push(`Elemen (${i+1},${j+1}) = ${r.map((x,k)=>`${g_(x)}×${g_(b[k][j])}`).join(' + ')} = ${R(r.reduce((s,x,k)=>s+x*b[k][j],0))}`)}));return o},
+ v=>['Tulis persamaan sebagai matriks lengkap, lalu ubah bagian kiri menjadi matriks identitas.'].concat(rowSteps(mat(v[0])),['Kolom terakhir adalah nilai tiap variabel.'])],
+kimia:[
+ v=>{const M=molar(v[0]),o=['Massa molar = jumlah (massa atom × banyaknya atom).','Massa atom: '+[...new Set(v[0].match(/[A-Z][a-z]?/g))].map(e=>e+' = '+MASS[e]).join(', '),`Total untuk ${v[0]} = ${R(+M.toFixed(3))} g/mol`];if(v[1].trim())o.push(`Mol = massa ÷ massa molar = ${R(num(v[1]))} ÷ ${R(+M.toFixed(3))} = ${R(+(num(v[1])/M).toPrecision(6))}`,'Partikel = mol × 6,022×10²³');return o},
+ v=>{const[a,b,c]=nums(v);return rumus('M₁V₁ = M₂V₂ → V₂ = M₁V₁ ÷ M₂',`${R(a)} × ${R(b)} ÷ ${R(c)}`,`V₂ = ${R(a*b/c)}`)},
+ v=>{const h=num(v[0]);return rumus('pH = −log[H⁺], pOH = 14 − pH',`pH = −log(${R(h)})`,`pH = ${R(+(-Math.log10(h)).toFixed(4))}`)},
+ v=>{const[n,T2,V]=nums(v);return rumus('PV = nRT → P = nRT ÷ V (R = 0,082057)',`${R(n)} × 0,082057 × ${R(T2)} ÷ ${R(V)}`,`P = ${R(+(n*.082057*T2/V).toPrecision(5))} atm`)}],
+fisika:[
+ v=>{const[u,a,t]=nums(v);return[`vₜ = v₀ + a·t = ${R(u)} + ${g_(a)} × ${R(t)} = ${R(u+a*t)} m/s`,`s = v₀·t + ½·a·t² = ${R(u*t)} + ${R(a*t*t/2)} = ${R(u*t+a*t*t/2)} m`]},
+ v=>{const[m,s,a,h]=nums(v);return[`F = m × a = ${R(m)} × ${g_(a)} = ${R(m*a)} N`,`Ek = ½ × m × v² = ½ × ${R(m)} × ${R(s*s)} = ${R(m*s*s/2)} J`,`Ep = m × g × h = ${R(m)} × 9,80665 × ${g_(h)} = ${R(m*9.80665*h)} J`,`p = m × v = ${R(m*s)} kg·m/s`]},
+ v=>{const[V,r]=nums(v);return[`I = V ÷ R = ${R(V)} ÷ ${R(r)} = ${R(V/r)} A`,`P = V × I = ${R(V)} × ${g_(V/r)} = ${R(V*V/r)} W`]}],
+datar:[
+ v=>{const[s]=nums(v);return[`Luas = s × s = ${R(s)} × ${R(s)} = ${R(s*s)}`,`Keliling = 4 × s = ${R(4*s)}`]},
+ v=>{const[p,l]=nums(v);return[`Luas = p × l = ${R(p)} × ${R(l)} = ${R(p*l)}`,`Keliling = 2 × (p + l) = 2 × ${R(p+l)} = ${R(2*p+2*l)}`]},
+ v=>{const[a,b,c]=nums(v),s=(a+b+c)/2;return[`Keliling = a + b + c = ${R(2*s)}`,`Setengah keliling s = ${R(s)}`,`Heron: Luas = √(s(s−a)(s−b)(s−c)) = √(${R(s)}×${R(s-a)}×${R(s-b)}×${R(s-c)}) = ${R(Math.sqrt(s*(s-a)*(s-b)*(s-c)))}`]},
+ v=>{const[r]=nums(v);return[`Luas = π × r² = π × ${R(r*r)} = ${R(Math.PI*r*r)}`,`Keliling = 2 × π × r = ${R(2*Math.PI*r)}`]},
+ v=>{const[a,b,t]=nums(v);return rumus('Luas = ½ × (a + b) × t',`½ × (${R(a)} + ${R(b)}) × ${R(t)}`,R((a+b)*t/2))},
+ v=>{const[a,s,t]=nums(v);return[`Luas = alas × tinggi = ${R(a)} × ${R(t)} = ${R(a*t)}`,`Keliling = 2 × (alas + sisi miring) = ${R(2*(a+s))}`]},
+ v=>{const[a,b]=nums(v);return rumus('Luas = ½ × d₁ × d₂',`½ × ${R(a)} × ${R(b)}`,R(a*b/2))}],
+ruang:[
+ v=>{const[s]=nums(v);return[`Volume = s³ = ${R(s)}³ = ${R(s**3)}`,`Luas permukaan = 6 × s² = 6 × ${R(s*s)} = ${R(6*s*s)}`]},
+ v=>{const[p,l,t]=nums(v);return[`Volume = p×l×t = ${R(p)}×${R(l)}×${R(t)} = ${R(p*l*t)}`,`Luas = 2(pl + pt + lt) = 2 × (${R(p*l)} + ${R(p*t)} + ${R(l*t)}) = ${R(2*(p*l+p*t+l*t))}`]},
+ v=>{const[r,t]=nums(v);return[`Volume = π r² t = π × ${R(r*r)} × ${R(t)} = ${R(Math.PI*r*r*t)}`,`Luas = 2πr(r + t) = 2π × ${R(r)} × ${R(r+t)} = ${R(2*Math.PI*r*(r+t))}`]},
+ v=>{const[r,t]=nums(v),s=Math.hypot(r,t);return[`Garis pelukis s = √(r² + t²) = ${R(s)}`,`Volume = ⅓πr²t = ${R(Math.PI*r*r*t/3)}`,`Luas = πr(r + s) = ${R(Math.PI*r*(r+s))}`]},
+ v=>{const[r]=nums(v);return[`Volume = 4/3 × π × r³ = 4/3 × π × ${R(r**3)} = ${R(4/3*Math.PI*r**3)}`,`Luas = 4πr² = ${R(4*Math.PI*r*r)}`]},
+ v=>{const[s,t]=nums(v),m=Math.hypot(s/2,t);return[`Volume = ⅓ × luas alas × t = ⅓ × ${R(s*s)} × ${R(t)} = ${R(s*s*t/3)}`,`Tinggi sisi tegak = √((s/2)² + t²) = ${R(m)}`,`Luas = alas + 4 segitiga = ${R(s*s)} + ${R(2*s*m)} = ${R(s*s+2*s*m)}`]},
+ v=>{const[a,b,L]=nums(v),c=Math.hypot(a,b);return[`Luas alas segitiga = ½ab = ${R(a*b/2)}`,`Volume = luas alas × panjang = ${R(a*b/2*L)}`,`Sisi miring = √(a² + b²) = ${R(c)}`,`Luas = 2 × alas + (a+b+c) × panjang = ${R(a*b+L*(a+b+c))}`]}],
+grafik:[
+ v=>{const f=chk(v[0]),a=num(v[2]),b=num(v[3]),o=['Buat tabel nilai: pilih beberapa x, hitung f(x).'];for(let i=0;i<=6;i++){const x=a+(b-a)*i/6;o.push(`x = ${R(x)} → f(x) = ${R(f(x))}`)}o.push('Letakkan titik (x, f(x)) di bidang koordinat, lalu hubungkan dengan garis halus.');return o}]
+};
+const SUHU={'°C':['C = nilai','C'],'°F':['C = (F − 32) × 5/9','F'],K:['C = K − 273,15','K'],'°Re':['C = Re × 5/4','Re']};
+function cvSteps(){
+  const c=$('#cvc').value,a=$('#cva').value.trim().replace(',','.'),f=$('#cvf').value,t=$('#cvt').value,r=$('#cvr').value;
+  if(!a||!r||/valid/.test(r)||f==t)return null;
+  const n=parseFloat(a);
+  if(c=='Basis angka'){const B={Desimal:10,Biner:2,Oktal:8,Heksadesimal:16},d=parseInt(a,B[f]),o=[];
+    if(B[f]!=10)o.push(`Ke desimal: ${[...a.toUpperCase()].reverse().map((x,i)=>`${parseInt(x,B[f])}×${B[f]}^${i}`).reverse().join(' + ')} = ${d}`);
+    if(B[t]!=10){o.push(`Bagi terus dengan ${B[t]}, catat sisanya:`);let q=Math.abs(d),k=0;while(q&&k++<40){o.push(`${q} ÷ ${B[t]} = ${Math.floor(q/B[t])} sisa ${(q%B[t]).toString(B[t]).toUpperCase()}`);q=Math.floor(q/B[t])}o.push('Baca sisa dari bawah ke atas: '+r)}return o}
+  if(c=='Suhu'){const k={'°C':n,'°F':(n-32)*5/9,K:n-273.15,'°Re':n*5/4}[f],to={'°C':`${R(k)} °C`,'°F':`F = C × 9/5 + 32 = ${r}`,K:`K = C + 273,15 = ${r}`,'°Re':`Re = C × 4/5 = ${r}`}[t];return[`Ubah dulu ke Celsius: ${SUHU[f][0]} = ${R(k)}`,'Lalu ke tujuan: '+to]}
+  if(c=='Mata uang')return rates?[`Kurs 1 ${f} = ${R(rates[t]/rates[f])} ${t}`,`${R(n)} ${f} × ${R(rates[t]/rates[f])} = ${r} ${t}`]:null;
+  return[`1 ${f} = ${R(U[c][f]/U[c][t])} ${t}`,`Kalikan: ${R(n)} × ${R(U[c][f]/U[c][t])} = ${r} ${t}`];
+}
 /* ---------- matematika ---------- */
 const num=(s,x)=>{s=String(s).trim().replace(/,/g,'.');if(!s)throw'Isi semua kolom.';try{return calc(s,false,x)}catch(e){throw'Input tidak valid: '+s}};
 const list=s=>{const a=String(s).split(/[\s,;]+/).filter(Boolean).map(t=>num(t));if(!a.length)throw'Isi daftar angka.';return a};
@@ -687,51 +1247,51 @@ const O=(n,f,r)=>[n,f,r];
 const shape=(n,labels,fn)=>O(n,labels.map(l=>[l[0],l[1]]),v=>fn(...pos(...v.map(x=>num(x)))));
 const P=Math.PI;
 const MATH=[
-['dasar','+','Matematika Dasar',[
+['dasar','➕','Matematika Dasar',[
  O('Hitung ekspresi',[['Ekspresi','(12+8)×3÷4']],([a])=>'Hasil = '+R(num(a))),
  O('Persentase',[['Persen (%)','15'],['Dari angka','200000']],([p,n])=>{p=num(p);n=num(n);return`${R(p)}% dari ${R(n)} = ${R(p*n/100)}\nDitambah: ${R(n+p*n/100)}\nDikurangi: ${R(n-p*n/100)}`}),
  O('Pecahan',[['Pembilang 1','1'],['Penyebut 1','2'],['Pembilang 2','1'],['Penyebut 2','3']],v=>{const[a,b,c,d]=v.map(int);if(!b||!d)throw'Penyebut tidak boleh 0.';return`Jumlah: ${frac(a*d+c*b,b*d)}\nKurang: ${frac(a*d-c*b,b*d)}\nKali: ${frac(a*c,b*d)}\nBagi: ${c?frac(a*d,b*c):'tidak terdefinisi'}`})]],
-['pra','÷','Pra-Aljabar',[
+['pra','➗','Pra-Aljabar',[
  O('FPB dan KPK',[['Daftar bilangan','12, 18, 24']],([s])=>{const a=list(s).map(x=>int(x));if(a.some(x=>x<=0))throw'Gunakan bilangan bulat positif.';return`FPB = ${a.reduce(gcd)}\nKPK = ${a.reduce((x,y)=>x/gcd(x,y)*y)}`}),
  O('Faktorisasi prima',[['Bilangan','360']],([s])=>{let n=int(s);if(n<2)throw'Masukkan bilangan ≥ 2.';const f={};for(let p=2;p*p<=n;p++)while(n%p==0){f[p]=(f[p]||0)+1;n/=p}if(n>1)f[n]=(f[n]||0)+1;const e=Object.entries(f);return(e.length==1&&e[0][1]==1?'Bilangan prima.\n':'')+e.map(([p,k])=>k>1?p+'^'+k:p).join(' × ')}),
  O('Perbandingan a : b = c : x',[['a','2'],['b','5'],['c','8']],v=>{const[a,b,c]=v.map(x=>num(x));if(!a)throw'a tidak boleh 0.';return'x = '+R(b*c/a)}),
  O('Pangkat dan akar',[['Bilangan','64'],['Pangkat / indeks akar','3']],v=>{const[a,n]=v.map(x=>num(x));return`Pangkat: ${R(a**n)}\nAkar: ${R(a<0&&n%2?-((-a)**(1/n)):a**(1/n))}`})]],
-['aljabar','×','Aljabar',[
+['aljabar','✖️','Aljabar',[
  O('Persamaan linear ax + b = c',[['a','3'],['b','5'],['c','20']],v=>{const[a,b,c]=v.map(x=>num(x));if(!a)throw'a tidak boleh 0.';return'x = '+R((c-b)/a)}),
  O('Persamaan kuadrat ax² + bx + c = 0',[['a','1'],['b','-5'],['c','6']],v=>quad(...v.map(x=>num(x)))),
  O('Sistem 2 variabel',[['a₁ (x)','2'],['b₁ (y)','3'],['c₁ (hasil)','12'],['a₂ (x)','1'],['b₂ (y)','-1'],['c₂ (hasil)','1']],v=>{const[a,b,c,d,e,f]=v.map(x=>num(x)),D=a*e-b*d;if(!D)return'Tidak ada solusi tunggal.';return`x = ${R((c*e-b*f)/D)}\ny = ${R((a*f-c*d)/D)}`})]],
-['trigo','⊿','Trigonometri',[
+['trigo','📐','Trigonometri',[
  O('Nilai trigonometri sudut',[['Sudut (derajat)','30']],([s])=>{const d=num(s),r=d*P/180,S=Math.sin(r),C=Math.cos(r),z=x=>Math.abs(x)<1e-12,inv=x=>z(x)?'tidak terdefinisi':R(1/x);return`sin = ${R(S)}\ncos = ${R(C)}\ntan = ${z(C)?'tidak terdefinisi':R(S/C)}\ncsc = ${inv(S)}\nsec = ${inv(C)}\ncot = ${z(S)?'tidak terdefinisi':R(C/S)}\nRadian = ${R(r)}`}),
  O('Segitiga siku-siku (2 sisi)',[['Sisi alas','3'],['Sisi tegak','4']],v=>{const[a,b]=pos(...v.map(x=>num(x))),A=Math.atan(b/a)*180/P;return`Sisi miring = ${R(Math.hypot(a,b))}\nSudut di alas = ${R(A)}°\nSudut lainnya = ${R(90-A)}°`}),
  O('Aturan cosinus (sisi ketiga)',[['Sisi a','5'],['Sisi b','7'],['Sudut apit C (°)','60']],v=>{const[a,b,C]=pos(...v.map(x=>num(x)));if(C>=180)throw'Sudut harus < 180°.';return`c = ${R(Math.sqrt(a*a+b*b-2*a*b*Math.cos(C*P/180)))}\nLuas = ${R(a*b*Math.sin(C*P/180)/2)}`})]],
-['prakal','◠','Prakalkulus',[
+['prakal','🌀','Prakalkulus',[
  O('Nilai fungsi f(x)',[['f(x)','x^2+2x-3'],['x','4']],([s,x])=>'f(x) = '+R(chk(s)(num(x)))),
  O('Barisan dan deret',[['Suku pertama a','2'],['Beda / rasio','3'],['n','10']],v=>{const a=num(v[0]),d=num(v[1]),n=int(v[2]);if(n<1)throw'n minimal 1.';return`Aritmetika: Uₙ = ${R(a+(n-1)*d)}, Sₙ = ${R(n/2*(2*a+(n-1)*d))}\nGeometri: Uₙ = ${R(a*d**(n-1))}, Sₙ = ${R(d==1?a*n:a*(d**n-1)/(d-1))}`}),
  O('Logaritma',[['Basis','2'],['Numerus','1024']],v=>{const[b,x]=pos(...v.map(t=>num(t)));if(b==1)throw'Basis tidak boleh 1.';return'Hasil = '+R(Math.log(x)/Math.log(b))})]],
-['kalkulus','∫','Kalkulus',[
+['kalkulus','♾️','Kalkulus',[
  O('Turunan di titik x (numerik)',[['f(x)','x^3'],['x','2']],([s,x])=>`f′(x) ≈ ${R(+deriv(chk(s),num(x)).toPrecision(7))}`),
  O('Integral tentu (numerik)',[['f(x)','x^2'],['Batas bawah','0'],['Batas atas','3']],([s,a,b])=>{const r=simpson(chk(s),num(a),num(b));if(!isFinite(r))throw'Fungsi tidak terdefinisi pada selang ini.';return'∫ f(x) dx ≈ '+R(+r.toPrecision(8))}),
  O('Limit x → a (numerik)',[['f(x)','(x^2-1)/(x-1)'],['a','1']],([s,a])=>{const f=chk(s);a=num(a);const l=f(a-1e-6),r=f(a+1e-6);if(!isFinite(l)||!isFinite(r)||Math.abs(l-r)>1e-3*Math.max(1,Math.abs(l)))return`Limit kiri ≈ ${R(l)}\nLimit kanan ≈ ${R(r)}\nLimit tidak ada atau tak hingga.`;return'Limit ≈ '+R(+((l+r)/2).toPrecision(6))})]],
-['statistik','ılı','Statistika',[
+['statistik','📊','Statistika',[
  O('Ringkasan data',[['Data (pisahkan koma/spasi, desimal pakai titik)','7, 8, 8, 9, 10, 6','area']],([s])=>{const t=stats(list(s));return`n = ${t.n}\nJumlah = ${R(t.sum)}\nMean = ${R(t.m)}\nMedian = ${R(t.med)}\nModus = ${t.mode}\nMin / Maks = ${R(t.s[0])} / ${R(t.s[t.n-1])}\nQ1 / Q3 = ${R(t.q1)} / ${R(t.q3)}\nVarians populasi = ${R(t.vp)}\nSimpangan baku populasi = ${R(Math.sqrt(t.vp))}\nSimpangan baku sampel = ${R(Math.sqrt(t.vs))}`})]],
-['berhingga','Σ','Matematika Berhingga',[
+['berhingga','🎲','Matematika Berhingga',[
  O('Permutasi dan kombinasi',[['n','10'],['r','3']],v=>{const[n,r]=v.map(int),c=nCr(n,r);let p=1;for(let i=n-r+1;i<=n;i++)p*=i;return`C(n,r) = ${c}\nP(n,r) = ${p}`}),
  O('Peluang binomial',[['n percobaan','10'],['k sukses','3'],['p peluang (0–1)','0.5']],v=>{const n=int(v[0]),k=int(v[1]),p=num(v[2]);if(p<0||p>1)throw'p harus 0 sampai 1.';return'P(X = k) = '+R(nCr(n,k)*p**k*(1-p)**(n-k))}),
  O('Bunga majemuk',[['Modal awal','1000000'],['Bunga per tahun (%)','6'],['Lama (tahun)','5'],['Kali dibungakan per tahun','12']],v=>{const[M,r,t,m]=v.map(x=>num(x));if(!(m>0))throw'Frekuensi harus > 0.';const A=M*(1+r/100/m)**(m*t);return`Nilai akhir = ${A.toLocaleString('id-ID',{maximumFractionDigits:2})}\nBunga = ${(A-M).toLocaleString('id-ID',{maximumFractionDigits:2})}`})]],
-['linear','[·]','Aljabar Linear',[
+['linear','🔲','Aljabar Linear',[
  O('Analisis matriks',[['Matriks A (baris baru = baris matriks)','2 1\n5 3','area']],([s])=>{const m=mat(s),t=m[0].map((_,j)=>m.map(r=>r[j]));let o=`Transpose:\n${show_(t)}\nRank = ${rref(m).rank}`;if(m.length==m[0].length){const d=rref(m).det;o+='\nDeterminan = '+R(d);const n=m.length,r=rref(m.map((x,i)=>x.concat(x.map((_,j)=>+(i==j)))));o+=Math.abs(d)>1e-10?'\nInvers:\n'+show_(r.a.map(x=>x.slice(n))):'\nTidak punya invers.'}return o}),
  O('Operasi dua matriks',[['Matriks A','1 2\n3 4','area'],['Matriks B','5 6\n7 8','area']],([x,y])=>{const a=mat(x),b=mat(y),same=a.length==b.length&&a[0].length==b[0].length;let o=same?`A + B:\n${show_(a.map((r,i)=>r.map((v,j)=>v+b[i][j])))}\nA − B:\n${show_(a.map((r,i)=>r.map((v,j)=>v-b[i][j])))}\n`:'Ukuran berbeda: tidak bisa dijumlahkan.\n';o+=a[0].length==b.length?'A × B:\n'+show_(a.map(r=>b[0].map((_,j)=>r.reduce((s,v,k)=>s+v*b[k][j],0)))):'A × B tidak bisa dihitung.';return o}),
  O('Sistem persamaan linear',[['Matriks lengkap [A | b]','1 1 1 6\n0 2 5 -4\n2 5 -1 27','area']],([s])=>{const m=mat(s),n=m[0].length-1;if(n<1)throw'Minimal 2 kolom.';const r=rref(m);if(r.a.some(x=>x.slice(0,n).every(v=>Math.abs(v)<1e-9)&&Math.abs(x[n])>1e-9))return'Tidak ada solusi.';if(rref(m.map(x=>x.slice(0,n))).rank<n)return'Solusi tak hingga banyak.';return r.a.slice(0,n).map((x,i)=>`x${i+1} = ${R(x[n])}`).join('\n')})]],
-['kimia','⚗','Kimia',[
+['kimia','⚗️','Kimia',[
  O('Massa molar',[['Rumus kimia','CuSO4·5H2O'],['Massa zat (gram, boleh kosong)','']],([f,g])=>{const M=molar(f);return`Massa molar = ${R(+M.toFixed(3))} g/mol`+(g.trim()?`\nJumlah mol = ${R(+(num(g)/M).toPrecision(6))}\nJumlah partikel = ${(num(g)/M*6.02214076e23).toExponential(4)}`:'')}),
  O('Pengenceran M₁V₁ = M₂V₂',[['M₁','2'],['V₁','50'],['M₂','0.5']],v=>{const[a,b,c]=pos(...v.map(x=>num(x)));return'V₂ = '+R(a*b/c)}),
  O('pH larutan (asam/basa kuat, 25 °C)',[['Konsentrasi H⁺ (mol/L)','0.001']],([s])=>{const[h]=pos(num(s)),p=-Math.log10(h);return`pH = ${R(+p.toFixed(4))}\npOH = ${R(+(14-p).toFixed(4))}`}),
  O('Gas ideal: tekanan',[['Mol (n)','1'],['Suhu (K)','273.15'],['Volume (L)','22.4']],v=>{const[n,T_,V]=pos(...v.map(x=>num(x)));return'P = '+R(+(n*0.082057*T_/V).toPrecision(5))+' atm'})]],
-['fisika','❃','Fisika',[
+['fisika','⚛️','Fisika',[
  O('Gerak lurus berubah beraturan',[['Kecepatan awal (m/s)','0'],['Percepatan (m/s²)','2'],['Waktu (s)','5']],v=>{const[u,a,t]=v.map(x=>num(x));return`Kecepatan akhir = ${R(u+a*t)} m/s\nPerpindahan = ${R(u*t+a*t*t/2)} m`}),
  O('Gaya dan energi',[['Massa (kg)','10'],['Kecepatan (m/s)','5'],['Percepatan (m/s²)','2'],['Ketinggian (m)','3']],v=>{const[m,s,a,h]=v.map(x=>num(x));return`Gaya F = ${R(m*a)} N\nEnergi kinetik = ${R(m*s*s/2)} J\nEnergi potensial = ${R(m*9.80665*h)} J\nMomentum = ${R(m*s)} kg·m/s`}),
  O('Hukum Ohm',[['Tegangan (V)','12'],['Hambatan (Ω)','4']],v=>{const V=num(v[0]),[r]=pos(num(v[1]));return`Arus = ${R(V/r)} A\nDaya = ${R(V*V/r)} W`})]],
-['datar','△','Bangun Datar',[
+['datar','🔺','Bangun Datar',[
  shape('Persegi',[['Sisi','5']],s=>`Luas = ${R(s*s)}\nKeliling = ${R(4*s)}`),
  shape('Persegi panjang',[['Panjang','8'],['Lebar','5']],(p,l)=>`Luas = ${R(p*l)}\nKeliling = ${R(2*(p+l))}`),
  shape('Segitiga (3 sisi)',[['Sisi a','3'],['Sisi b','4'],['Sisi c','5']],(a,b,c)=>{if(a+b<=c||a+c<=b||b+c<=a)throw'Sisi tidak membentuk segitiga.';const s=(a+b+c)/2;return`Luas = ${R(Math.sqrt(s*(s-a)*(s-b)*(s-c)))}\nKeliling = ${R(2*s)}`}),
@@ -762,8 +1322,7 @@ function mathMenu(){
   const on=MATH.filter(c=>!CFG.offMath.includes(c[0]));
   if(!on.some(c=>c[0]==mcat)){mcat=on[0]?on[0][0]:'';mop=0}
   const cur=on.find(c=>c[0]==mcat);
-  $('#mdd').innerHTML=cur?`<span>${cur[1]}</span>${cur[2]}<i>▴</i>`:'Tidak ada kategori aktif';
-  $('#mgrid').innerHTML=on.map(c=>`<button data-c="${c[0]}" class="${c[0]==mcat?'on':''}"><span>${c[1]}</span>${c[2]}</button>`).join('');
+  $('#mgrid').innerHTML=on.map(c=>`<button type="button" data-c="${c[0]}" class="${c[0]==mcat?'on':''}">${c[1]} ${c[2]}</button>`).join('');
   mathForm();
 }
 function mathForm(){
@@ -773,10 +1332,9 @@ function mathForm(){
   box.innerHTML=`<div class="sub">${cur[3].map((o,i)=>`<button data-o="${i}" class="${i==mop?'on':''}">${o[0]}</button>`).join('')}</div><div class="opt">${op[1].map(f=>`<label>${f[0]}${f[2]?`<textarea>${esc(f[1])}</textarea>`:`<input value="${esc(f[1])}">`}</label>`).join('')}</div><button class="btn" id="mrun">Hitung</button><pre id="mout" role="status"></pre><div id="mcv"></div>`;
   box.querySelector('.sub').onclick=e=>{const b=e.target.closest('button');if(b){mop=+b.dataset.o;mathForm()}};
   $('#mrun').onclick=()=>{const out={};$('#mcv').innerHTML='';$('#mout').classList.remove('err');
-    try{$('#mout').textContent=op[2]([...box.querySelectorAll('.opt input,.opt textarea')].map(e=>e.value),out);if(out.canvas)$('#mcv').appendChild(out.canvas)}
+    noHow($('#mout'));try{const vals=[...box.querySelectorAll('.opt input,.opt textarea')].map(e=>e.value);$('#mout').textContent=op[2](vals,out);if(out.canvas)$('#mcv').appendChild(out.canvas);how($('#mout'),()=>HOW[mcat][mop](vals))}
     catch(e){$('#mout').textContent=typeof e=='string'?e:'Tidak bisa dihitung. Periksa input.';$('#mout').classList.add('err')}};
 }
-$('#mdd').onclick=()=>{$('#mgrid').hidden=!$('#mgrid').hidden};
 $('#mgrid').onclick=e=>{const b=e.target.closest('button');if(b){mcat=b.dataset.c;mop=0;mathMenu()}};
 /* ---------- lembar (stack) ---------- */
 const sheet=$('#sheet'),panel=$('#panel');let cur='',lastFocus=null;
@@ -819,9 +1377,10 @@ function setTab(t){
 }
 $('#ctabs').onclick=e=>{const b=e.target.closest('button');if(b)setTab(b.dataset.s)};
 const imt=()=>{const w=parseFloat($('#iw').value.replace(',','.')),h=parseFloat($('#ih').value.replace(',','.'))/100;
-  if(!(w>0&&h>0)){$('#ires').textContent='Isi berat dan tinggi badan.';return}
+  if(!(w>0&&h>0)){noHow($('#ires'));$('#ires').textContent='Isi berat dan tinggi badan.';return}
   const b=w/(h*h),k=b<18.5?'Berat badan kurang':b<25?'Normal':b<30?'Berat badan berlebih':'Obesitas';
-  $('#ires').textContent=`IMT ${b.toFixed(1)}: ${k} (kategori WHO)\nRentang berat normal: ${(18.5*h*h).toFixed(1)} – ${(24.9*h*h).toFixed(1)} kg`};
+  $('#ires').textContent=`IMT ${b.toFixed(1)}: ${k} (kategori WHO)\nRentang berat normal: ${(18.5*h*h).toFixed(1)} – ${(24.9*h*h).toFixed(1)} kg`;
+  how($('#ires'),()=>[`Ubah tinggi ke meter: ${h} m`,`IMT = berat ÷ tinggi² = ${w} ÷ (${h} × ${h}) = ${w} ÷ ${(h*h).toFixed(4)} = ${b.toFixed(1)}`,'Kategori WHO: <18,5 kurang; 18,5–24,9 normal; 25–29,9 berlebih; ≥30 obesitas',`Berat normal = 18,5 × tinggi² sampai 24,9 × tinggi²`])};
 $('#iw').oninput=$('#ih').oninput=imt;
 
 /* ---------- terapkan pengaturan ---------- */
@@ -834,12 +1393,13 @@ function applyCfg(){
   $('.logo').innerHTML=esc(w.join(' '))+(last?' <b>'+esc(last)+'</b>':'');
   document.title=CFG.name;
   $('#notice').textContent=CFG.notice;$('#notice').hidden=!CFG.notice;
-  $('#tiles').innerHTML=CFG.menus.filter(m=>m.on).map(m=>`<button data-t="${m.id}"><span>${esc(m.icon)}</span>${esc(m.label)}</button>`).join('')+links().map(a=>`<button data-u="${esc(a[2])}"><span>${esc(a[0])}</span>${esc(a[1])}</button>`).join('');
+  const tile=m=>`<button data-t="${m.id}"><span>${esc(m.icon)}</span>${esc(m.label)}</button>`;
+  $('#tiles').innerHTML=CFG.menus.filter(m=>m.on&&m.id!='sup').map(tile).join('')+links().map(a=>`<button data-u="${esc(a[2])}"><span>${esc(a[0])}</span>${esc(a[1])}</button>`).join('')+CFG.menus.filter(m=>m.on&&m.id=='sup').map(tile).join('');
   CFG.menus.forEach(m=>{const h=$('#'+m.id+' h2');if(h)h.textContent=m.label});
   $('#about').textContent=CFG.about;$('#contact').textContent=CFG.contact;
   $('#qr').alt='QRIS '+CFG.name;
   $('#fauth').textContent=CFG.author;$('#fname').textContent=CFG.name;
-  setQr();setTab(tab);mathMenu();drawCal();if(sel)dayInfo();
+  setQr();setTab(tab);if(ltab=='buku')libTab('buku');mathMenu();drawCal();if(sel)dayInfo();
 }
 $('#tiles').onclick=e=>{const b=e.target.closest('button');if(!b)return;b.dataset.u?window.open(b.dataset.u,'_blank','noopener'):show(b.dataset.t)};
 
@@ -863,7 +1423,8 @@ function adminView(){
   <div class="card opt"><h3>Tampilan</h3>${F('name','Nama aplikasi')}${F('author','Nama di footer')}${F('accent','Warna utama','color')}${F('bg','URL gambar latar (opsional)')}${F('notice','Pengumuman di halaman utama')}</div>
   <div class="card opt"><h3>Menu utama</h3><div id="amenus">${CFG.menus.map(mrow).join('')}</div>${F('links','Menu tautan tambahan, satu per baris: ikon | nama | https://…','area')}</div>
   <div class="card opt"><h3>Tab kalkulator</h3>${checks('offTabs',TABS.map(t=>[t[0],t[2]]))}<h3>Kategori matematika</h3>${checks('offMath',MATH.map(c=>[c[0],c[2]]))}</div>
-  <div class="card opt"><h3>Kalender</h3>${F('events','Hari tambahan, satu per baris: 2027-03-01 Nama acara (atau 03-01 untuk tiap tahun). Awali nama dengan ! untuk tanggal merah.','area')}</div>
+  <div class="card opt"><h3>Kalender</h3>${F('hoff','Koreksi tanggal Hijriah (hari, mis. -1, 0, 1)','number')}${F('events','Hari tambahan, satu per baris: 2027-03-01 Nama acara (atau 03-01 untuk tiap tahun). Awali nama dengan ! untuk tanggal merah.','area')}</div>
+  <div class="card opt"><h3>Perpustakaan</h3>${F('books','Buku untuk koleksi bersama, satu per baris: Judul | Penulis | https://… (PDF/EPUB). Hanya buku yang boleh Anda bagikan.','area')}</div>
   <div class="card opt"><h3>Informasi Kami</h3>${F('about','Teks informasi','area')}${F('contact','Kontak','area')}${F('qris','URL gambar QRIS')}<label>Atau unggah gambar QRIS<input type="file" id="aqr" accept="image/*"></label></div>
   <div class="card opt"><h3>Keamanan dan data</h3><label>PIN baru (kosongkan jika tidak diganti)<input id="anpin" type="password" autocomplete="new-password"></label>
    <div class="pout"><button class="lk" id="ahist">Hapus riwayat kalkulator</button><button class="lk" id="anote">Hapus semua catatan kalender</button><button class="lk" id="areset">Kembalikan pengaturan awal</button></div></div>
@@ -889,7 +1450,374 @@ function adminView(){
   $('#areset').onclick=()=>{if(!confirm('Kembalikan semua pengaturan ke awal?'))return;try{localStorage.removeItem('alatEvoCfg')}catch(e){}CFG=clean(SITE);authed=false;applyCfg();adminView()};
 }
 $('#adm').onclick=()=>{adminView();show('admin')};
+/* ---------- pratinjau & pelihat dokumen ---------- */
+const mk=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e};
+/* konten HTML dari dokumen selalu ditaruh di iframe sandbox (skrip tidak dijalankan) */
+const frame=(box,html)=>{const f=mk('iframe','pvf');f.setAttribute('sandbox','');f.title='Pratinjau dokumen';f.srcdoc=`<!DOCTYPE html><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'"><style>body{font:14px/1.6 system-ui,sans-serif;margin:16px;background:#fff;color:#111;overflow-wrap:break-word}table{border-collapse:collapse}td,th{border:1px solid #bbb;padding:3px 8px}img{max-width:100%}pre{white-space:pre-wrap}</style>${html}`;box.appendChild(f)};
+const textBox=(box,t)=>{box.appendChild(mk('pre','pvt',t.length>200000?t.slice(0,200000)+'\n… (dipotong)':t||'(kosong)'))};
+const note=(box,t)=>box.appendChild(mk('p','mut',t));
+const xmlText=x=>{const d=new DOMParser().parseFromString(x,'application/xml');return[...d.getElementsByTagName('*')].filter(e=>['p','h'].includes(e.localName)).map(e=>e.textContent).join('\n')};
+let pvSeq=0;
+async function preview(file,name,box){
+  const id=String(++pvSeq);box.dataset.pv=id;
+  (box._urls||[]).forEach(u=>URL.revokeObjectURL(u));box._urls=[];box.innerHTML='';
+  const wrap=mk('div','pv');box.appendChild(wrap);note(wrap,'Memuat pratinjau…');
+  const out=mk('div'),url=b=>{const u=URL.createObjectURL(b);box._urls.push(u);return u};
+  const ext=(name.match(/\.([^.]+)$/)||[,''])[1].toLowerCase(),type=file.type||'';
+  const media=(tag,mime)=>{const m=mk(tag);m.controls=true;m.src=url(mime?new Blob([file],{type:mime}):file);m.onerror=()=>note(out,'Browser ini tidak bisa memutar format tersebut.');out.appendChild(m)};
+  try{
+    if(file.size>60*1048576)note(out,'File lebih dari 60 MB, terlalu besar untuk dipratinjau.');
+    else if(ext=='pdf'||type=='application/pdf'){
+      const d=await pdfDoc(file),n=Math.min(d.numPages,20);
+      note(out,d.numPages+' halaman'+(d.numPages>n?' (menampilkan '+n+' pertama)':''));
+      for(let i=1;i<=n;i++){const p=await d.getPage(i),vp=p.getViewport({scale:1.4}),c=mc(vp.width,vp.height);await p.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;if(box.dataset.pv!=id)return;out.appendChild(c)}
+    }
+    else if(type.startsWith('image/')||/^(png|jpe?g|gif|webp|bmp|svg|avif|ico)$/.test(ext)){const i=mk('img');i.alt=name;i.onerror=()=>note(out,'Gambar tidak bisa ditampilkan.');i.src=url(ext=='svg'?new Blob([file],{type:'image/svg+xml'}):file);out.appendChild(i)}
+    else if(type.startsWith('video/')||/^(mp4|webm|mov|mkv|ogv|m4v)$/.test(ext))media('video');
+    else if(type.startsWith('audio/')||/^(mp3|wav|ogg|m4a|aac|flac|opus)$/.test(ext))media('audio');
+    else if(ext=='docx')frame(out,(await mammoth.convertToHtml({arrayBuffer:await buf(file)})).value);
+    else if(/^(xlsx|xlsm|xlsb|xls|ods|csv|tsv)$/.test(ext)){
+      const wb=XLSX.read(await buf(file),{type:'array',sheetRows:500,raw:/^(csv|tsv)$/.test(ext)});
+      frame(out,wb.SheetNames.map(n=>'<h3>'+esc(n)+'</h3><table>'+XLSX.utils.sheet_to_json(wb.Sheets[n],{header:1,defval:''}).map(r=>'<tr>'+Array.from(r,c=>'<td>'+esc(c==null?'':c)+'</td>').join('')+'</tr>').join('')+'</table>').join(''));
+      note(out,'Maksimal 500 baris per sheet.');
+    }
+    else if(/^(html?|xhtml)$/.test(ext))frame(out,await file.text());
+    else{
+      const head=new Uint8Array(await file.slice(0,4096).arrayBuffer()),isZip=head[0]==80&&head[1]==75;
+      if(isZip){
+        const z=await JSZip.loadAsync(await buf(file)),all=Object.keys(z.files).filter(n=>!z.files[n].dir),num_=n=>+(n.match(/\d+(?=\.\w+$)/)||[0])[0];
+        const read=async ns=>{const r=[];for(const n of ns)r.push(xmlText(await z.files[n].async('string')));return r};
+        if(ext=='pptx'){const s=await read(all.filter(n=>/^ppt\/slides\/slide\d+\.xml$/.test(n)).sort((a,b)=>num_(a)-num_(b)));note(out,'Teks tiap slide (desain dan gambar tidak ditampilkan).');textBox(out,s.map((t,i)=>'— Slide '+(i+1)+' —\n'+t).join('\n\n'))}
+        else if(/^od[tpg]$/.test(ext)&&z.files['content.xml']){note(out,'Hanya teks yang ditampilkan.');textBox(out,(await read(['content.xml']))[0])}
+        else if(ext=='epub'){const t=[];for(const n of all.filter(n=>/\.x?html?$/i.test(n)).sort().slice(0,80))t.push(new DOMParser().parseFromString(await z.files[n].async('string'),'text/html').body.textContent.trim());note(out,'Hanya teks yang ditampilkan.');textBox(out,t.join('\n\n'))}
+        else{note(out,'Arsip berisi '+all.length+' file:');textBox(out,all.join('\n'))}
+      }else{
+        const wide=head[0]==255&&head[1]==254;
+        const binary=!wide&&head.some(c=>c<9||(c>13&&c<32&&c!=27));
+        if(!binary){let t=new TextDecoder(wide?'utf-16le':'utf-8').decode(await buf(file.slice(0,400000)));
+          if(ext=='rtf')t=t.replace(/\{\\(?:\*|fonttbl|colortbl|stylesheet|info)(?:[^{}]|\{[^{}]*\})*\}/g,'').replace(/\\par[d]?\b ?/g,'\n').replace(/\\'[0-9a-f]{2}/gi,'').replace(/\\[a-z]+-?\d* ?/gi,'').replace(/[{}]/g,'');
+          if(ext=='json')try{t=JSON.stringify(JSON.parse(t),null,2)}catch(e){}
+          textBox(out,t)}
+        else{
+          const b=new Uint8Array(await buf(file.slice(0,300000)));
+          const found=(new TextDecoder('latin1').decode(b).match(/[\x20-\x7e]{5,}/g)||[]).concat(new TextDecoder('utf-16le').decode(b).match(/[\x20-\x7e]{5,}/g)||[]);
+          note(out,`Format .${ext||'?'} tidak bisa ditampilkan utuh di browser. Berikut teks yang terbaca dan isi mentahnya.`);
+          textBox(out,found.slice(0,2000).join('\n'));
+          const hex=[];for(let i=0;i<Math.min(512,b.length);i+=16){const r=[...b.slice(i,i+16)];hex.push(i.toString(16).padStart(6,'0')+'  '+r.map(c=>c.toString(16).padStart(2,'0')).join(' ').padEnd(48)+' '+r.map(c=>c>31&&c<127?String.fromCharCode(c):'.').join(''))}
+          textBox(out,hex.join('\n'));
+        }
+      }
+    }
+  }catch(e){out.innerHTML='';note(out,'Pratinjau gagal. File mungkin rusak, terkunci, atau butuh koneksi internet.')}
+  if(box.dataset.pv!=id)return;
+  wrap.innerHTML='';wrap.appendChild(out);
+}
+let vfile=null;
+function openDoc(f){
+  if(!f)return;vfile=f;
+  $('#vinfo').textContent=f.name+' · '+(f.size<1048576?Math.ceil(f.size/1024)+' KB':(f.size/1048576).toFixed(1)+' MB');
+  const a=$('#vdl');URL.revokeObjectURL(a.href);a.href=URL.createObjectURL(f);a.download=f.name;a.hidden=false;
+  preview(f,f.name,$('#vout'));
+}
+$('#vf').onchange=e=>{openDoc(e.target.files[0]);e.target.value=''};
+['dragover','drop'].forEach(n=>$('#view').addEventListener(n,e=>{e.preventDefault();if(n=='drop')openDoc(e.dataTransfer.files[0])}));
+
+/* ---------- tanda tangan gambar langsung ---------- */
+function signPad(){
+  const c=$('#konv #pad');if(!c)return;
+  const x=c.getContext('2d');let strokes=[],now_=null;
+  const paint=()=>{x.clearRect(0,0,c.width,c.height);x.lineCap=x.lineJoin='round';strokes.forEach(s=>{x.strokeStyle=x.fillStyle=s.c;x.lineWidth=s.w;x.beginPath();if(s.p.length<2){x.arc(...s.p[0],s.w/2,0,7);x.fill();return}x.moveTo(...s.p[0]);for(let i=1;i<s.p.length-1;i++)x.quadraticCurveTo(...s.p[i],(s.p[i][0]+s.p[i+1][0])/2,(s.p[i][1]+s.p[i+1][1])/2);x.lineTo(...s.p[s.p.length-1]);x.stroke()});c.dataset.ink=strokes.length?'1':''};
+  const at=e=>{const r=c.getBoundingClientRect();return[(e.clientX-r.left)*c.width/r.width,(e.clientY-r.top)*c.height/r.height]};
+  c.onpointerdown=e=>{e.preventDefault();c.setPointerCapture(e.pointerId);now_={c:$('#konv #pc').value,w:+$('#konv #pw').value,p:[at(e)]};strokes.push(now_);paint()};
+  c.onpointermove=e=>{if(now_){now_.p.push(at(e));paint()}};
+  c.onpointerup=c.onpointercancel=()=>now_=null;
+  $('#konv #pundo').onclick=()=>{strokes.pop();paint()};
+  $('#konv #pclr').onclick=()=>{strokes=[];paint()};
+}
+/* potong ruang kosong di sekitar coretan */
+async function padImage(){
+  const c=$('#konv #pad');if(!c||!c.dataset.ink)return null;
+  const d=c.getContext('2d').getImageData(0,0,c.width,c.height).data;let a=c.width,b=c.height,e=0,f=0;
+  for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++)if(d[(y*c.width+x)*4+3]){a=Math.min(a,x);b=Math.min(b,y);e=Math.max(e,x);f=Math.max(f,y)}
+  const o=mc(e-a+9,f-b+9);o.getContext('2d').drawImage(c,a-4,b-4,o.width,o.height,0,0,o.width,o.height);
+  return new File([await toPng(o)],'tanda-tangan.png',{type:'image/png'});
+}
+
+/* ---------- nilai di semua mata uang ---------- */
+let curNames=null;try{curNames=new Intl.DisplayNames(['id'],{type:'currency'})}catch(e){}
+const curName=c=>{try{return curNames?curNames.of(c):c}catch(e){return c}};
+function allCur(){
+  const box=$('#allcur'),on=$('#cvc').value=='Mata uang';box.hidden=!on;if(!on)return;
+  const n=parseFloat($('#cva').value.trim().replace(',','.')),f=$('#cvf').value,q=$('#curq').value.trim().toLowerCase();
+  if(!rates||isNaN(n)){$('#curlist').innerHTML=`<li class="mut">${rates?'Masukkan jumlah yang valid.':'Menunggu kurs…'}</li>`;return}
+  $('#curh').textContent=`Nilai ${n.toLocaleString('id-ID')} ${f} di semua mata uang`;
+  $('#curlist').innerHTML=Object.keys(rates).filter(c=>c!=f&&(c+' '+curName(c)).toLowerCase().includes(q)).map(c=>{const v_=n/rates[f]*rates[c];return`<li><span><b>${esc(c)}</b> <small class="mut">${esc(curName(c))}</small></span><span>${v_.toLocaleString('id-ID',Math.abs(v_)>=1?{maximumFractionDigits:2}:{maximumSignificantDigits:4})}</span></li>`}).join('')||'<li class="mut">Tidak ditemukan.</li>';
+}
+$('#curq').oninput=allCur;
+/* ---------- Perpustakaan ---------- */
+const idb=()=>new Promise((r,j)=>{const q=indexedDB.open('alatEvoPustaka',1);q.onupgradeneeded=()=>q.result.createObjectStore('buku',{keyPath:'id',autoIncrement:true});q.onsuccess=()=>r(q.result);q.onerror=()=>j(q.error)});
+const store=async(mode,fn)=>{const db=await idb();return new Promise((r,j)=>{const t=db.transaction('buku',mode),q=fn(t.objectStore('buku'));t.oncomplete=()=>{db.close();r(q&&q.result)};t.onerror=t.onabort=()=>{db.close();j(t.error)}})};
+const mem=(k,v)=>{if(v===undefined)return ls.get('evoLib_'+k);ls.set('evoLib_'+k,String(v))};
+const getJson=async u=>{const r=await fetch(u);if(!r.ok)throw 0;return r.json()};
+const LT=[['buku','📚 Buku'],['kitab','📜 Kitab']];
+let ltab='buku',lseq=0;
+const lb=()=>$('#lbody');
+const fail=(box,msg,url)=>{box.innerHTML='';note(box,msg);if(url){const a=mk('a','lk','Buka situs sumbernya');a.href=url;a.target='_blank';a.rel='noopener';box.appendChild(a)}};
+function libTab(t){
+  ltab=t;lseq++;$('#ltabs').innerHTML=LT.map(([k,n])=>`<button type="button" data-l="${k}" class="${k==t?'on':''}">${n}</button>`).join('');
+  lb().innerHTML='';({buku:shelf,kitab})[t]();
+}
+$('#ltabs').onclick=e=>{const b=e.target.closest('button');if(b)libTab(b.dataset.l)};
+const row=(title,sub,onclick)=>{const b=mk('button','item');b.type='button';b.appendChild(mk('b',null,title));if(sub)b.appendChild(mk('small','mut',sub));b.onclick=onclick;return b};
+const back=(label,fn)=>{const b=mk('button','lk','‹ '+label);b.type='button';b.onclick=fn;return b};
+const top_=()=>{$('#sbody').scrollTop=0};
+
+/* buku */
+const publicBooks=()=>CFG.books.split('\n').map(l=>l.split('|').map(s=>s.trim())).filter(a=>a.length>=3&&/^https?:\/\//i.test(a[2]));
+async function shelf(){
+  const id=++lseq;
+  lb().innerHTML=`<label class="drop"><input type="file" id="ladd" multiple accept=".pdf,.epub,.txt,.md,.docx,.html,.htm"><span>Tambah buku (PDF, EPUB, DOCX, TXT). Tersimpan di perangkat ini saja.</span></label><p id="lmsg" class="mut" role="status"></p><h3>Buku saya</h3><div id="lmine" class="list"></div><div id="lpub"></div>`;
+  $('#ladd').onchange=async e=>{const files=[...e.target.files];let n=0;
+    for(const f of files){try{await store('readwrite',s=>s.add({name:f.name,type:f.type,size:f.size,file:f,added:Date.now()}));n++}catch(x){}}
+    await shelf();if(n<files.length)$('#lmsg').textContent=`${files.length-n} buku gagal disimpan (penyimpanan penuh atau diblokir).`};
+  const pub=publicBooks();
+  if(pub.length){const h=$('#lpub');h.appendChild(mk('h3',null,'Koleksi bersama'));const l=mk('div','list');h.appendChild(l);pub.forEach(([title,author,url])=>l.appendChild(row(title,author,()=>openRemote(title,url))))}
+  const box=$('#lmine');
+  try{const all=await store('readonly',s=>s.getAll());if(id!=lseq)return;
+    if(!all.length)return note(box,'Belum ada buku tersimpan.');
+    all.sort((a,b)=>b.added-a.added).forEach(bk=>{const w=mk('div','bk');w.appendChild(row(bk.name,(bk.size/1048576).toFixed(1)+' MB',()=>read(bk.file,bk.name,'b'+bk.id)));
+      const x=mk('button','lk','Hapus');x.type='button';x.onclick=async()=>{if(!confirm('Hapus "'+bk.name+'" dari perpustakaan?'))return;await store('readwrite',s=>s.delete(bk.id));shelf()};w.appendChild(x);box.appendChild(w)})
+  }catch(e){note(box,'Browser ini tidak mengizinkan penyimpanan buku.')}
+}
+async function openRemote(title,url){
+  const id=++lseq;lb().innerHTML='';note(lb(),'Mengunduh buku…');
+  try{const r=await fetch(url);if(!r.ok)throw 0;const b=await r.blob();if(id!=lseq)return;const ext=(url.split(/[?#]/)[0].match(/\.(pdf|epub|txt|md|docx|html?)$/i)||[,'pdf'])[1];read(new File([b],title+'.'+ext,{type:b.type}),title,'u'+url)}
+  catch(e){if(id!=lseq)return;fail(lb(),'Buku tidak bisa dibuka di sini.',url);lb().prepend(back('Rak buku',shelf))}
+}
+async function epubText(file){
+  const z=await JSZip.loadAsync(await buf(file)),xml=async n=>new DOMParser().parseFromString(await z.files[n].async('string'),'application/xml');
+  const opf=(await xml('META-INF/container.xml')).getElementsByTagName('rootfile')[0].getAttribute('full-path'),d=await xml(opf),base=opf.replace(/[^/]*$/,''),items={};
+  [...d.getElementsByTagName('item')].forEach(i=>items[i.getAttribute('id')]=i.getAttribute('href'));
+  const o=[];
+  for(const r of d.getElementsByTagName('itemref')){const n=base+decodeURIComponent(items[r.getAttribute('idref')]||'');if(!z.files[n])continue;
+    const h=new DOMParser().parseFromString(await z.files[n].async('string'),'text/html');h.querySelectorAll('p,div,h1,h2,h3,h4,li,br,tr').forEach(e=>e.append('\n'));o.push(h.body.textContent.replace(/[ \t]+/g,' ').replace(/\n\s*\n+/g,'\n\n').trim())}
+  return o.filter(Boolean).join('\n\n');
+}
+/* pembaca: halaman terakhir diingat */
+async function read(file,title,key){
+  const id=++lseq,ext=(file.name.match(/\.([^.]+)$/)||[,''])[1].toLowerCase();top_();
+  lb().innerHTML='';lb().appendChild(back('Rak buku',shelf));lb().appendChild(mk('h3',null,title));
+  const nav=mk('div','pager'),body=mk('div');lb().append(nav,body);note(body,'Membuka…');
+  try{
+    let total,draw;
+    if(ext=='pdf'){const d=await openPdf(new Uint8Array(await buf(file)));total=d.numPages;draw=async i=>(await render(d,i,1.6)).c}
+    else if(['epub','txt','md'].includes(ext)){const t=ext=='epub'?await epubText(file):await file.text(),pages=[];let cur='';
+      for(const p of t.split(/\n/)){for(let i=0;i<=p.length;i+=3000){const s=p.slice(i,i+3000);if(cur.length+s.length>3000&&cur.trim()){pages.push(cur);cur=''}cur+=s+'\n'}}
+      if(cur.trim())pages.push(cur);total=pages.length||1;draw=async i=>mk('div','page',pages[i-1]||'(kosong)')}
+    else{if(id!=lseq)return;nav.remove();return preview(file,file.name,body)}
+    if(id!=lseq)return;
+    let at=Math.min(total,Math.max(1,+mem(key)||1)),turn=0;
+    nav.innerHTML=`<button type="button" class="btn" data-d="-1">‹</button><label>Halaman <input type="number" min="1" max="${total}"> / ${total}</label><button type="button" class="btn" data-d="1">›</button>`;
+    const inp_=nav.querySelector('input');
+    const go=async n=>{at=Math.min(total,Math.max(1,n||1));inp_.value=at;mem(key,at);const mine=++turn,el=await draw(at);if(id!=lseq||mine!=turn)return;body.innerHTML='';body.className='pv';body.appendChild(el)};
+    nav.onclick=e=>{const b=e.target.closest('button');if(b){go(at+ +b.dataset.d);top_()}};inp_.onchange=()=>go(+inp_.value);
+    await go(at);
+  }catch(e){if(id==lseq)fail(body,'Buku tidak bisa dibuka. File mungkin rusak, terkunci, atau butuh koneksi internet.')}
+}
+
+/* Al-Qur'an */
+const SURAH="Al-Fatihah:7,Al-Baqarah:286,Ali 'Imran:200,An-Nisa':176,Al-Ma'idah:120,Al-An'am:165,Al-A'raf:206,Al-Anfal:75,At-Taubah:129,Yunus:109,Hud:123,Yusuf:111,Ar-Ra'd:43,Ibrahim:52,Al-Hijr:99,An-Nahl:128,Al-Isra':111,Al-Kahf:110,Maryam:98,Taha:135,Al-Anbiya':112,Al-Hajj:78,Al-Mu'minun:118,An-Nur:64,Al-Furqan:77,Asy-Syu'ara':227,An-Naml:93,Al-Qasas:88,Al-'Ankabut:69,Ar-Rum:60,Luqman:34,As-Sajdah:30,Al-Ahzab:73,Saba':54,Fatir:45,Yasin:83,As-Saffat:182,Sad:88,Az-Zumar:75,Gafir:85,Fussilat:54,Asy-Syura:53,Az-Zukhruf:89,Ad-Dukhan:59,Al-Jasiyah:37,Al-Ahqaf:35,Muhammad:38,Al-Fath:29,Al-Hujurat:18,Qaf:45,Az-Zariyat:60,At-Tur:49,An-Najm:62,Al-Qamar:55,Ar-Rahman:78,Al-Waqi'ah:96,Al-Hadid:29,Al-Mujadalah:22,Al-Hasyr:24,Al-Mumtahanah:13,As-Saff:14,Al-Jumu'ah:11,Al-Munafiqun:11,At-Tagabun:18,At-Talaq:12,At-Tahrim:12,Al-Mulk:30,Al-Qalam:52,Al-Haqqah:52,Al-Ma'arij:44,Nuh:28,Al-Jinn:28,Al-Muzzammil:20,Al-Muddassir:56,Al-Qiyamah:40,Al-Insan:31,Al-Mursalat:50,An-Naba':40,An-Nazi'at:46,'Abasa:42,At-Takwir:29,Al-Infitar:19,Al-Mutaffifin:36,Al-Insyiqaq:25,Al-Buruj:22,At-Tariq:17,Al-A'la:19,Al-Gasyiyah:26,Al-Fajr:30,Al-Balad:20,Asy-Syams:15,Al-Lail:21,Ad-Duha:11,Asy-Syarh:8,At-Tin:8,Al-'Alaq:19,Al-Qadr:5,Al-Bayyinah:8,Az-Zalzalah:8,Al-'Adiyat:11,Al-Qari'ah:11,At-Takasur:8,Al-'Asr:3,Al-Humazah:9,Al-Fil:5,Quraisy:4,Al-Ma'un:7,Al-Kausar:3,Al-Kafirun:6,An-Nasr:3,Al-Lahab:5,Al-Ikhlas:4,Al-Falaq:5,An-Nas:6".split(',').map(s=>s.split(':'));
+function quran(){
+  lseq++;const last=+mem('surah')||0;
+  lb().innerHTML=`<input id="lq" class="wide" placeholder="Cari surah (nama atau nomor)" aria-label="Cari surah">${last?'<div id="llast"></div>':''}<div id="llist" class="list grid"></div><p class="mut"><small>Teks Arab dan terjemahan Indonesia dari QuranEnc.com. Perlu internet.</small></p>`;
+  if(last)$('#llast').appendChild(back('Lanjutkan: '+SURAH[last-1][0],()=>surah(last)));
+  const draw=()=>{const q=$('#lq').value.toLowerCase().replace(/[^a-z0-9]/g,''),l=$('#llist');l.innerHTML='';SURAH.forEach(([n,a],i)=>{if(q&&!(n.toLowerCase().replace(/[^a-z0-9]/g,'').includes(q)||String(i+1)==q))return;l.appendChild(row(`${i+1}. ${n}`,a+' ayat',()=>surah(i+1)))})};
+  $('#lq').oninput=draw;draw();
+}
+async function surah(n){
+  const id=++lseq;top_();lb().innerHTML='';lb().appendChild(back('Daftar surah',()=>{quran();lb().prepend(back('Semua kitab',kitab))}));lb().appendChild(mk('h3',null,`${n}. ${SURAH[n-1][0]}`));
+  const box=mk('div');lb().appendChild(box);note(box,'Memuat ayat…');
+  try{
+    const d=await getJson('https://quranenc.com/api/v1/translation/sura/indonesian_complex/'+n);
+    let ver='';try{const l=await getJson('https://quranenc.com/api/v1/translations/list/id');ver=((l.translations||[]).find(t=>t.key=='indonesian_complex')||{}).version||''}catch(e){}
+    if(id!=lseq)return;if(!d.result||!d.result.length)throw 0;mem('surah',n);box.innerHTML='';
+    d.result.forEach(a=>{const v_=mk('div','ayat'),ar=mk('p','arab',a.arabic_text);ar.lang='ar';ar.dir='rtl';v_.append(mk('small','mut',n+':'+a.aya),ar,mk('p',null,a.translation));if(a.footnotes)v_.appendChild(mk('small','mut foot',a.footnotes));box.appendChild(v_)});
+    note(box,'Sumber: QuranEnc.com, kunci indonesian_complex'+(ver?', versi '+ver:'')+'.');
+    const nav=mk('div','pager');if(n>1)nav.appendChild(back(SURAH[n-2][0],()=>surah(n-1)));if(n<114){const x=back('',()=>surah(n+1));x.textContent='Berikutnya: '+SURAH[n][0]+' ›';nav.appendChild(x)}box.appendChild(nav);
+  }catch(e){if(id==lseq)fail(box,'Surah tidak bisa dimuat. Periksa koneksi internet.','https://quranenc.com/id/browse/indonesian_complex/'+n)}
+}
+
+/* Hadis */
+const HB=[['bukhari','Sahih Bukhari'],['muslim','Sahih Muslim'],['abudawud','Sunan Abu Dawud'],['tirmidhi',"Jami' At-Tirmidzi"],['nasai',"Sunan An-Nasa'i"],['ibnmajah','Sunan Ibnu Majah'],['malik',"Muwaththa' Malik"]];
+const hcache={};
+function hadis(){
+  lseq++;
+  lb().innerHTML='<div id="llist" class="list grid"></div><p class="mut"><small>Terjemahan Indonesia dari proyek terbuka fawazahmed0/hadith-api. Untuk rujukan penting, cocokkan dengan kitab cetak atau tanyakan ke ahlinya. Perlu internet.</small></p>';
+  HB.forEach(([k,n])=>$('#llist').appendChild(row(n,'',()=>hbook(k,n))));
+}
+async function hbook(k,name){
+  const id=++lseq;top_();lb().innerHTML='';lb().appendChild(back('Daftar kitab hadis',()=>{hadis();lb().prepend(back('Semua kitab',kitab))}));lb().appendChild(mk('h3',null,name));
+  const box=mk('div');lb().appendChild(box);note(box,'Memuat kitab (beberapa MB, sekali saja)…');
+  try{
+    const d=hcache[k]||(hcache[k]=await getJson(`https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ind-${k}.min.json`));
+    if(id!=lseq)return;const all=d.hadiths.filter(h=>h.text);
+    box.innerHTML=`<input class="wide" id="hq" placeholder="Cari kata atau nomor hadis" aria-label="Cari hadis"><div class="pager"><button type="button" class="btn" data-d="-1">‹</button><span id="hpos"></span><button type="button" class="btn" data-d="1">›</button></div><div id="hl"></div>`;
+    let page=+mem('h_'+k)||0,found=all;
+    const draw=()=>{const max=Math.max(1,Math.ceil(found.length/10));page=Math.min(max-1,Math.max(0,page));$('#hpos').textContent=`${page+1} / ${max} (${found.length} hadis)`;const l=$('#hl');l.innerHTML='';found.slice(page*10,page*10+10).forEach(h=>{const v_=mk('div','ayat');v_.append(mk('small','mut','No. '+h.hadithnumber),mk('p',null,h.text));l.appendChild(v_)})};
+    $('#hq').oninput=()=>{const q=$('#hq').value.trim().toLowerCase();found=!q?all:/^\d+$/.test(q)?all.filter(h=>String(h.hadithnumber)==q):all.filter(h=>h.text.toLowerCase().includes(q));page=0;draw()};
+    box.querySelector('.pager').onclick=e=>{const b=e.target.closest('button');if(!b)return;page+=+b.dataset.d;draw();if(found===all)mem('h_'+k,page);top_()};
+    draw();
+  }catch(e){delete hcache[k];if(id==lseq)fail(box,'Kitab tidak bisa dimuat. Periksa koneksi internet.','https://github.com/fawazahmed0/hadith-api')}
+}
+
+/* Alkitab */
+const BIBLE='https://bible.helloao.org';
+async function alkitab(){
+  const id=++lseq,box=lb();box.innerHTML='';note(box,'Memuat daftar terjemahan…');
+  try{
+    const list=(await getJson(BIBLE+'/api/available_translations.json')).translations.filter(t=>t.language=='ind');if(id!=lseq)return;if(!list.length)throw 0;
+    box.innerHTML=`<button type="button" class="lk" id="bback">‹ Semua kitab</button><div class="pggrid"><label>Terjemahan<select id="bt"></select></label><label>Kitab<select id="bb"></select></label><label>Pasal<select id="bc"></select></label></div><div id="bout"></div>`;
+    const opt=(sel,items)=>{sel.innerHTML='';items.forEach(([v_,t])=>{const o=mk('option',null,t);o.value=v_;sel.appendChild(o)})};
+    $('#bback').onclick=kitab;const bt=$('#bt'),bb=$('#bb'),bc=$('#bc'),out=$('#bout');let books=[],turn=0;
+    opt(bt,list.map(t=>[t.id,t.name||t.englishName||t.id]));if(list.some(t=>t.id==mem('bt')))bt.value=mem('bt');
+    const text=c=>(c||[]).map(x=>typeof x=='string'?x:x.text||'').join(' ').trim();
+    const chapter=async()=>{const mine=++turn;mem('bt',bt.value);mem('bb',bb.value);mem('bc',bc.value);out.innerHTML='';note(out,'Memuat pasal…');
+      try{const d=await getJson(`${BIBLE}/api/${encodeURIComponent(bt.value)}/${encodeURIComponent(bb.value)}/${+bc.value}.json`);if(mine!=turn||id!=lseq)return;out.innerHTML='';
+        d.chapter.content.forEach(c=>{if(c.type=='heading')out.appendChild(mk('h3',null,text(c.content)));else if(c.type=='verse'){const p=mk('p');p.append(mk('sup',null,c.number+' '),document.createTextNode(text(c.content)));out.appendChild(p)}});
+        const t=list.find(t=>t.id==bt.value);note(out,'Sumber: bible.helloao.org · '+(t.name||t.id));if(/^https?:/.test(t.licenseUrl||'')){const a=mk('a','lk','Ketentuan terjemahan');a.href=t.licenseUrl;a.target='_blank';a.rel='noopener';out.appendChild(a)}
+      }catch(e){if(mine==turn&&id==lseq)fail(out,'Pasal tidak bisa dimuat.')}};
+    const chapters=()=>{const b=books.find(x=>x.id==bb.value);opt(bc,Array.from({length:b.numberOfChapters},(_,i)=>[i+1,i+1]))};
+    const load=async()=>{const mine=++turn;out.innerHTML='';try{books=(await getJson(`${BIBLE}/api/${encodeURIComponent(bt.value)}/books.json`)).books;if(mine!=turn||id!=lseq)return;opt(bb,books.map(b=>[b.id,b.name]));if(books.some(b=>b.id==mem('bb')))bb.value=mem('bb');chapters();if(+mem('bc')<=bc.options.length&&mem('bc'))bc.value=mem('bc');chapter()}catch(e){fail(out,'Daftar kitab tidak bisa dimuat.')}};
+    bt.onchange=load;bb.onchange=()=>{chapters();chapter()};bc.onchange=chapter;load();
+  }catch(e){if(id==lseq)fail(box,'Alkitab tidak bisa dimuat. Periksa koneksi internet.','https://alkitab.sabda.org')}
+}
+function kitab(){
+  lseq++;top_();lb().innerHTML='<div id="llist" class="list grid"></div>';
+  const site=u=>()=>window.open(u,'_blank','noopener');
+  [["📖 Al-Qur'an",'Islam',quran],['🕌 Hadis','Islam',hadis],['✝️ Alkitab','Kristen dan Katolik',alkitab],['🕉️ Bhagawadgita','Hindu · membuka Vedabase ↗',site('https://vedabase.io/id/library/bg/')],['☸️ Tripitaka','Buddha · membuka SuttaCentral ↗',site('https://suttacentral.net')],['🪷 Dhammapada','Buddha · membuka SuttaCentral ↗',site('https://suttacentral.net/dhp')],['☯️ Lun Yu','Konghucu · membuka Chinese Text Project ↗',site('https://ctext.org/analects')]]
+   .forEach(([t,sub,fn])=>$('#llist').appendChild(row(t,sub,()=>{fn();if([quran,hadis].includes(fn))lb().prepend(back('Semua kitab',kitab))})));
+}
+libTab('buku');
+/* ---------- menu data, dokumen, ebook ---------- */
+const mdTable=rows=>{if(!rows.length)return'';const w=Math.max(...rows.map(r=>r.length)),line=r=>'| '+Array.from({length:w},(_,i)=>String(r[i]??'').replace(/\|/g,'\\|').replace(/\n/g,' ')).join(' | ')+' |';return[line(rows[0]),'|'+' --- |'.repeat(w),...rows.slice(1).map(line)].join('\n')};
+const SHEET={n:'📊 Spreadsheet & data',d:'Ubah antara Excel, CSV, TSV, JSON, ODS, HTML, dan tabel Markdown.',acc:'.xlsx,.xls,.xlsm,.ods,.csv,.tsv,.json,.html,.htm',multi:1,nopage:1,
+ o:'<label>Format tujuan<select id="sf"><option value="xlsx">Excel (.xlsx)</option><option value="csv">CSV</option><option value="tsv">TSV</option><option value="json">JSON</option><option value="ods">ODS</option><option value="html">HTML</option><option value="md">Markdown</option><option value="xls">Excel lama (.xls)</option></select></label>',
+ run:async fs=>{const to=v('sf'),out=[];
+  for(const f of fs){let wb;
+    if(/\.json$/i.test(f.name)){let d;try{d=JSON.parse(await f.text())}catch(e){throw'JSON tidak valid: '+f.name}wb=XLSX.utils.book_new();const add=(rows,n)=>{const ws=Array.isArray(rows[0])?XLSX.utils.aoa_to_sheet(rows):XLSX.utils.json_to_sheet(rows.map(r=>r&&typeof r=='object'?Object.fromEntries(Object.entries(r).map(([k,x])=>[k,x&&typeof x=='object'?JSON.stringify(x):x])):{nilai:r}));XLSX.utils.book_append_sheet(wb,ws,n.slice(0,31).replace(/[\\/?*[\]:]/g,'_'))};
+      if(Array.isArray(d))add(d,'Data');else if(d&&Object.values(d).length&&Object.values(d).every(Array.isArray))Object.entries(d).forEach(([k,r])=>add(r,k));else add([d],'Data')}
+    else if(/\.(csv|tsv|html?)$/i.test(f.name))wb=XLSX.read(await f.text(),{type:'string',raw:true});
+    else wb=XLSX.read(await buf(f),{type:'array'});
+    const base=bn(f),S_=wb.SheetNames,rows=n=>XLSX.utils.sheet_to_json(wb.Sheets[n],{header:1,defval:'',raw:false});
+    if(['xlsx','xls','ods'].includes(to))out.push([base+'.'+to,new Blob([XLSX.write(wb,{type:'array',bookType:to=='xls'?'biff8':to})],{type:'application/octet-stream'})]);
+    else if(to=='json'){const o=Object.fromEntries(S_.map(n=>[n,XLSX.utils.sheet_to_json(wb.Sheets[n],{defval:''})]));out.push([base+'.json',new Blob([JSON.stringify(S_.length==1?o[S_[0]]:o,null,2)],{type:'application/json'})])}
+    else if(to=='csv'||to=='tsv')S_.forEach(n=>out.push([base+(S_.length>1?'-'+n:'')+'.'+to,new Blob(['﻿'+XLSX.utils.sheet_to_csv(wb.Sheets[n],{FS:to=='tsv'?'\t':','})],{type:'text/plain'})]));
+    else if(to=='md')out.push([base+'.md',new Blob([S_.map(n=>(S_.length>1?'## '+n+'\n\n':'')+mdTable(rows(n))).join('\n\n')],{type:'text/markdown'})]);
+    else out.push([base+'.html',new Blob(['<!DOCTYPE html><html><head><meta charset="utf-8"><style>table{border-collapse:collapse}td{border:1px solid #999;padding:3px 8px}</style></head><body>'+S_.map(n=>'<h3>'+esc(n)+'</h3><table>'+rows(n).map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</table>').join('')+'</body></html>'],{type:'text/html'})])}
+  return out}};
+const plain=html=>{const d=new DOMParser().parseFromString(html,'text/html');d.querySelectorAll('script,style').forEach(e=>e.remove());d.querySelectorAll('p,div,h1,h2,h3,h4,h5,h6,li,br,tr').forEach(e=>e.append('\n'));return d.body.textContent.replace(/[ \t]+/g,' ').replace(/\n\s*\n+/g,'\n\n').trim()};
+const paras=t=>t.split(/\n{2,}/).filter(x=>x.trim()).map(x=>'<p>'+esc(x).replace(/\n/g,'<br/>')+'</p>').join('\n');
+const mdHtml=t=>t.split(/\n{2,}/).map(b=>{const h=b.match(/^(#{1,6})\s+(.*)/);const inline=x=>esc(x).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>');if(h)return`<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`+(b.includes('\n')?mdHtml(b.slice(b.indexOf('\n')+1)):'');if(/^\s*[-*] /.test(b))return'<ul>'+b.split('\n').map(l=>'<li>'+inline(l.replace(/^\s*[-*] /,''))+'</li>').join('')+'</ul>';return b.trim()?'<p>'+inline(b).replace(/\n/g,'<br/>')+'</p>':''}).join('\n');
+/* kembalikan {text} atau {html} */
+async function docRead(f){
+  const e=extOf(f);
+  if(e=='docx'){const r=await mammoth.convertToHtml({arrayBuffer:await buf(f)});return{html:r.value}}
+  if(e=='pdf')return{text:needText(await pdfText(f)).join('\n\n')};
+  if(e=='epub')return{text:await epubText(f)};
+  if(['pptx','odt','odp'].includes(e)){const z=await JSZip.loadAsync(await buf(f)),names=e=='pptx'?Object.keys(z.files).filter(n=>/^ppt\/slides\/slide\d+\.xml$/.test(n)).sort((a,b)=>a.match(/\d+/)[0]-b.match(/\d+/)[0]):['content.xml'];const o=[];for(const n of names){if(!z.files[n])throw'File tidak valid: '+f.name;o.push(xmlText(await z.files[n].async('string')))}return{text:o.join('\n\n')}}
+  const t=await f.text();
+  if(e=='html'||e=='htm'){const d=new DOMParser().parseFromString(t,'text/html');d.querySelectorAll('script,style,link,iframe,object').forEach(x=>x.remove());d.querySelectorAll('*').forEach(x=>[...x.attributes].forEach(a=>{if(/^on/i.test(a.name)||/^\s*javascript:/i.test(a.value))x.removeAttribute(a.name)}));return{html:d.body.innerHTML}}
+  if(e=='md')return{html:mdHtml(t),text:t};
+  if(e=='rtf')return{text:t.replace(/\{\\(?:\*|fonttbl|colortbl|stylesheet|info)(?:[^{}]|\{[^{}]*\})*\}/g,'').replace(/\\pard?\b ?/g,'\n').replace(/\\'[0-9a-f]{2}/gi,'').replace(/\\[a-z]+-?\d* ?/gi,'').replace(/[{}]/g,'').trim()};
+  return{text:t};
+}
+const DOCT={n:'📄 Dokumen ke teks/HTML',d:'Ambil isi Word, PDF, PowerPoint, OpenDocument, EPUB, RTF, Markdown, atau HTML.',acc:'.docx,.pdf,.pptx,.odt,.odp,.epub,.rtf,.md,.html,.htm,.txt',multi:1,nopage:1,
+ o:'<label>Format tujuan<select id="df"><option value="txt">Teks (.txt)</option><option value="html">HTML</option></select></label>',
+ run:async fs=>{const out=[];for(const f of fs){const r=await docRead(f);if(v('df')=='txt')out.push([bn(f)+'.txt',new Blob([r.text??plain(r.html)],{type:'text/plain'})]);else out.push([bn(f)+'.html',new Blob(['<!DOCTYPE html><html><head><meta charset="utf-8"><title>'+esc(bn(f))+'</title></head><body>'+(r.html??paras(r.text))+'</body></html>'],{type:'text/html'})])}return out}};
+/* HTML bebas menjadi XHTML yang sah untuk EPUB */
+const xhtml=html=>{const d=new DOMParser().parseFromString(html,'text/html');d.querySelectorAll('script,style,iframe,object,img,link').forEach(x=>x.remove());const s=new XMLSerializer();return[...d.body.childNodes].map(n=>s.serializeToString(n)).join('').replace(/ xmlns="http:\/\/www\.w3\.org\/1999\/xhtml"/g,'')};
+async function makeEpub(chapters,title,author){
+  const z=new JSZip(),x=s=>esc(s),uid='urn:uuid:'+(crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(16).slice(2));
+  z.file('mimetype','application/epub+zip',{compression:'STORE'});
+  z.file('META-INF/container.xml','<?xml version="1.0"?><container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container"><rootfiles><rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/></rootfiles></container>');
+  const page=(t,body,extra='')=>`<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml"${extra}><head><title>${x(t)}</title></head><body>${body}</body></html>`;
+  chapters.forEach((c,i)=>z.file(`OEBPS/c${i}.xhtml`,page(c.title,c.html)));
+  z.file('OEBPS/nav.xhtml',page('Daftar isi',`<nav epub:type="toc"><h1>Daftar isi</h1><ol>${chapters.map((c,i)=>`<li><a href="c${i}.xhtml">${x(c.title)}</a></li>`).join('')}</ol></nav>`,' xmlns:epub="http://www.idpf.org/2007/ops"'));
+  z.file('OEBPS/content.opf',`<?xml version="1.0" encoding="utf-8"?><package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="id"><metadata xmlns:dc="http://purl.org/dc/elements/1.1/"><dc:identifier id="id">${uid}</dc:identifier><dc:title>${x(title)}</dc:title><dc:creator>${x(author)}</dc:creator><dc:language>id</dc:language><meta property="dcterms:modified">${new Date().toISOString().slice(0,19)}Z</meta></metadata><manifest><item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>${chapters.map((c,i)=>`<item id="c${i}" href="c${i}.xhtml" media-type="application/xhtml+xml"/>`).join('')}</manifest><spine>${chapters.map((c,i)=>`<itemref idref="c${i}"/>`).join('')}</spine></package>`);
+  return z.generateAsync({type:'blob',mimeType:'application/epub+zip',compression:'DEFLATE'});
+}
+const EPUBT={n:'📗 Ebook (EPUB)',d:'Buat EPUB dari Word, Markdown, HTML, atau teks (judul atau baris "BAB …" menjadi bab). File EPUB bisa diubah menjadi teks atau HTML.',acc:'.docx,.md,.html,.htm,.txt,.epub',multi:1,nopage:1,
+ o:'<label>Judul buku<input id="et" placeholder="otomatis dari nama file"></label><label>Penulis<input id="ea"></label><label>Jika file EPUB, ubah ke<select id="ex"><option value="txt">Teks</option><option value="html">HTML</option></select></label>',
+ run:async fs=>{const books=fs.filter(f=>extOf(f)=='epub'),src=fs.filter(f=>extOf(f)!='epub'),out=[];
+  for(const f of books){const t=await epubText(f);out.push(v('ex')=='txt'?[bn(f)+'.txt',new Blob([t],{type:'text/plain'})]:[bn(f)+'.html',new Blob(['<!DOCTYPE html><html><head><meta charset="utf-8"></head><body>'+paras(t)+'</body></html>'],{type:'text/html'})])}
+  if(src.length){const chapters=[];
+    for(const f of src){const r=await docRead(f);let html=r.html;if(html==null)html=r.text.split(/^(?=[ \t]*(?:BAB|Bab|CHAPTER|Chapter)\s+[\dIVXLC]+)/m).filter(s=>s.trim()).map(s=>/^\s*(BAB|Bab|CHAPTER|Chapter)\s/.test(s)?'<h1>'+esc(s.trim().split('\n')[0])+'</h1>'+paras(s.trim().split('\n').slice(1).join('\n')):paras(s)).join('');
+      xhtml(html).split(/(?=<h[12][\s>])/).filter(s=>s.trim()).forEach(s=>{const h=s.match(/^<h[12][^>]*>([\s\S]*?)<\/h[12]>/);chapters.push({title:h?plain(h[1]):bn(f),html:s})})}
+    if(!chapters.length)throw'Isi dokumen kosong.';const title=v('et').trim()||bn(src[0]);out.push([title.replace(/[\\/:*?"<>|]/g,'')+'.epub',await makeEpub(chapters,title,v('ea').trim()||'Tanpa nama')])}
+  return out}};
+
+/* ---------- konversi satuan & zona waktu ---------- */
+const ZONES=[['Asia/Jakarta','Jakarta (WIB)'],['Asia/Makassar','Makassar (WITA)'],['Asia/Jayapura','Jayapura (WIT)'],['Asia/Singapore','Singapura'],['Asia/Kuala_Lumpur','Kuala Lumpur'],['Asia/Tokyo','Tokyo'],['Asia/Seoul','Seoul'],['Asia/Shanghai','Beijing'],['Asia/Kolkata','India'],['Asia/Riyadh','Makkah / Riyadh'],['Asia/Dubai','Dubai'],['Europe/Istanbul','Istanbul'],['Europe/London','London'],['Europe/Amsterdam','Amsterdam'],['Africa/Cairo','Kairo'],['Australia/Sydney','Sydney'],['America/New_York','New York'],['America/Los_Angeles','Los Angeles'],['UTC','UTC']];
+const parts_=(ms,tz)=>{const o={};new Intl.DateTimeFormat('en-US',{timeZone:tz,hourCycle:'h23',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}).formatToParts(ms).forEach(p=>o[p.type]=+p.value);return o};
+const offset=(ms,tz)=>{const p=parts_(ms,tz);return Math.round((Date.UTC(p.year,p.month-1,p.day,p.hour,p.minute)-Math.floor(ms/6e4)*6e4)/6e4)};
+/* jam dinding di zona asal -> waktu absolut */
+const zoned=(str,tz)=>{const[y,m,d,h,i]=str.split(/\D/).map(Number),wall=Date.UTC(y,m-1,d,h,i);let t=wall-offset(wall,tz)*6e4;return wall-offset(t,tz)*6e4};
+function zonePage(){
+  const from=$('#zf');let all=[];try{all=Intl.supportedValuesOf('timeZone')}catch(e){}
+  const list=ZONES.concat(all.filter(z=>!ZONES.some(x=>x[0]==z)).map(z=>[z,z.replace(/_/g,' ')]));
+  from.innerHTML=$('#zadd').innerHTML=list.map(([z,n])=>`<option value="${z}">${esc(n)}</option>`).join('');
+  let local='Asia/Jakarta';try{local=Intl.DateTimeFormat().resolvedOptions().timeZone||local}catch(e){}
+  from.value=list.some(z=>z[0]==local)?local:'Asia/Jakarta';
+  let extra=[];try{extra=JSON.parse(ls.get('evoZones')||'[]')}catch(e){}
+  const now_=()=>{const p=parts_(Date.now(),from.value),z=n=>String(n).padStart(2,'0');$('#zt').value=`${p.year}-${z(p.month)}-${z(p.day)}T${z(p.hour)}:${z(p.minute)}`;draw()};
+  const draw=()=>{if(!$('#zt').value){$('#zlist').innerHTML='';return}const ms=zoned($('#zt').value,from.value),base=offset(ms,from.value);
+    const show=ZONES.map(z=>z[0]).concat(extra.filter(z=>!ZONES.some(x=>x[0]==z))).filter(z=>z!=from.value&&list.some(x=>x[0]==z));
+    $('#zlist').innerHTML=show.map(z=>{const d=(offset(ms,z)-base)/60,o=offset(ms,z)/60;return`<li><span>${esc(list.find(x=>x[0]==z)[1])} <small class="mut">UTC${o>=0?'+':''}${o}</small></span><span><b>${new Intl.DateTimeFormat('id-ID',{timeZone:z,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(ms)}</b> <small class="mut">${new Intl.DateTimeFormat('id-ID',{timeZone:z,weekday:'short',day:'numeric',month:'short'}).format(ms)} · ${d>=0?'+':''}${d} jam</small></span></li>`}).join('')};
+  from.onchange=$('#zt').oninput=draw;$('#znow').onclick=now_;
+  $('#zbtn').onclick=()=>{const z=$('#zadd').value;if(!extra.includes(z))extra.push(z);ls.set('evoZones',JSON.stringify(extra));draw()};
+  now_();
+}
+for(const[k,def]of[['sdata',SHEET],['doctext',DOCT],['epub',EPUBT]]){TT[k]={x:def};S[k]={cur:'x',files:[]};pick(k,'x')}
+zonePage();
 applyCfg();pickDay(now.getDate());
+/* ---------- Dokumen & Utilitas: lima halaman menjadi sub halaman ---------- */
+const DU=[['sdata','📊','Spreadsheet & Data'],['doctext','📝','Dokumen ke Teks/HTML'],['epub','📗','Ebook (EPUB)'],['view','👁️','Pelihat Dokumen'],['zone','🕘','Zona Waktu']];
+let dtab='sdata';
+function duTab(t){dtab=t;DU.forEach(([id])=>document.getElementById(id).hidden=id!=t);
+  $('#dtabs').innerHTML=DU.map(([id,e,n])=>`<button type="button" data-du="${id}" class="${id==t?'on':''}">${e} ${esc(n)}</button>`).join('')}
+DU.forEach(([id])=>$('#docutil').appendChild(document.getElementById(id)));
+$('#dtabs').onclick=e=>{const b=e.target.closest('button');if(b)duTab(b.dataset.du)};
+duTab(dtab);
+if(/^#(sdata|doctext|epub|view|zone)$/.test(location.hash)){duTab(location.hash.slice(1));show('docutil')}
+
+/* ---------- semua satuan sekaligus di tab Konversi ---------- */
+function allUnits(){
+  const k=$('#cvc').value,n=parseFloat($('#cva').value.replace(',','.')),from=$('#cvf').value;
+  $('#uall').innerHTML=tab=='konv'&&U[k]&&!isNaN(n)?'<li><b>Nilai di semua satuan</b></li>'+units(k).filter(x=>x!=from).map(x=>`<li><span>${x}</span><span>${fmt(n*U[k][from]/U[k][x])}</span></li>`).join(''):'';
+}
+['input','change','click'].forEach(ev=>$('#uconv').addEventListener(ev,allUnits));
+$('#ctabs').addEventListener('click',allUnits);
+allUnits();
+
+/* ---------- ikon pada tombol (lewat CSS, teks tombol tidak diubah) ---------- */
+const EK={word2pdf:'📘',xls2pdf:'📗',ppt2pdf:'📙',html2p:'🌐',txt2pdf:'📃',img2pdf:'🖼️',pdf2doc:'📘',pdf2xls:'📗',pdf2ppt:'📙',pdf2img:'🖼️',pdf2txt:'📃',pdf2html:'🌐',ocr:'🔍',merge:'🔗',split:'✂️',extract:'📑',remove:'🗑️',organize:'🔀',rotate:'🔄',crop:'📐',compress:'🗜️',repair:'🛠️',meta:'🏷️',pagenum:'🔢',mark:'💧',comp:'🗜️',resize:'📏',icrop:'✂️',iconv:'🔁',rot:'🔄',wm:'💧',edit:'🎨',meme:'😄',up:'🔍'};
+const ET={'Hitung ekspresi':'🧮','Persentase':'💯','Pecahan':'🍰','FPB dan KPK':'🔗','Faktorisasi prima':'🧩','Perbandingan a : b = c : x':'⚖️','Pangkat dan akar':'🚀','Persamaan linear ax + b = c':'📏','Persamaan kuadrat ax² + bx + c = 0':'🎢','Sistem 2 variabel':'👥','Nilai trigonometri sudut':'📐','Segitiga siku-siku (2 sisi)':'📐','Aturan cosinus (sisi ketiga)':'🔺','Nilai fungsi f(x)':'🔣','Barisan dan deret':'🔢','Logaritma':'🪵','Turunan di titik x (numerik)':'📉','Integral tentu (numerik)':'🧾','Limit x → a (numerik)':'🎯','Ringkasan data':'📋','Permutasi dan kombinasi':'🔀','Peluang binomial':'🎲','Bunga majemuk':'💰','Analisis matriks':'🔬','Operasi dua matriks':'✖️','Sistem persamaan linear':'🧮','Massa molar':'⚖️','Pengenceran M₁V₁ = M₂V₂':'💧','pH larutan (asam/basa kuat, 25 °C)':'🧪','Gas ideal: tekanan':'🎈','Gerak lurus berubah beraturan':'🏃','Gaya dan energi':'💪','Hukum Ohm':'💡','Persegi':'🟪','Persegi panjang':'▭','Segitiga (3 sisi)':'🔺','Lingkaran':'⭕','Trapesium (luas)':'⏢','Jajar genjang':'▱','Belah ketupat / layang-layang (luas)':'🪁','Kubus':'🧊','Balok':'🧱','Tabung':'🥫','Kerucut':'🍦','Bola':'⚽','Limas persegi':'⛰️','Prisma segitiga siku-siku':'⛺','Grafik fungsi':'📈',
+'Hitung':'🧮','Proses':'⚙️','Kosongkan':'🧹','Hapus riwayat':'🗑️','Hari ini':'📅','Cari':'🔍','Lokasi saya':'📍','Masuk':'🔑','Simpan':'💾','Buat kode publikasi':'📤','Keluar admin':'🚪','Hapus riwayat kalkulator':'🗑️','Hapus semua catatan kalender':'🗑️','Kembalikan pengaturan awal':'♻️','Tambahkan':'➕','Pakai waktu sekarang':'⏱️','Urungkan':'↩️','Bersihkan':'🧹'};
+const NOICON='#kal,#cgrid,#sclose,#adm,.mrow';
+function icons(root){
+  root.querySelectorAll('button').forEach(b=>{
+    if(b.closest(NOICON))return;
+    const t=b.textContent.trim();
+    let e='';
+    if(!/^\p{Extended_Pictographic}/u.test(t)&&/\p{L}/u.test(t))
+      e=EK[b.dataset.k]||ET[t]||(/semua kitab|rak buku|daftar|sebelumnya|kembali/i.test(t)?'🔙':/berikutnya/i.test(t)?'⏭️':/unduh|download/i.test(t)?'⬇️':/hapus/i.test(t)?'🗑️':b.closest('.ptabs')?'📄':b.closest('#preset,.days,#whours')?'🕒':'🔹');
+    if(e){if(b.dataset.e!=e)b.dataset.e=e}else if(b.dataset.e)delete b.dataset.e;
+  });
+}
+let iq=0;const iobs=new MutationObserver(()=>{if(!iq)iq=requestAnimationFrame(()=>{iq=0;icons($('#panel'))})});
+iobs.observe($('#panel'),{childList:true,subtree:true,characterData:true});
+icons($('#panel'));
+
 const h0=location.hash.slice(1);
 if(CFG.menus.some(m=>m.on&&m.id==h0)){history.replaceState(null,'',location.pathname+location.search);show(h0)}
 });
