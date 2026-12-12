@@ -282,8 +282,8 @@ button.lk{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:10
 <div class='mctl'><button type='button' class='lk' id='mshuf' data-on='0' aria-label='Acak'>🔀</button><button type='button' class='lk' id='mprev' aria-label='Sebelumnya'>⏮️</button><button type='button' class='btn' id='mpp' aria-label='Putar/jeda'>▶️</button><button type='button' class='lk' id='mnext' aria-label='Berikutnya'>⏭️</button><button type='button' class='lk' id='mrep' data-on='0' aria-label='Ulang'>🔁</button></div>
 <div class='opt mopt'><label>Gaya suara<select id='mstyle'><option value='1'>Normal</option><option value='1.25'>Sped up</option><option value='0.85'>Slowed</option><option value='1.3n'>Nightcore</option><option value='0.9l'>Lo-fi</option></select></label><label>Tempo <span id='mrv'>1.00×</span><input type='range' id='mrate' min='0.5' max='1.6' step='0.05' value='1'/></label><label>Volume<input type='range' id='mvol' min='0' max='1' step='0.05' value='1'/></label><label>Timer tidur<select id='msl'><option value='0'>Mati</option><option value='15'>15 menit</option><option value='30'>30 menit</option><option value='60'>60 menit</option></select></label></div>
 <label><input type='checkbox' id='mpitch'/> Nada ikut berubah (efek nightcore / slowed)</label><p class='mut' id='msls'></p>
-<h3>Lirik</h3><div id='mly' class='mly mut'></div></div>
-<div id='m-cari'><div class='mq'><input id='mq' type='search' placeholder='Cari judul lagu atau artis' aria-label='Cari lagu'/><button type='button' class='btn' id='mgo'>Cari</button></div><p class='mut' id='mst' role='status'>Cari lagu dari Audius (lagu penuh) dan Apple Music (cuplikan 30 detik).</p><ul id='mres' class='ml'></ul></div>
+<div class='opt mopt'><label>Bitrate MP3<select id='mbr'><option value='64'>64 kbps (hemat)</option><option value='128'>128 kbps</option><option value='192' selected='selected'>192 kbps</option><option value='256'>256 kbps</option><option value='320'>320 kbps (terbaik)</option></select></label></div><button type='button' class='btn' id='mdl'>Simpan sebagai MP3</button><p class='mut' id='mdls' role='status'></p><h3>Lirik</h3><div id='mly' class='mly mut'></div></div>
+<div id='m-cari'><div class='mq'><input id='mq' type='search' placeholder='Cari judul lagu atau artis' aria-label='Cari lagu'/><button type='button' class='btn' id='mgo'>Cari</button></div><p class='mut' id='mst' role='status'>Cari lagu penuh dari Audius.</p><ul id='mres' class='ml'></ul></div>
 <div id='m-fav' hidden='hidden'><ul id='mfav' class='ml'></ul></div>
 <div id='m-lokal' hidden='hidden'><label class='drop'><input type='file' id='mfile' accept='audio/*,video/*' multiple='multiple'/><span>Pilih lagu atau video dari perangkat</span></label><ul id='mloc' class='ml'></ul></div>
 </section>
@@ -861,7 +861,7 @@ onmessage=async e=>{const{base,files,args,out,probe}=e.data;try{
  postMessage({done:true,code,data,log:logs.join('\\n')},data?[data.buffer]:[]);
 }catch(x){postMessage({error:String(x&&x.message||x)})}}`;
 let ffw=null,ffStop=null;
-const mst=t=>{const p=$('#konv .pst');if(p){p.textContent=t;p.style.color=''}};
+let MST=null;const mst=t=>{const p=MST||$('#konv .pst');if(p){p.textContent=t;p.style.color=''}};
 function killFF(){if(ffw){ffw.terminate();ffw=null}if(ffStop){ffStop('Dibatalkan.');ffStop=null}}
 async function ff(files,args,out,probe){
   if(!ffw){mst('Memuat mesin video (±31 MB, pertama kali saja)…');ffw=new Worker(URL.createObjectURL(new Blob([FF_WORKER],{type:'text/javascript'})))}
@@ -1822,18 +1822,16 @@ async function audius(q){
   let last;for(const h of(await host()).slice(0,3)){try{const d=await jget(h+'/v1/tracks/search?limit=25&app_name=AlatEvo&query='+encodeURIComponent(q));
     return d.data.filter(t=>t.is_streamable!==false).map(t=>({id:'a'+t.id,t:t.title,a:t.user&&t.user.name||'',img:t.artwork&&(t.artwork['480x480']||t.artwork['150x150'])||'',dur:t.duration,src:h+'/v1/tracks/'+t.id+'/stream?app_name=AlatEvo',full:1}))}catch(e){last=e;hosts=null}}
   throw last||0}
-async function itunes(q){const d=await jget('https://itunes.apple.com/search?media=music&entity=song&limit=25&term='+encodeURIComponent(q));
-  return d.results.filter(t=>t.previewUrl).map(t=>({id:'i'+t.trackId,t:t.trackName,a:t.artistName,img:(t.artworkUrl100||'').replace('100x100','300x300'),dur:Math.round((t.trackTimeMillis||0)/1000),src:t.previewUrl,full:0}))}
-const row=(t,i,from)=>`<li class="mi" data-i="${i}" data-f="${from}"><img alt="" loading="lazy" src="${esc(t.img||'')}" onerror="this.style.visibility='hidden'"><div><b>${esc(t.t)}</b><small class="mut">${esc(t.a)}${t.full?'':' · cuplikan 30 dtk'}</small></div><button type="button" class="lk mfv" data-fv="${esc(t.id)}" aria-label="Favorit">${fav.some(f=>f.id==t.id)?'❤️':'🤍'}</button></li>`;
+const row=(t,i,from)=>`<li class="mi" data-i="${i}" data-f="${from}"><img alt="" loading="lazy" src="${esc(t.img||'')}" onerror="this.style.visibility='hidden'"><div><b>${esc(t.t)}</b><small class="mut">${esc(t.a)}</small></div><button type="button" class="lk mfv" data-fv="${esc(t.id)}" aria-label="Favorit">${fav.some(f=>f.id==t.id)?'❤️':'🤍'}</button></li>`;
 let res=[];
 function showList(el,list,from,empty){el.innerHTML=list.length?list.map((t,i)=>row(t,i,from)).join(''):`<li class="mut">${empty}</li>`}
 async function search(){
   const q=qs('#mq').value.trim(),out=qs('#mres'),st=qs('#mst');if(!q)return;
   const n=++seq;st.textContent='Mencari…';out.innerHTML='';res=[];let err=0;
-  const r=await Promise.allSettled([audius(q),itunes(q)]);if(n!=seq)return;
+  const r=await Promise.allSettled([audius(q)]);if(n!=seq)return;
   r.forEach(x=>x.status=='fulfilled'?res.push(...x.value):err++);
   const seen=new Set;res=res.filter(t=>{const k=(t.t+t.a).toLowerCase();if(seen.has(k))return false;seen.add(k);return true});
-  st.textContent=res.length?res.length+' lagu ditemukan.'+(err?' (satu sumber gagal dimuat)':''):err==2?'Tidak bisa mencari. Periksa koneksi internet.':'Tidak ada hasil.';
+  st.textContent=res.length?res.length+' lagu ditemukan.'+'':err==1?'Tidak bisa mencari. Periksa koneksi internet.':'Tidak ada hasil.';
   showList(out,res,'r','');
 }
 function play(list,i){Q=list.slice();qi=i;load(true)}
@@ -1878,6 +1876,12 @@ function drawFav(){showList(qs('#mfav'),fav,'f','Belum ada favorit. Ketuk 🤍 p
 $('#media').addEventListener('click',e=>{
   const v=e.target.closest('[data-fv]');if(v){const t=res.concat(fav,Q).find(x=>x.id==v.dataset.fv);togFav(t);document.querySelectorAll('#media [data-fv="'+v.dataset.fv+'"]').forEach(b=>b.textContent=fav.some(f=>f.id==v.dataset.fv)?'❤️':'🤍');drawFav();return}
   const li=e.target.closest('.mi');if(li){const l=li.dataset.f=='f'?fav:res;play(l,+li.dataset.i);li.classList.add('on')}});
+/* simpan MP3 dengan bitrate pilihan */
+qs('#mdl').onclick=async()=>{const t=Q[qi],st=qs('#mdls');if(!t)return;const bt=qs('#mbr').value;MST=st;
+  try{st.textContent='Mengunduh lagu…';const f=await(await fetch(t.src)).blob();if(f.size>150*1048576)throw'File terlalu besar.';
+    const ext=/audio\/(\w+)/.exec(f.type)?.[1]||'mp3',inp='in.'+ext,r=await ff([[inp,f]],['-i',inp,'-vn',...acodec('mp3',bt+'k'),'-y','out.mp3'],'out.mp3');
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([r.data],{type:'audio/mpeg'}));a.download=(t.a+' - '+t.t).replace(/[\\/:*?"<>|]/g,'')+' ('+bt+'k).mp3';a.click();st.textContent='Selesai. MP3 '+bt+' kbps disimpan.'}
+  catch(e){st.textContent='Gagal: '+(typeof e=='string'?e:'lagu tidak bisa diunduh atau situsnya melarang.')}finally{MST=null}};
 /* lokal */
 qs('#mfile').onchange=e=>{const fs=[...e.target.files];if(!fs.length)return;const l=fs.map((f,i)=>({id:'l'+Date.now()+i,t:f.name.replace(/\.[^.]+$/,''),a:'Perangkat ini',img:'',dur:0,src:URL.createObjectURL(f),full:1}));
   showList(qs('#mloc'),l,'l','');qs('#mloc').onclick=ev=>{const li=ev.target.closest('.mi');if(li&&!ev.target.closest('[data-fv]')){ev.stopPropagation();play(l,+li.dataset.i)}}};
