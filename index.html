@@ -92,7 +92,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-vis
 .tiles button span{font-size:30px;line-height:1}
 .tiles button:hover{border-color:var(--ac)}
 .tiles button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-.sel{display:block}.grp{margin-bottom:12px}.grp h4{margin:0 0 6px;font-size:13px;color:var(--mut)}.grp div{display:flex;flex-wrap:wrap;gap:8px}
+.sel{display:block}.grp{margin-bottom:12px}.gtabs,.gtools{display:flex;flex-wrap:wrap;gap:8px}.gtools{margin-top:10px;padding:10px;border:1px dashed var(--ln);border-radius:14px}.gtools[hidden]{display:none}.gtabs button.gon{border-color:var(--ac);color:var(--ac);font-weight:700}.gtabs button::after{content:' \25B8'}.gtabs button.gon::after{content:' \25BE'}.grp h4{margin:0 0 6px;font-size:13px;color:var(--mut)}.grp div{display:flex;flex-wrap:wrap;gap:8px}
 .post{margin-bottom:14px}.post h3 a{color:var(--tx);text-decoration:none}.post img{max-width:100%;height:auto}
 .attrb{margin-top:6px;font-size:12px}footer a{color:inherit}
 @media(max-width:480px){.tiles{grid-template-columns:repeat(3,1fr)}}
@@ -223,7 +223,7 @@ button.lk{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:10
 .cp3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.cp3>div{color:#fff;text-align:center;padding:12px 4px;border-radius:8px}.cp3 b{display:block;font-size:20px}.cp3 small{font-size:11px}
 .cpbd{display:inline-block;padding:3px 12px;border-radius:999px;color:#fff;font-weight:700;font-size:13px}.cpbd.cpw2{background:#eef2f7;color:#334;font-weight:500}
 .cpt{width:100%;border-collapse:collapse}.cpt th,.cpt td{padding:7px 6px;text-align:left;border-bottom:1px dashed var(--ln)}.cpt td:last-child,.cpt th:last-child{text-align:right}.cpsm{font-size:13px}.cptot td{font-weight:700;border-top:2px solid var(--cpc)}
-.cpq{cursor:pointer;padding:10px 0;border-bottom:1px dashed var(--ln)}.cpq>div{display:none;margin-top:6px}.cpq.open>div,.cpq.cpfc>div{display:block}.cpq>b::after{content:'+';float:right}.cpq.open>b::after{content:'–'}.cpq.cpfc>b::after{content:''}
+.cpq{cursor:pointer;padding:10px 0;border-bottom:1px dashed var(--ln)}.cpq>div{display:none;margin-top:6px}.cpq.open>div,.cpq.cpfc>div{display:block}.cpq>b::after{content:'+';float:right}.cpq.open>b::after{content:'\2013'}.cpq.cpfc>b::after{content:''}
 .cpsub{margin:14px 0 6px}.cpgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.cpset{font:inherit;text-align:left;padding:12px;border:1px solid var(--ln);border-radius:8px;background:#fff;cursor:pointer;color:#1c2b3a}.cpset small{display:block;color:#667}.cpset:hover{border-color:var(--cpc)}
 .cptr{display:block;width:100%;text-align:left;cursor:pointer;font:inherit;margin:8px 0;color:#1c2b3a}
 .cpbar{display:flex;justify-content:space-between;align-items:center;background:var(--cpc);color:#fff;padding:10px 14px;border-radius:10px;margin-bottom:10px}.cptm{font-size:20px;font-weight:700;font-variant-numeric:tabular-nums}
@@ -242,7 +242,7 @@ button.lk{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:10
 @media(max-width:480px){.cpgrid{grid-template-columns:repeat(2,1fr)}}
 
 #qrno{display:none!important}
-#cpns,#cpns>*{min-width:0;max-width:100%}#cpbody{min-width:0;max-width:100%;overflow-wrap:anywhere}
+#cpns,#cpns>*{min-width:0;max-width:100%}.cpmt ul{margin:6px 0 6px 18px;padding:0}.cpmt li{margin:4px 0}.cpmt .cpq>div p{margin:4px 0}.cplab{display:table;border-radius:14px 14px 0 0;margin-bottom:-1px;position:relative;z-index:1}.cplab+.card{border-top-left-radius:0}#jam .ctabs{flex-wrap:wrap}.jtime{font-size:clamp(34px,11vw,52px);font-weight:700;font-variant-numeric:tabular-nums;letter-spacing:1px;text-align:center}.jbig{text-align:center}.jlist{list-style:none;margin:0 0 12px;padding:0}.jlist li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed var(--ln)}.jlist li:last-child{border-bottom:0}.jn{flex:1;min-width:0;display:flex;flex-direction:column;text-align:left}.jr{display:flex;flex-direction:column;text-align:right}.jr .jt{font-size:22px;font-variant-numeric:tabular-nums}.jlist .lk{flex:none}.jp .jt{margin-left:auto;font-size:20px;font-variant-numeric:tabular-nums}.jp.nx{background:rgba(124,58,237,.14);border-radius:10px;padding-left:8px;padding-right:8px}.jchk{display:flex;gap:8px;align-items:center}.jsp{width:46px;flex:none}#jalert{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:9999;max-width:92vw;background:var(--card);color:var(--tx);border:2px solid var(--ac);border-radius:14px;padding:12px 16px;box-shadow:0 8px 30px rgba(0,0,0,.3);display:flex;gap:12px;align-items:center}#jalert[hidden]{display:none}#cpbody{min-width:0;max-width:100%;overflow-wrap:anywhere}
 .cpvg{width:100%;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))!important}.cpvd{min-width:0;width:100%}.cpvd>span:last-of-type{min-width:0;overflow-wrap:anywhere}
 .cpgrid,.cpstats,.cp3{max-width:100%}
 #anav{flex-wrap:wrap;margin-bottom:12px}
@@ -306,6 +306,7 @@ button.lk{background:var(--ac);color:#fff;border:0;border-radius:10px;padding:10
 <section id='doctext'><h2>Dokumen ke Teks/HTML</h2><div class='card body'></div></section>
 <section id='epub'><h2>Ebook (EPUB)</h2><div class='card body'></div></section>
 <section id='zone'><h2>Konversi Zona Waktu</h2><div class='card'><div class='pggrid'><label>Tanggal dan jam<input type='datetime-local' id='zt'/></label><label>Zona asal<select id='zf'></select></label></div><button type='button' class='lk' id='znow'>Pakai waktu sekarang</button><ul id='zlist' class='kv'></ul><div class='pggrid'><label>Tambah zona lain<select id='zadd'></select></label></div><button type='button' class='btn' id='zbtn'>Tambahkan</button></div></section>
+<section id='jam'><h2>Jam Dunia</h2><div class='ctabs' id='jtabs'></div><div id='jbody'></div></section>
 <section id='media'><h2>Media</h2>
 <div class='ctabs' id='mtabs'><button type='button' class='on' data-m='cari'>🔎 Cari lagu</button><button type='button' data-m='fav'>❤️ Favorit</button><button type='button' data-m='lokal'>📂 File saya</button></div>
 <audio id='maud' preload='none'></audio>
@@ -338,9 +339,9 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 /* ---------- pengaturan ---------- */
 const SITE={}; /* GANTI baris ini dengan kode dari panel Admin agar berlaku untuk semua pengunjung */
 const DEF={name:'Alat Evo',author:'SharkArt.evo',accent:'#7c3aed',bg:'',notice:'',
- about:"Alat Evo adalah kumpulan alat gratis dalam satu aplikasi web yang ringan, dikembangkan oleh SharkArt.evo agar pekerjaan sehari-hari lebih cepat tanpa perlu memasang aplikasi apa pun.\n\nAPA SAJA YANG ADA\n• Kalkulator: ilmiah, matematika lengkap dengan cara penyelesaian, konversi satuan, suhu, IMT, dan mata uang.\n• Kalender: libur nasional, penanggalan Hijriah dan Jawa, weton, serta catatan pribadi.\n• Konversi: alat PDF, gambar, video, audio, dan arsip.\n• Cuaca: kondisi saat ini, per jam, dan 7 hari ke depan.\n• Media: cari dan putar lagu lengkap dengan lirik, pengatur tempo, dan timer tidur.\n• CPNS & PPPK: tryout SKD, materi, video, info seleksi, dan pencarian formasi.\n• Dokumen & Utilitas: spreadsheet, dokumen ke teks/HTML, ebook EPUB, pelihat dokumen, dan zona waktu.\n• Perpustakaan: buku pribadi, Al-Qur'an, hadis, Alkitab, dan kitab lain.\n\nPRIVASI\nPemrosesan file (konversi, pelihat dokumen, tanda tangan) berjalan di perangkat Anda dan file tidak diunggah ke server kami. Catatan, riwayat, favorit, dan buku tersimpan di browser Anda sendiri. Layanan pihak ketiga hanya dihubungi saat fitur terkait dipakai, misalnya cuaca, kurs mata uang, pencarian lagu, dan terjemahan. Kami tidak memasang iklan dan tidak meminta akun dari pengunjung.\n\nSUMBER DATA DAN TERIMA KASIH\nCuaca: Open-Meteo. Lagu: Audius. Lirik: LRCLIB. Terjemahan: peramban atau MyMemory. Al-Qur'an: QuranEnc. Hadis: hadith-api. Alkitab: HelloAO. Konversi video dan audio: FFmpeg versi WebAssembly. Pengaturan aplikasi disimpan di Firebase dan hanya dapat diubah oleh admin.\n\nCATATAN PENTING\n• Hasil kalkulator, kalender Hijriah/Jawa, dan terjemahan adalah perkiraan; periksa kembali untuk keperluan resmi.\n• Materi CPNS & PPPK bersifat latihan dan bukan situs resmi pemerintah. Soal latihan tidak sama dengan soal ujian asli. Selalu ikuti pengumuman resmi BKN dan instansi di sscasn.bkn.go.id.\n• Teks kitab suci ditampilkan sebagaimana dari sumbernya; rujuklah kitab cetak atau lembaga keagamaan resmi untuk kepentingan ibadah.\n\nDUKUNG KAMI\nAlat Evo gratis dan terus dikembangkan. Jika bermanfaat, dukung lewat QRIS atau sampaikan saran dan temuan masalah melalui kontak di bawah.",
- contact:'',qris:'',books:'',hoff:'0',events:'',links:'',pin:'',fbKey:'',fbEmail:'',cpDates:'Pendaftaran | 2026-11-27 | 2026-12-21 | Daftar hanya lewat sscasn.bkn.go.id. Jangan tunggu hari terakhir, karena server biasanya padat menjelang penutupan.',cpPelamar:'',cpMateri:'',cpVideo:'',cpSoal:'',cpPG:'65,80,166',offMath:[],offTabs:[],
- menus:[{id:'calc',icon:'🧮',label:'Kalkulator',on:true},{id:'cal',icon:'📅',label:'Kalender',on:true},{id:'konv',icon:'🔄',label:'Konversi',on:true},{id:'wx',icon:'⛅',label:'Cuaca',on:true},{id:'media',icon:'🎧',label:'Media',on:true},{id:'cpns',icon:'🏛️',label:'CPNS & PPPK',on:true},{id:'docutil',icon:'🗂️',label:'Dokumen & Utilitas',on:true},{id:'lib',icon:'📚',label:'Perpustakaan',on:true},{id:'sup',icon:'ℹ️',label:'Informasi Kami',on:true}]};
+ about:"Alat Evo adalah kumpulan alat gratis dalam satu aplikasi web yang ringan, dikembangkan oleh SharkArt.evo agar pekerjaan sehari-hari lebih cepat tanpa perlu memasang aplikasi apa pun.\n\nAPA SAJA YANG ADA\n• Kalkulator: ilmiah, matematika lengkap dengan cara penyelesaian, konversi satuan, suhu, IMT, dan mata uang.\n• Kalender: libur nasional, penanggalan Hijriah dan Jawa, weton, serta catatan pribadi.\n• Konversi: alat PDF, gambar, video, audio, dan arsip.\n• Cuaca: kondisi saat ini, per jam, dan 7 hari ke depan.\n• Jam Dunia: jam berbagai kota, jadwal sholat, arah kiblat, dan pengingat azan.\n• Media: cari dan putar lagu lengkap dengan lirik, pengatur tempo, dan timer tidur.\n• CPNS & PPPK: tryout SKD, materi, video, info seleksi, dan pencarian formasi.\n• Dokumen & Utilitas: spreadsheet, dokumen ke teks/HTML, ebook EPUB, pelihat dokumen, dan zona waktu.\n• Perpustakaan: buku pribadi, Al-Qur'an, hadis, Alkitab, dan kitab lain.\n\nPRIVASI\nPemrosesan file (konversi, pelihat dokumen, tanda tangan) berjalan di perangkat Anda dan file tidak diunggah ke server kami. Catatan, riwayat, favorit, dan buku tersimpan di browser Anda sendiri. Layanan pihak ketiga hanya dihubungi saat fitur terkait dipakai, misalnya cuaca, kurs mata uang, pencarian lagu, dan terjemahan. Kami tidak memasang iklan dan tidak meminta akun dari pengunjung.\n\nSUMBER DATA DAN TERIMA KASIH\nCuaca: Open-Meteo. Lagu: Audius. Lirik: LRCLIB. Terjemahan: peramban atau MyMemory. Al-Qur'an: QuranEnc. Hadis: hadith-api. Alkitab: HelloAO. Konversi video dan audio: FFmpeg versi WebAssembly. Pengaturan aplikasi disimpan di Firebase dan hanya dapat diubah oleh admin.\n\nCATATAN PENTING\n• Hasil kalkulator, kalender Hijriah/Jawa, dan terjemahan adalah perkiraan; periksa kembali untuk keperluan resmi.\n• Materi CPNS & PPPK bersifat latihan dan bukan situs resmi pemerintah. Soal latihan tidak sama dengan soal ujian asli. Selalu ikuti pengumuman resmi BKN dan instansi di sscasn.bkn.go.id.\n• Teks kitab suci ditampilkan sebagaimana dari sumbernya; rujuklah kitab cetak atau lembaga keagamaan resmi untuk kepentingan ibadah.\n\nDUKUNG KAMI\nAlat Evo gratis dan terus dikembangkan. Jika bermanfaat, dukung lewat QRIS atau sampaikan saran dan temuan masalah melalui kontak di bawah.",
+ contact:'',qris:'',books:'',hoff:'0',events:'',links:'',pin:'',fbKey:'',fbEmail:'',cpDates:'Pendaftaran | 2026-11-27 | 2026-12-21 | Daftar hanya lewat sscasn.bkn.go.id. Jangan tunggu hari terakhir, karena server biasanya padat menjelang penutupan.',cpPelamar:'',cpMateri:'',cpVideo:'',cpSoal:'',cpPG:'65,80,166',azanUrl:'',offMath:[],offTabs:[],
+ menus:[{id:'calc',icon:'🧮',label:'Kalkulator',on:true},{id:'cal',icon:'📅',label:'Kalender',on:true},{id:'konv',icon:'🔄',label:'Konversi',on:true},{id:'wx',icon:'⛅',label:'Cuaca',on:true},{id:'jam',icon:'🌍',label:'Jam Dunia',on:true},{id:'media',icon:'🎧',label:'Media',on:true},{id:'cpns',icon:'🏛️',label:'CPNS & PPPK',on:true},{id:'docutil',icon:'🗂️',label:'Dokumen & Utilitas',on:true},{id:'lib',icon:'📚',label:'Perpustakaan',on:true},{id:'sup',icon:'ℹ️',label:'Informasi Kami',on:true}]};
 const clean=o=>{const c=JSON.parse(JSON.stringify(DEF));if(!o||typeof o!='object')return c;
  for(const k in DEF){if(k=='menus')continue;if(Array.isArray(DEF[k])){if(Array.isArray(o[k]))c[k]=o[k].map(String)}else if(typeof o[k]=='string')c[k]=o[k]}
  if(Array.isArray(o.menus)){const m=[];o.menus.forEach(x=>{const d=c.menus.find(y=>y.id===(x&&x.id));if(d&&!m.includes(d)){m.push(Object.assign(d,{icon:String(x.icon||d.icon),label:String(x.label||d.label),on:x.on!==false}))}});c.menus=m.concat(c.menus.filter(y=>!m.includes(y)))}
@@ -672,7 +673,24 @@ const IT={
    if(v('mt'))w(v('mt'),c.height*.03,'top');if(v('mb'))w(v('mb'),c.height*.97,'bottom');return c},'-meme')},
  up:{n:'Perbesar gambar',d:'Perbesar resolusi 2×–4× dengan interpolasi halus. Bukan AI: detail baru tidak ditambahkan.',acc:'image/*',multi:1,
   o:'<label>Skala<select id="uk"><option value="2">2×</option><option value="3">3×</option><option value="4">4×</option></select></label>',
-  run:fs=>each(fs,i=>{const k=+v('uk'),c=mc(i.width*k,i.height*k),x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(i,0,0,c.width,c.height);return c},'-besar')}
+  run:fs=>each(fs,i=>{const k=+v('uk'),c=mc(i.width*k,i.height*k),x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(i,0,0,c.width,c.height);return c},'-besar')},
+ isplit:{n:'Split gambar',d:'Pecah satu gambar menjadi beberapa bagian sama besar (kolom × baris), misalnya untuk feed Instagram, puzzle, atau memotong gambar panjang. Tiap bagian diunduh terpisah dan juga tersedia dalam satu ZIP.',acc:'image/*',own:1,nopage:1,
+  o:'<label>Kolom (mendatar)<input id="isc" type="number" min="1" max="20" value="3"></label><label>Baris (menurun)<input id="isr" type="number" min="1" max="20" value="1"></label><label>Format<select id="isf"><option value="image/png">PNG</option><option value="image/jpeg">JPG</option><option value="image/webp">WebP</option></select></label><label>Buat ZIP<select id="isz"><option value="1">Ya</option><option value="0">Tidak</option></select></label>',
+  run:async fs=>{
+   const c=Math.round(+v('isc')||0),r=Math.round(+v('isr')||0);
+   if(c<1||r<1||c>20||r>20)throw'Kolom dan baris harus antara 1 dan 20.';
+   if(c*r<2)throw'Isi minimal 2 bagian (kolom × baris).';
+   if(c*r>100)throw'Maksimal 100 bagian sekaligus.';
+   const t=v('isf'),ext=EX[t]||'png',o=[],z=new JSZip(),i=await li(fs[0]),w=Math.floor(i.width/c),h=Math.floor(i.height/r);
+   if(w<1||h<1)throw'Gambar terlalu kecil untuk dibagi sebanyak itu.';
+   for(let y=0;y<r;y++)for(let x=0;x<c;x++){
+    const sx=x*w,sy=y*h,pw=x==c-1?i.width-sx:w,ph=y==r-1?i.height-sy:h,cv=mc(pw,ph),cx=cv.getContext('2d');
+    if(t=='image/jpeg'){cx.fillStyle='#fff';cx.fillRect(0,0,cv.width,cv.height)}
+    cx.drawImage(i,sx,sy,pw,ph,0,0,pw,ph);
+    const b=await tb(cv,t,.92);if(!b)throw'Format tidak didukung browser ini.';
+    const n=bn(fs[0])+'-baris'+(y+1)+'-kolom'+(x+1)+'.'+ext;o.push([n,b]);z.file(n,b)}
+   if(v('isz')=='1')o.push([bn(fs[0])+'-split.zip',await z.generateAsync({type:'blob'})]);
+   return o}}
 };
 
 /* ---------- konversi dokumen (dua arah) ---------- */
@@ -1010,13 +1028,18 @@ const AT={
     if(!list.length)throw'Arsip kosong.';return list.slice(0,300).map(([n,b])=>[n.replace(/^\/+/,''),typed(n,b)])}}
 };
 /* ---------- mesin alat (PDF & Gambar) ---------- */
-const TT={konv:Object.assign({},T,IT,VT,AT)},S={konv:{cur:'word2pdf',files:[]}},GR={'Dokumen ke PDF':['word2pdf','xls2pdf','ppt2pdf','html2p','txt2pdf','img2pdf'],'PDF ke dokumen':['pdf2doc','pdf2xls','pdf2ppt','pdf2img','pdf2txt','pdf2html','ocr'],'Atur dan edit PDF':['merge','split','extract','remove','organize','rotate','crop','compress','repair','meta','pagenum','mark'],'Keamanan dan tanda tangan':['unlock','protect','sign','redact','compare'],'Pintar dan otomatis':['summary','translate','ask','ocrpdf','pdf2md','pextract','forms','scan','workflow'],'Video dan audio':['v2v','audio','v2gif','vcomp','trim','vcrop','vrot','mute','vjoin','gifmk','gif2mp4'],'Arsip':['zipmk','unzip'],'Gambar':['comp','resize','icrop','iconv','rot','wm','edit','meme','up']};
+const TT={konv:Object.assign({},T,IT,VT,AT)},S={konv:{cur:'word2pdf',files:[]}},GR={'Dokumen ke PDF':['word2pdf','xls2pdf','ppt2pdf','html2p','txt2pdf','img2pdf'],'PDF ke dokumen':['pdf2doc','pdf2xls','pdf2ppt','pdf2img','pdf2txt','pdf2html','ocr'],'Atur dan edit PDF':['merge','split','extract','remove','organize','rotate','crop','compress','repair','meta','pagenum','mark'],'Keamanan dan tanda tangan':['unlock','protect','sign','redact','compare'],'Pintar dan otomatis':['summary','translate','ask','ocrpdf','pdf2md','pextract','forms','scan','workflow'],'Video dan audio':['v2v','audio','v2gif','vcomp','trim','vcrop','vrot','mute','vjoin','gifmk','gif2mp4'],'Arsip':['zipmk','unzip'],'Gambar':['comp','resize','icrop','iconv','rot','wm','edit','meme','up','isplit']};
 const ok=(f,acc)=>!acc||acc.split(',').some(a=>a.startsWith('.')?f.name.toLowerCase().endsWith(a):f.type.startsWith(a.replace('*','')));
 function build(sec){
-  const sl=$('#'+sec+' .sel');
-  sl.innerHTML=Object.entries(GR).map(([g,ks])=>`<div class="grp"><h4>${g}</h4><div>${ks.map(k=>`<button data-k="${k}">${TT[sec][k].n}</button>`).join('')}</div></div>`).join('');
-  sl.onclick=e=>{const b=e.target.closest('button');if(b)pick(sec,b.dataset.k)};
-  pick(sec,S[sec].cur);
+  const sl=$('#'+sec+' .sel'),gs=Object.entries(GR);
+  sl.innerHTML=`<div class="gtabs">${gs.map(([g],i)=>`<button type="button" data-g="${i}" aria-expanded="false">${g}</button>`).join('')}</div><div class="gtools" hidden="hidden"></div>`;
+  const gt=sl.querySelector('.gtools');
+  const show=i=>{S[sec].grp=i;
+    sl.querySelectorAll('.gtabs button').forEach(b=>{const on=i!=null&&+b.dataset.g==i;b.classList.toggle('gon',on);b.setAttribute('aria-expanded',on?'true':'false')});
+    if(i==null){gt.hidden=true;gt.innerHTML='';return}
+    gt.hidden=false;gt.innerHTML=gs[i][1].map(k=>`<button type="button" data-k="${k}"${k==S[sec].cur?' class="on"':''}>${TT[sec][k].n}</button>`).join('')};
+  sl.onclick=e=>{const g=e.target.closest('[data-g]');if(g){const i=+g.dataset.g;show(S[sec].grp===i?null:i);return}const b=e.target.closest('[data-k]');if(b)pick(sec,b.dataset.k)};
+  show(null);pick(sec,S[sec].cur);
 }
 function pick(sec,k){
   const s=S[sec],t=TT[sec][k],R=x=>$('#'+sec+' '+x);s.cur=k;s.files=[];
@@ -1492,13 +1515,14 @@ function adminView(){
   <div class="card opt"><h3>Kalender</h3>${F('hoff','Koreksi tanggal Hijriah (hari, mis. -1, 0, 1)','number')}${F('events','Hari tambahan, satu per baris: 2027-03-01 Nama acara (atau 03-01 untuk tiap tahun). Awali nama dengan ! untuk tanggal merah.','area')}</div>
   <div class="card opt"><h3>Perpustakaan</h3>${F('books','Buku untuk koleksi bersama, satu per baris: Judul | Penulis | https://… (PDF/EPUB). Hanya buku yang boleh Anda bagikan.','area')}</div>
   <div class="card opt"><h3>CPNS &amp; PPPK</h3>${F('cpDates','Jadwal, satu per baris: Nama | 2026-11-27 | 2026-12-21 | catatan','area')}${F('cpPG','Nilai ambang TWK, TIU, TKP (pisahkan koma)')}${F('cpPelamar','Rekap pelamar, satu per baris: Instansi | Pelamar | Submit | Formasi (kosong = data bawaan)','area')}${F('cpMateri','Materi, satu per baris: Kategori | Judul | https://tautan.pdf | ukuran','area')}${F('cpVideo','Tautan video, satu per baris: TIU | Judul | Subjudul | https://tautan (judul sama dengan daftar bawaan; baris baru ditambahkan)','area')}${F('cpSoal','Tambahan soal (JSON). TWK/TIU: {"s":"TWK","q":"…","o":["A","B"],"k":0,"e":"pembahasan"}. TKP: {"s":"TKP","q":"…","o":[…],"sc":[5,3,1],"e":"…"}. Bungkus dalam [ ].','area')}<label>Atau impor soal dari berkas JSON<input type="file" id="acps" accept=".json"></label></div>
+  <div class="card opt"><h3>Jam Dunia</h3>${F('azanUrl','Tautan audio azan (https://… berformat .mp3 atau .ogg). Kosong = nada pengingat bawaan')}</div>
   <div class="card opt"><h3>Informasi Kami</h3>${F('about','Teks informasi','area')}${F('contact','Kontak','area')}${F('qris','URL gambar QRIS')}<label>Atau unggah gambar QRIS<input type="file" id="aqr" accept="image/*"></label></div>
   <div class="card opt"><h3>Keamanan dan data</h3><label>PIN baru (kosongkan jika tidak diganti)<input id="anpin" type="password" autocomplete="new-password"></label>
    <div class="pout"><button class="lk" id="ahist">Hapus riwayat kalkulator</button><button class="lk" id="anote">Hapus semua catatan kalender</button><button class="lk" id="areset">Kembalikan pengaturan awal</button></div></div>
   <div class="pout"><button class="btn" id="asave">Simpan</button><button class="btn" id="aexp">Buat kode publikasi</button><button class="lk" id="aout">Keluar admin</button></div><p id="amsg" class="mut" role="status"></p><textarea id="acode" readonly hidden aria-label="Kode publikasi"></textarea>`;
   $('#acps').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const t=await f.text();JSON.parse(t);box.querySelector('[data-k=cpSoal]').value=t}catch(x){$('#amsg').textContent='Berkas JSON tidak valid.'}};
   const cards=[...box.querySelectorAll('.card.opt')],nav=document.createElement('div');nav.className='ctabs';nav.id='anav';
-  const AI={'Database Firebase':'☁️','Tampilan':'🎨','Menu utama':'🧭','Tab kalkulator':'🧮','Kalender':'📅','Perpustakaan':'📚','CPNS & PPPK':'🏛️','Informasi Kami':'ℹ️','Keamanan dan data':'🔒'};
+  const AI={'Database Firebase':'☁️','Tampilan':'🎨','Menu utama':'🧭','Tab kalkulator':'🧮','Kalender':'📅','Perpustakaan':'📚','CPNS & PPPK':'🏛️','Jam Dunia':'🌍','Informasi Kami':'ℹ️','Keamanan dan data':'🔒'};
   const pick_=i=>{cards.forEach((c,j)=>c.style.display=j==i?'':'none');[...nav.children].forEach((b,j)=>b.classList.toggle('on',j==i));window.__adm=i};
   cards.forEach((c,i)=>{const t=c.querySelector('h3').textContent,b=document.createElement('button');b.type='button';b.textContent=(AI[t]||'📄')+' '+t;b.onclick=()=>pick_(i);nav.appendChild(b)});
   if(cards.length){cards[0].parentNode.insertBefore(nav,cards[0]);pick_(Math.min(window.__adm||0,cards.length-1))}
@@ -1985,6 +2009,123 @@ const BANK0=[
 ['TKP','Warga bertanya tentang layanan unit lain dan Anda tidak tahu jawabannya. Anda akan ...',['Mengatakan tidak tahu','Mencari informasi yang benar lalu mengantarkan atau mengarahkan warga','Menjawab sekenanya','Menyuruh bertanya sendiri','Mengabaikan'],[2,5,1,2,1],'Jangan memberi informasi sembarangan; bantu sampai warga terlayani.'],
 ['TKP','Atasan baru Anda menerapkan cara kerja berbeda dari yang biasa Anda lakukan. Anda akan ...',['Menyampaikan keberatan ke rekan-rekan','Mempelajari alasannya, mencoba, lalu memberi masukan bila ada','Mengerjakan dengan cara lama','Pura-pura menurut','Meminta pindah unit'],[1,5,2,2,1],'Fleksibel dan terbuka terhadap perubahan sambil tetap memberi masukan konstruktif.']
 ];
+/* ---------- Jam Dunia: jam dunia, waktu sholat, azan ---------- */
+(function(){
+const R=$('#jam'),TB=R.querySelector('#jtabs'),B=R.querySelector('#jbody');
+const jg=(k,d)=>{try{const v=JSON.parse(ls.get(k)||'null');return v==null?d:v}catch(e){return d}};
+const js=(k,v)=>ls.set(k,JSON.stringify(v));
+const LOCAL=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||'UTC'}catch(e){return'UTC'}})();
+const WZ=[['Asia/Jakarta','Jakarta (WIB)'],['Asia/Makassar','Makassar (WITA)'],['Asia/Jayapura','Jayapura (WIT)'],['Asia/Singapore','Singapura'],['Asia/Kuala_Lumpur','Kuala Lumpur'],['Asia/Bangkok','Bangkok'],['Asia/Manila','Manila'],['Asia/Hong_Kong','Hong Kong'],['Asia/Shanghai','Beijing'],['Asia/Tokyo','Tokyo'],['Asia/Seoul','Seoul'],['Asia/Kolkata','New Delhi'],['Asia/Dhaka','Dhaka'],['Asia/Karachi','Karachi'],['Asia/Dubai','Dubai'],['Asia/Riyadh','Makkah / Madinah'],['Asia/Qatar','Doha'],['Asia/Tehran','Teheran'],['Europe/Istanbul','Istanbul'],['Europe/Moscow','Moskow'],['Africa/Cairo','Kairo'],['Africa/Nairobi','Nairobi'],['Africa/Johannesburg','Johannesburg'],['Africa/Lagos','Lagos'],['Africa/Casablanca','Casablanca'],['Europe/London','London'],['Europe/Paris','Paris'],['Europe/Berlin','Berlin'],['Europe/Amsterdam','Amsterdam'],['Europe/Madrid','Madrid'],['Australia/Perth','Perth'],['Australia/Sydney','Sydney'],['Pacific/Auckland','Auckland'],['Pacific/Honolulu','Honolulu'],['America/Anchorage','Anchorage'],['America/Los_Angeles','Los Angeles'],['America/Denver','Denver'],['America/Chicago','Chicago'],['America/New_York','New York'],['America/Toronto','Toronto'],['America/Mexico_City','Mexico City'],['America/Sao_Paulo','Sao Paulo'],['America/Argentina/Buenos_Aires','Buenos Aires'],['UTC','UTC']];
+const zname=z=>(WZ.find(x=>x[0]==z)||[z,z.split('/').pop().replace(/_/g,' ')])[1];
+const CITIES=[['Banda Aceh',5.5483,95.3238,'Asia/Jakarta','id'],['Medan',3.5952,98.6722,'Asia/Jakarta','id'],['Padang',-0.9471,100.4172,'Asia/Jakarta','id'],['Pekanbaru',0.5071,101.4478,'Asia/Jakarta','id'],['Batam',1.0456,104.0305,'Asia/Jakarta','id'],['Jambi',-1.6101,103.6131,'Asia/Jakarta','id'],['Palembang',-2.9761,104.7754,'Asia/Jakarta','id'],['Bengkulu',-3.8004,102.2655,'Asia/Jakarta','id'],['Bandar Lampung',-5.4292,105.261,'Asia/Jakarta','id'],['Pangkal Pinang',-2.1316,106.1169,'Asia/Jakarta','id'],['Jakarta',-6.2088,106.8456,'Asia/Jakarta','id'],['Serang',-6.12,106.1503,'Asia/Jakarta','id'],['Bandung',-6.9175,107.6191,'Asia/Jakarta','id'],['Cirebon',-6.732,108.5523,'Asia/Jakarta','id'],['Semarang',-6.9667,110.4167,'Asia/Jakarta','id'],['Surakarta (Solo)',-7.5666,110.8283,'Asia/Jakarta','id'],['Yogyakarta',-7.7956,110.3695,'Asia/Jakarta','id'],['Surabaya',-7.2575,112.7521,'Asia/Jakarta','id'],['Malang',-7.9666,112.6326,'Asia/Jakarta','id'],['Pontianak',-0.0263,109.3425,'Asia/Jakarta','id'],['Palangkaraya',-2.2161,113.9135,'Asia/Jakarta','id'],['Banjarmasin',-3.3199,114.5908,'Asia/Makassar','id'],['Balikpapan',-1.2379,116.8529,'Asia/Makassar','id'],['Samarinda',-0.5022,117.1536,'Asia/Makassar','id'],['Denpasar',-8.6705,115.2126,'Asia/Makassar','id'],['Mataram',-8.5833,116.1167,'Asia/Makassar','id'],['Kupang',-10.1772,123.607,'Asia/Makassar','id'],['Makassar',-5.1477,119.4327,'Asia/Makassar','id'],['Manado',1.4748,124.8421,'Asia/Makassar','id'],['Palu',-0.8917,119.8707,'Asia/Makassar','id'],['Kendari',-3.9985,122.5129,'Asia/Makassar','id'],['Gorontalo',0.5435,123.0568,'Asia/Makassar','id'],['Ambon',-3.6954,128.1814,'Asia/Jayapura','id'],['Ternate',0.7833,127.3667,'Asia/Jayapura','id'],['Jayapura',-2.5337,140.7181,'Asia/Jayapura','id'],['Manokwari',-0.8615,134.062,'Asia/Jayapura','id'],['Sorong',-0.8762,131.2558,'Asia/Jayapura','id'],['Merauke',-8.4932,140.4018,'Asia/Jayapura','id'],['Makkah',21.4225,39.8262,'Asia/Riyadh','w'],['Madinah',24.4672,39.6111,'Asia/Riyadh','w'],['Kuala Lumpur',3.139,101.6869,'Asia/Kuala_Lumpur','w'],['Singapura',1.3521,103.8198,'Asia/Singapore','w'],['Bandar Seri Begawan',4.9031,114.9398,'Asia/Brunei','w'],['Kairo',30.0444,31.2357,'Africa/Cairo','w'],['Istanbul',41.0082,28.9784,'Europe/Istanbul','w'],['Dubai',25.2048,55.2708,'Asia/Dubai','w'],['London',51.5072,-0.1276,'Europe/London','w'],['Amsterdam',52.3676,4.9041,'Europe/Amsterdam','w'],['New York',40.7128,-74.006,'America/New_York','w'],['Tokyo',35.6762,139.6503,'Asia/Tokyo','w'],['Sydney',-33.8688,151.2093,'Australia/Sydney','w']];
+const MET={kemenag:['Kemenag RI',20,18],mwl:['Muslim World League',18,17],isna:['ISNA (Amerika Utara)',15,15],egypt:['Mesir',19.5,17.5],umm:['Umm al-Qura (Makkah)',18.5,'90m'],muis:['MUIS Singapura',20,18],jakim:['JAKIM Malaysia',18,18]};
+/* rumus astronomi untuk waktu sholat */
+const rad=Math.PI/180,sn=x=>Math.sin(x*rad),cs=x=>Math.cos(x*rad),tn=x=>Math.tan(x*rad),asn=x=>Math.asin(x)/rad,acs=x=>Math.acos(x)/rad,at2=(y,x)=>Math.atan2(y,x)/rad,acot=x=>Math.atan(1/x)/rad;
+const fa=a=>{a=a%360;return a<0?a+360:a},fh=h=>{h=h%24;return h<0?h+24:h};
+const julian=(y,m,d)=>{if(m<=2){y-=1;m+=12}const A=Math.floor(y/100),Bb=2-A+Math.floor(A/4);return Math.floor(365.25*(y+4716))+Math.floor(30.6001*(m+1))+d+Bb-1524.5};
+const sunPos=jd=>{const D=jd-2451545,g=fa(357.529+.98560028*D),q=fa(280.459+.98564736*D),L=fa(q+1.915*sn(g)+.02*sn(2*g)),e=23.439-3.6e-7*D,RA=fh(at2(cs(e)*sn(L),cs(L))/15);return{decl:asn(sn(e)*sn(L)),eqt:q/15-RA}};
+function calc(y,m,d,lat,lon,tz,mt,asrF){
+  const jd=julian(y,m,d)-lon/360,mid=t=>fh(12-sunPos(jd+t).eqt);
+  const ang=(a,t,ccw)=>{const dc=sunPos(jd+t).decl,x=(-sn(a)-sn(dc)*sn(lat))/(cs(dc)*cs(lat));if(x<-1||x>1)return NaN;const h=acs(x)/15;return mid(t)+(ccw?-h:h)};
+  const asr=t=>{const dc=sunPos(jd+t).decl;return ang(-acot(asrF+tn(Math.abs(lat-dc))),t)};
+  const nz=(a,b)=>isNaN(a)?b:a;
+  let T={fajr:5,sunrise:6,dhuhr:12,asr:13,sunset:18,isha:18},o;
+  for(let k=0;k<2;k++){const g=x=>x/24;
+    o={fajr:ang(mt[1],g(T.fajr),1),sunrise:ang(.833,g(T.sunrise),1),dhuhr:mid(g(T.dhuhr)),asr:asr(g(T.asr)),sunset:ang(.833,g(T.sunset)),isha:typeof mt[2]=='number'?ang(mt[2],g(T.isha)):NaN};
+    T={fajr:nz(o.fajr,T.fajr),sunrise:nz(o.sunrise,T.sunrise),dhuhr:o.dhuhr,asr:nz(o.asr,T.asr),sunset:nz(o.sunset,T.sunset),isha:nz(o.isha,T.isha)}}
+  const adj=x=>x+tz-lon/15,r={fajr:adj(o.fajr),sunrise:adj(o.sunrise),dhuhr:adj(o.dhuhr),asr:adj(o.asr),sunset:adj(o.sunset),isha:adj(o.isha)};
+  if(typeof mt[2]!='number')r.isha=r.sunset+1.5;
+  return r}
+const qibla=(lat,lon)=>{const d=39.8262-lon;return fa(at2(sn(d),cs(lat)*tn(21.4225)-sn(lat)*cs(d)))};
+/* format */
+const fm={};
+const tf=(loc,tz,o)=>{const k=loc+'|'+tz+'|'+JSON.stringify(o);if(!fm[k]){try{fm[k]=new Intl.DateTimeFormat(loc,Object.assign({timeZone:tz},o))}catch(e){fm[k]=new Intl.DateTimeFormat(loc,o)}}return fm[k]};
+let h12=!!jg('evoJamH12',false);
+const clk=(ms,tz,sec)=>h12?tf('en-US',tz,{hour:'numeric',minute:'2-digit',second:sec?'2-digit':undefined,hour12:true}).format(ms):tf('en-GB',tz,{hour:'2-digit',minute:'2-digit',second:sec?'2-digit':undefined,hourCycle:'h23'}).format(ms);
+const fdate=(ms,tz,short)=>tf('id-ID',tz,short?{weekday:'short',day:'numeric',month:'short'}:{weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(ms);
+const ymd=(ms,tz)=>tf('en-CA',tz,{year:'numeric',month:'2-digit',day:'2-digit'}).format(ms);
+const ddiff=(ms,tz)=>Math.round((Date.parse(ymd(ms,tz))-Date.parse(ymd(ms,LOCAL)))/864e5);
+const rel=(ms,tz)=>{const d=ddiff(ms,tz),o=(offset(ms,tz)-offset(ms,LOCAL))/60,a=[];if(d)a.push(d==1?'besok':d==-1?'kemarin':(d>0?'+':'')+d+' hari');a.push(o==0?'sama dengan perangkat':(o>0?'+':'-')+String(Math.abs(o)).replace('.',',')+' jam');return a.join(' · ')};
+const dn=(ms,tz)=>{const h=+tf('en-GB',tz,{hour:'2-digit',hourCycle:'h23'}).format(ms);return h>=6&&h<18?'🌞':'🌙'};
+const hms=ms=>{ms=Math.max(0,Math.floor(ms/1000));const h=Math.floor(ms/3600),m=Math.floor(ms%3600/60),s=ms%60;return[h,m,s].map(x=>String(x).padStart(2,'0')).join(':')};
+/* ---------- jam dunia ---------- */
+let zs=jg('evoJamZones',['Asia/Riyadh','Europe/London','America/New_York','Asia/Tokyo','Australia/Sydney']);
+if(!Array.isArray(zs))zs=[];zs=zs.filter(z=>{try{new Intl.DateTimeFormat('en',{timeZone:z});return true}catch(e){return false}});
+const tickWorld=()=>{const a=$('#jlt');if(!a)return;const n=Date.now();a.textContent=clk(n,LOCAL,1);$('#jld').textContent=fdate(n,LOCAL);
+  R.querySelectorAll('#jlist li[data-z]').forEach(li=>{const z=li.dataset.z;li.querySelector('.jt').textContent=clk(n,z,1);li.querySelector('.jd').textContent=fdate(n,z,1);li.querySelector('.jo').textContent=rel(n,z);li.querySelector('.jdn').textContent=dn(n,z)})};
+const buildList=()=>{$('#jlist').innerHTML=zs.map(z=>`<li data-z="${esc(z)}"><span class="jn"><b><span class="jdn"></span> ${esc(zname(z))}</b><small class="mut jo"></small></span><span class="jr"><b class="jt"></b><small class="mut jd"></small></span><button type="button" class="lk" data-rm="${esc(z)}" aria-label="Hapus ${esc(zname(z))}">✕</button></li>`).join('')||'<li class="mut">Belum ada kota. Tambahkan di bawah.</li>';tickWorld()};
+function worldView(){
+  let all=[];try{all=Intl.supportedValuesOf('timeZone')}catch(e){}
+  const list=WZ.concat(all.filter(z=>!WZ.some(x=>x[0]==z)).map(z=>[z,z.replace(/_/g,' ')]));
+  B.innerHTML=`<div class="card jbig"><div id="jlt" class="jtime"></div><div id="jld"></div><small class="mut">Zona waktu perangkat: ${esc(LOCAL)}</small></div>
+  <div class="card"><label class="jchk"><input type="checkbox" id="jh12"${h12?' checked':''}/> Format 12 jam (AM/PM)</label><ul id="jlist" class="jlist"></ul>
+  <div class="pggrid"><label>Tambah kota atau zona<select id="jadd">${list.map(([z,n])=>`<option value="${esc(z)}">${esc(n)}</option>`).join('')}</select></label></div><button type="button" class="btn" id="jaddb">Tambahkan</button></div>`;
+  buildList();
+  $('#jh12').onchange=e=>{h12=e.target.checked;js('evoJamH12',h12);tickWorld()};
+  $('#jaddb').onclick=()=>{const z=$('#jadd').value;if(z&&!zs.includes(z)){zs.push(z);js('evoJamZones',zs);buildList()}};
+  $('#jlist').onclick=e=>{const b=e.target.closest('[data-rm]');if(b){zs=zs.filter(z=>z!=b.dataset.rm);js('evoJamZones',zs);buildList()}}}
+/* ---------- waktu sholat ---------- */
+let ps=Object.assign({city:'Jakarta',lat:-6.2088,lon:106.8456,tz:'Asia/Jakarta',method:'kemenag',asr:1,ihti:2,az:{},gps:0},jg('evoJamPray',{}));
+if(!MET[ps.method])ps.method='kemenag';if(!ps.az||typeof ps.az!='object')ps.az={};
+try{new Intl.DateTimeFormat('en',{timeZone:ps.tz})}catch(e){ps.tz=LOCAL}
+const savePs=()=>js('evoJamPray',ps);
+const AZ=['subuh','zuhur','asar','maghrib','isya'];
+const ROWS=[['imsak','Imsak'],['subuh','Subuh'],['terbit','Terbit'],['zuhur','Zuhur'],['asar','Asar'],['maghrib','Maghrib'],['isya','Isya']];
+function times(off){
+  const p=parts_(Date.now(),ps.tz),dt=new Date(Date.UTC(p.year,p.month-1,p.day+off)),y=dt.getUTCFullYear(),m=dt.getUTCMonth()+1,d=dt.getUTCDate();
+  const tz=offset(Date.UTC(y,m-1,d,12),ps.tz)/60,r=calc(y,m,d,ps.lat,ps.lon,tz,MET[ps.method],+ps.asr||1),ih=(+ps.ihti||0)/60,ms=h=>isNaN(h)?NaN:Date.UTC(y,m-1,d)+(h-tz)*36e5;
+  return[['imsak','Imsak',ms(r.fajr+ih-10/60)],['subuh','Subuh',ms(r.fajr+ih)],['terbit','Terbit',ms(r.sunrise-ih)],['zuhur','Zuhur',ms(r.dhuhr+ih)],['asar','Asar',ms(r.asr+ih)],['maghrib','Maghrib',ms(r.sunset+ih)],['isya','Isya',ms(r.isha+ih)]]}
+let tc=null;
+const today=()=>{const p=parts_(Date.now(),ps.tz),k=[p.year,p.month,p.day,ps.lat,ps.lon,ps.tz,ps.method,ps.asr,ps.ihti].join('|');if(!tc||tc.k!=k)tc={k,l:times(0)};return tc.l};
+const nextP=()=>{const n=Date.now(),l=today().filter(x=>AZ.includes(x[0])&&x[2]>n);if(l.length)return l[0];const t=times(1).find(x=>x[0]=='subuh');return t&&!isNaN(t[2])?t:null};
+/* azan */
+let aud=null,actx=null;
+const AC=window.AudioContext||window.webkitAudioContext;
+const unlock=()=>{try{actx=actx||new AC();if(actx.resume)actx.resume()}catch(e){}};
+const beep=()=>{try{unlock();[523,659,784,659,523,784,1046].forEach((f,i)=>{const o=actx.createOscillator(),g=actx.createGain(),t0=actx.currentTime+i*.45;o.type='sine';o.frequency.value=f;o.connect(g);g.connect(actx.destination);g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.25,t0+.05);g.gain.linearRampToValueAtTime(0,t0+.42);o.start(t0);o.stop(t0+.45)})}catch(e){}};
+const stopAzan=()=>{if(aud){aud.pause();aud=null}};
+const playAzan=()=>{stopAzan();const u=String(CFG.azanUrl||'').trim();if(/^https?:\/\//i.test(u)){aud=new Audio(u);aud.play().catch(beep)}else beep()};
+const ban=document.createElement('div');ban.id='jalert';ban.hidden=true;ban.setAttribute('role','alert');ban.innerHTML='<span id="jatx"></span><button type="button" class="btn" id="jaok">Tutup</button>';document.body.appendChild(ban);
+ban.querySelector('#jaok').onclick=()=>{ban.hidden=true;stopAzan()};
+const alarm=(title,body)=>{ban.querySelector('#jatx').textContent=title+(body?' · '+body:'');ban.hidden=false;playAzan();try{if('Notification' in window&&Notification.permission=='granted')new Notification(title,{body})}catch(e){}};
+const chkAzan=()=>{if(!AZ.some(k=>ps.az[k]))return;const n=Date.now();today().forEach(([k,nm,t])=>{if(!ps.az[k]||isNaN(t)||n<t||n>=t+90000)return;const id=k+'@'+t;if(ls.get('evoJamFired')!==id){ls.set('evoJamFired',id);alarm('Waktu '+nm+' tiba',clk(t,ps.tz,0)+' · '+ps.city)}})};
+const hijri=n=>{try{return tf('id-ID-u-ca-islamic-umalqura',ps.tz,{day:'numeric',month:'long',year:'numeric'}).format(n)}catch(e){return''}};
+const tickPray=()=>{if(!$('#pcd'))return;const n=Date.now(),l=today(),nx=nextP();
+  R.querySelectorAll('.jp').forEach(li=>{const x=l.find(y=>y[0]==li.dataset.p);li.querySelector('.jt').textContent=x&&!isNaN(x[2])?clk(x[2],ps.tz,0):'-';li.classList.toggle('nx',!!nx&&nx[0]==li.dataset.p)});
+  $('#pnext').textContent=nx?'Berikutnya: '+nx[1]+' pukul '+clk(nx[2],ps.tz,0)+(l.includes(nx)?'':' (besok)'):'Waktu tidak tersedia untuk lokasi ini.';
+  $('#pcd').textContent=nx?hms(nx[2]-n):'--:--:--';
+  $('#ploc').textContent=ps.city+' · '+fdate(n,ps.tz)+(hijri(n)?' · '+hijri(n)+' (perkiraan)':'')};
+function prayView(){
+  const mk=(a,lbl)=>`<optgroup label="${lbl}">`+a.map(c=>`<option value="${esc(c[0])}"${c[0]==ps.city?' selected':''}>${esc(c[0])}</option>`).join('')+'</optgroup>';
+  const q=qibla(ps.lat,ps.lon),qd=['utara','timur laut','timur','tenggara','selatan','barat daya','barat','barat laut'][Math.round(q/45)%8];
+  B.innerHTML=`<div class="card"><div class="pggrid"><label>Lokasi<select id="pcity">${ps.gps?'<option value="__gps" selected>Lokasi saya (GPS)</option>':''}${mk(CITIES.filter(c=>c[4]=='id'),'Indonesia')}${mk(CITIES.filter(c=>c[4]!='id'),'Dunia')}</select></label>
+  <label>Metode<select id="pmet">${Object.entries(MET).map(([k,v])=>`<option value="${k}"${k==ps.method?' selected':''}>${esc(v[0])}</option>`).join('')}</select></label>
+  <label>Mazhab untuk Asar<select id="pasr"><option value="1"${ps.asr==1?' selected':''}>Syafii, Maliki, Hanbali</option><option value="2"${ps.asr==2?' selected':''}>Hanafi</option></select></label>
+  <label>Ihtiyati (menit)<input id="pih" type="number" min="0" max="10" value="${+ps.ihti||0}"/></label></div>
+  <button type="button" class="lk" id="pgps">📍 Pakai lokasi saya</button> <small class="mut" id="pgmsg"></small></div>
+  <div class="card jbig"><div class="mut" id="pnext"></div><div class="jtime" id="pcd"></div><div class="mut" id="ploc"></div></div>
+  <div class="card"><ul class="jlist">${ROWS.map(([k,nm])=>`<li class="jp" data-p="${k}"><b>${nm}</b><span class="jt"></span>${AZ.includes(k)?`<label class="jchk" title="Bunyikan azan saat ${nm}"><input type="checkbox" data-az="${k}"${ps.az[k]?' checked':''}/> 🔔</label>`:'<span class="jsp"></span>'}</li>`).join('')}</ul>
+  <p class="mut">Centang 🔔 untuk membunyikan azan dan menampilkan pengingat saat waktunya tiba. Halaman ini harus tetap terbuka, dan browser dapat menahan suara sampai Anda berinteraksi dengan halaman.</p>
+  <div class="pout"><button type="button" class="lk" id="ptest">🔊 Tes azan</button><button type="button" class="lk" id="pnot">🔔 Izinkan notifikasi</button></div></div>
+  <div class="card"><p>🧭 Arah kiblat dari lokasi ini: <b>${Math.round(q)}°</b> dari utara (${qd}).</p><p class="mut">Jadwal dihitung di perangkat dengan rumus astronomi, tanpa mengirim lokasi ke server. Selisih satu atau dua menit dengan jadwal resmi bisa terjadi; ikuti pengumuman masjid atau Kemenag untuk keperluan ibadah.</p></div>`;
+  $('#pcity').onchange=e=>{const c=CITIES.find(x=>x[0]==e.target.value);if(c){ps.city=c[0];ps.lat=c[1];ps.lon=c[2];ps.tz=c[3];ps.gps=0;savePs();prayView()}};
+  $('#pmet').onchange=e=>{ps.method=e.target.value;savePs();prayView()};
+  $('#pasr').onchange=e=>{ps.asr=+e.target.value;savePs();prayView()};
+  $('#pih').onchange=e=>{ps.ihti=Math.min(10,Math.max(0,Math.round(+e.target.value||0)));savePs();prayView()};
+  $('#pgps').onclick=()=>{const m=$('#pgmsg');if(!navigator.geolocation){m.textContent='Browser tidak mendukung lokasi.';return}m.textContent='Mencari lokasi…';
+    navigator.geolocation.getCurrentPosition(p=>{ps.city='Lokasi saya';ps.lat=+p.coords.latitude.toFixed(4);ps.lon=+p.coords.longitude.toFixed(4);ps.tz=LOCAL;ps.gps=1;savePs();prayView()},()=>{m.textContent='Lokasi ditolak atau tidak tersedia. Pilih kota dari daftar.'},{timeout:10000,maximumAge:6e5})};
+  R.querySelectorAll('[data-az]').forEach(c=>c.onchange=()=>{ps.az[c.dataset.az]=c.checked;savePs();if(c.checked)unlock()});
+  $('#ptest').onclick=()=>{unlock();alarm('Tes azan','Suara dan pengingat berfungsi')};
+  $('#pnot').onclick=()=>{const m=$('#pnot');if(!('Notification' in window)){m.textContent='Notifikasi tidak didukung';return}Notification.requestPermission().then(r=>{m.textContent=r=='granted'?'✅ Notifikasi aktif':'Notifikasi ditolak'})};
+  tickPray()}
+/* tab */
+let tab=jg('evoJamTab','world');if(tab!='world'&&tab!='pray')tab='world';
+const TABS=[['world','🕐','Jam Dunia'],['pray','🕌','Waktu Sholat']];
+const go=t=>{tab=t;js('evoJamTab',t);TB.innerHTML=TABS.map(x=>`<button type="button" data-j="${x[0]}" class="${x[0]==t?'on':''}">${x[1]} ${x[2]}</button>`).join('');t=='world'?worldView():prayView()};
+TB.onclick=e=>{const b=e.target.closest('button[data-j]');if(b)go(b.dataset.j)};
+setInterval(()=>{if(R.classList.contains('on'))tab=='world'?tickWorld():tickPray();chkAzan()},1000);
+go(tab);
+})();
 /* ---------- CPNS & PPPK ---------- */
 (function(){
 const R=$('#cpns'),B=R.querySelector('#cpbody'),TB=R.querySelector('#cptabs');
@@ -2088,17 +2229,45 @@ function papan(){
   <div class="card cpme"><small class="mut">nama samaranmu</small><br><b>${esc(myName)}</b> <button type="button" class="lk" id="cprnd2">🎲 acak</button></div>
   ${Object.keys(g).length?Object.entries(g).map(([t,l])=>`<div class="card"><h4>${esc(t)}</h4><p class="mut">${l.length} percobaan · maks ${l[0].max}</p><table class="cpt"><tr><th>#</th><th>nama</th><th>skor</th></tr>${l.sort((a,b)=>b.score-a.score).slice(0,10).map((x,i)=>`<tr><td>${['🥇','🥈','🥉'][i]||i+1}</td><td>${esc(x.name||myName)}</td><td>${x.score}/${x.max}</td></tr>`).join('')}</table></div>`).join(''):'<p class="mut">Belum ada skor. Kerjakan tryout lalu masukkan hasilnya.</p>'}`;
   $('#cprnd2').onclick=()=>{myName=rname();ls.set('evoCpName',myName);papan()}}
+/* ---------- materi kisi-kisi SKD 2026 (sumber: rekrutmencpns.id/materi) ---------- */
+const MAT_URL='https://rekrutmencpns.id/materi';
+const MAT26={
+ TWK:{i:'30 soal · ambang 65 dari 150',l:[
+  ['Nasionalisme','Memahami dan menerapkan nilai nasionalisme: cinta tanah air, kesadaran berbangsa dan bernegara, penghargaan pada keberagaman, serta menjaga persatuan dan identitas nasional.'],
+  ['Integritas','Keselarasan pikiran, ucapan, sikap, dan tindakan yang berlandaskan kejujuran, tanggung jawab, konsistensi, dan keteguhan moral demi kepentingan bangsa dan negara.'],
+  ['Bela Negara','Mengamalkan nilai dasar bela negara: cinta tanah air, setia pada Pancasila, rela berkorban, dan memiliki kemampuan awal bela negara sesuai peran serta peraturan, demi menjaga kedaulatan dan keutuhan wilayah.'],
+  ['Empat Konsensus Kebangsaan','Memahami, menganalisis, dan menerapkan Pancasila (dasar dan ideologi negara), UUD 1945 (hukum dasar tertulis), NKRI (bentuk negara), dan Bhinneka Tunggal Ika (semboyan persatuan dalam keberagaman).'],
+  ['Bahasa Indonesia','Pengetahuan kebahasaan dan kemampuan memakai bahasa Indonesia yang baik dan benar untuk memahami, menggunakan, mengevaluasi, dan merefleksikan informasi di berbagai bidang.']]},
+ TIU:{i:'35 soal · ambang 80 dari 175',l:[
+  ['Kemampuan Verbal','',[['Silogisme','menarik kesimpulan yang pasti benar dari premis-premis tanpa asumsi tambahan'],['Penalaran induktif','menemukan pola atau prinsip umum dari informasi yang terpisah untuk membuat generalisasi yang paling mungkin benar'],['Analitis','mengurai informasi kompleks, memetakan hubungan antarvariabel, dan menilai kombinasi keputusan yang valid berdasarkan syarat dan batasan']]],
+  ['Kemampuan Numerik','',[['Berhitung','hitung sederhana'],['Deret angka','melihat pola hubungan antarangka'],['Perbandingan kuantitatif','menarik kesimpulan dari dua atau tiga data kuantitatif'],['Soal cerita','analisis kuantitatif dari informasi yang diberikan']]],
+  ['Kemampuan Figural','',[['Serial','melihat pola hubungan dalam bentuk gambar'],['Analogi','bernalar lewat hubungan dua gambar, lalu menerapkannya pada situasi lain'],['Penalaran matriks','memahami pola dari berbagai perspektif dan memilih yang menyelesaikan masalah']]]]},
+ TKP:{i:'45 soal · ambang 166 dari 225',l:[
+  ['Pelayanan Publik','Memberi pelayanan terbaik sesuai tugas: ramah, cekatan, tanpa pamrih, dan terus memperbaiki kualitas pelayanan.'],
+  ['Jejaring Kerja','Membangun dan memelihara kolaborasi internal maupun eksternal agar berbagai pihak ikut berperan mencapai tujuan organisasi.'],
+  ['Sosial Budaya','Membangun hubungan sosial yang positif dengan menghargai keragaman latar belakang sosial budaya demi komunitas yang harmonis.'],
+  ['Adaptasi terhadap Perkembangan TIK','Menyesuaikan diri dengan perubahan teknologi informasi dan komunikasi, memanfaatkannya secara bijak dan etis untuk mempermudah tugas.'],
+  ['Profesionalisme','Menunjukkan keahlian, akuntabilitas, integritas, serta komitmen bekerja dan berkontribusi bagi organisasi.'],
+  ['Anti Radikalisme','Berpikir dan bertindak bijak, menolak kekerasan dan pemaksaan kehendak atas keyakinan pribadi, serta menerima perbedaan ideologi yang tidak bertentangan dengan ideologi bangsa.']]}
+};
+const matHTML=(s,q)=>{q=String(q||'').toLowerCase().trim();const m=MAT26[s],l=m.l.filter(x=>!q||(x[0]+' '+x[1]+' '+(x[2]||[]).map(y=>y.join(' ')).join(' ')).toLowerCase().includes(q));if(!l.length)return'';
+  return`<h4 class="cplab2">materi ${s} · ${esc(SUB[s][1])} <small class="mut">${l.length} bahasan · ${esc(m.i)}</small></h4><div class="card cpmt">${l.map((x,i)=>`<div class="cpq"><b>${i+1}. ${esc(x[0])}</b><div>${x[1]?'<p>'+esc(x[1])+'</p>':''}${x[2]?'<ul>'+x[2].map(y=>'<li><b>'+esc(y[0])+':</b> '+esc(y[1])+'</li>').join('')+'</ul>':''}</div></div>`).join('')}</div>`};
+const matExtra=()=>`<h4 class="cplab2">yang berubah di kisi-kisi 2026</h4><div class="card cpmt"><ul><li><b>TWK:</b> Pilar Negara menjadi Empat Konsensus Kebangsaan, dan Bahasa Negara menjadi Bahasa Indonesia.</li><li><b>TIU verbal:</b> Analogi diganti Penalaran induktif, bersama Silogisme dan Analitis.</li><li><b>TIU figural:</b> Ketidaksamaan diganti Penalaran matriks, bersama Serial dan Analogi.</li><li><b>TKP:</b> Teknologi Informasi menjadi Adaptasi terhadap Perkembangan TIK.</li></ul></div>
+  <h4 class="cplab2">pelaksanaan &amp; penilaian</h4><div class="card cpmt"><ul><li>Sistem CAT BKN, 110 soal (TWK 30, TIU 35, TKP 45) dalam 100 menit. Pelamar penyandang disabilitas sensorik netra pada kebutuhan khusus disabilitas mendapat 130 menit.</li><li>TWK dan TIU: benar bernilai 5, salah atau kosong 0. TKP: jawaban bernilai 1 sampai 5, kosong 0.</li><li>Nilai maksimal 550 (TWK 150, TIU 175, TKP 225).</li></ul>${pgTable(PGV())}<p class="mut">Nilai ambang untuk kebutuhan umum. Kebutuhan khusus memakai ambang sesuai jenis kebutuhannya.</p></div>
+  <h4 class="cplab2">memakai nilai skd 2024</h4><div class="card cpmt"><p>Pelamar tahun anggaran 2026 boleh memakai nilai SKD 2024 bila:</p><ul><li>melamar di SSCASN dengan NIK dan jenjang pendidikan yang sama seperti 2024,</li><li>nilainya memenuhi ambang batas SKD 2026 untuk jenis kebutuhan yang dilamar,</li><li>lulus seleksi administrasi 2026.</li></ul><p>Yang memilih nilai 2024 tidak mengikuti SKD 2026. Bila memilih SKD 2026, nilai yang dipakai adalah hasil SKD 2026.</p></div>`;
+const matSrc=()=>`<p class="mut">Sumber materi: <a href="${MAT_URL}" target="_blank" rel="noopener">rekrutmencpns.id/materi</a> (Kepmen PANRB 674/2026), diringkas dengan kata-kata sendiri. Situs itu platform belajar independen, bukan situs resmi pemerintah; pendaftaran dan pengumuman resmi ada di sscasn.bkn.go.id.</p>`;
+const kisiHTML=(f,q)=>{const ss=f=='Semua'?Object.keys(MAT26):MAT26[f]?[f]:[];if(!ss.length)return'';const h=ss.map(s=>matHTML(s,q)).join('');if(!h)return'';return h+(f=='Semua'&&!String(q||'').trim()?matExtra():'')+matSrc()};
 /* ---------- belajar ---------- */
-const CHIPS=['TWK','SKD Lengkap','E-Book CPNS','Info CPNS 2026','Contoh Surat'];
+const CHIPS=['TWK','TIU','TKP','SKD Lengkap','E-Book CPNS','Info CPNS 2026','Contoh Surat'];
 function belajar(){
   const items=lines(CFG.cpMateri).map(l=>l.split('|').map(x=>x.trim())).filter(x=>x[1]).map(x=>({c:x[0]||'Lainnya',t:x[1],u:x[2]||'',z:x[3]||''}));
   items.push({c:'Contoh Surat',t:'Surat Lamaran CPNS',u:'#lamaran',z:'buat otomatis'},{c:'Contoh Surat',t:'Surat Pernyataan',u:'#pernyataan',z:'buat otomatis'});
   const cats=[...new Set(CHIPS.concat(items.map(x=>x.c)))];let f='Semua',q='';
-  const draw=()=>{const l=items.filter(x=>(f=='Semua'||x.c==f)&&x.t.toLowerCase().includes(q.toLowerCase()));const g={};l.forEach(x=>(g[x.c]=g[x.c]||[]).push(x));
-    $('#cpmat').innerHTML=Object.entries(g).map(([c,a])=>`<h4 class="cplab2">${esc(c)} <small class="mut">${a.length} materi</small></h4>${a.map(x=>`<a class="card cpm" href="${x.u.startsWith('#')?'#':esc(x.u||'#')}" ${x.u.startsWith('#')?`data-sr="${x.u.slice(1)}"`:'target="_blank" rel="noopener"'}>📄 <b>${esc(x.t)}</b> <span class="mut">${esc(x.z)}</span><span class="cpbaca">${x.u?(x.u.startsWith('#')?'Buat →':'Baca →'):'Belum ada tautan'}</span></a>`).join('')}`).join('')||'<p class="mut">Tidak ada materi yang cocok.</p>';
+  const draw=()=>{const kisi=kisiHTML(f,q);$('#cpkisi').innerHTML=kisi;const l=items.filter(x=>(f=='Semua'||x.c==f)&&x.t.toLowerCase().includes(q.toLowerCase()));const g={};l.forEach(x=>(g[x.c]=g[x.c]||[]).push(x));
+    $('#cpmat').innerHTML=Object.entries(g).map(([c,a])=>`<h4 class="cplab2">${esc(c)} <small class="mut">${a.length} materi</small></h4>${a.map(x=>`<a class="card cpm" href="${x.u.startsWith('#')?'#':esc(x.u||'#')}" ${x.u.startsWith('#')?`data-sr="${x.u.slice(1)}"`:'target="_blank" rel="noopener"'}>📄 <b>${esc(x.t)}</b> <span class="mut">${esc(x.z)}</span><span class="cpbaca">${x.u?(x.u.startsWith('#')?'Buat →':'Baca →'):'Belum ada tautan'}</span></a>`).join('')}`).join('')||(kisi?'':'<p class="mut">Tidak ada materi yang cocok.</p>');
     $('#cpchips').innerHTML=['Semua'].concat(cats).map(c=>`<button type="button" class="${c==f?'on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('')};
-  B.innerHTML=`<h3 class="cpc">pembelajaran</h3><p class="mut cpc">Materi PDF dibuka dari tautan yang Anda isi di Admin. Contoh surat bisa dibuat langsung dan diunduh. Selesai baca, lanjut latihan soal.</p><div class="cpc"><button type="button" class="cpb cpg" data-go="vid">▶ Video Pembelajaran</button></div>
-  <input id="cpsq" type="search" placeholder="Cari materi… (mis. pancasila, silogisme)"/><div class="cpchips" id="cpchips"></div><div id="cpmat"></div><div id="cpsurat"></div>`;
+  B.innerHTML=`<h3 class="cpc">pembelajaran</h3><p class="mut cpc">Materi kisi-kisi SKD 2026 (sumber rekrutmencpns.id) tampil langsung di sini. Materi PDF dibuka dari tautan yang Anda isi di Admin. Contoh surat bisa dibuat langsung dan diunduh. Selesai baca, lanjut latihan soal.</p><div class="cpc"><button type="button" class="cpb cpg" data-go="vid">▶ Video Pembelajaran</button></div>
+  <input id="cpsq" type="search" placeholder="Cari materi… (mis. pancasila, silogisme)"/><div class="cpchips" id="cpchips"></div><div id="cpkisi"></div><div id="cpmat"></div><div id="cpsurat"></div>`;
   $('#cpsq').oninput=e=>{q=e.target.value;draw()};
   $('#cpchips').onclick=e=>{const b=e.target.closest('button');if(b){f=b.dataset.c;draw()}};
   $('#cpmat').onclick=e=>{const a=e.target.closest('[data-sr]');if(a){e.preventDefault();surat(a.dataset.sr)}};draw()}
@@ -2118,13 +2287,15 @@ const V0='TIU|Deret Angka|Pola Selisih ×2|27;TIU|Persen|Pecah 10% + 5%|22;TIU|S
 function video(){
   const base=V0.split(';').map(x=>{const a=x.split('|');return{s:a[0],t:a[1],d:a[2],z:a[3],u:''}});
   lines(CFG.cpVideo).forEach(l=>{const a=l.split('|').map(x=>x.trim());if(a.length<4)return;const m=base.find(x=>x.s==a[0]&&x.t==a[1]&&x.d==a[2]);if(m)m.u=a[3];else base.push({s:a[0],t:a[1],d:a[2]||'',z:'',u:a[3]})});
-  const dn=jp('evoCpV',[]);let f='Semua';
+  const dn=jp('evoCpV',[]);let f='Semua',md='all';
   const key=x=>x.s+'|'+x.t+'|'+x.d;
   const draw=()=>{$('#cpvc').textContent=base.length+' video · '+base.filter(x=>dn.includes(key(x))).length+' sudah kamu pahami';
-    $('#cpvl').innerHTML=Object.keys(SUB).filter(s=>f=='Semua'||f==s).map(s=>{const l=base.filter(x=>x.s==s);return`<h4 class="cplab2">${s} <small class="mut">${l.length} video</small></h4><div class="cpvg">${l.map(x=>`<button type="button" class="cpvd ${dn.includes(key(x))?'ok':''}" data-k="${esc(key(x))}"><span class="cpplay">▶</span><span><b>${esc(x.t)}</b><br><small class="mut">${esc(x.d)}${x.z?' · '+x.z+' detik':''}</small></span>${dn.includes(key(x))?'<i>✓ paham</i>':''}</button>`).join('')}</div>`}).join('');
+    $('#cpvl').innerHTML=Object.keys(SUB).filter(s=>f=='Semua'||f==s).map(s=>{const l=base.filter(x=>x.s==s);return(md=='mat'?'':`<h4 class="cplab2">${s} <small class="mut">${l.length} video</small></h4><div class="cpvg">${l.map(x=>`<button type="button" class="cpvd ${dn.includes(key(x))?'ok':''}" data-k="${esc(key(x))}"><span class="cpplay">▶</span><span><b>${esc(x.t)}</b><br><small class="mut">${esc(x.d)}${x.z?' · '+x.z+' detik':''}</small></span>${dn.includes(key(x))?'<i>✓ paham</i>':''}</button>`).join('')}</div>`)+(md=='vid'?'':matHTML(s,''))}).join('')+(md!='vid'&&f=='Semua'?matExtra()+matSrc():'');
+    $('#cpvm').innerHTML=[['all','Semua'],['vid','🎬 Video'],['mat','📚 Materi']].map(c=>`<button type="button" class="${c[0]==md?'on':''}" data-m="${c[0]}">${c[1]}</button>`).join('');
     $('#cpvch').innerHTML=['Semua','TIU','TWK','TKP'].map(c=>`<button type="button" class="${c==f?'on':''}" data-c="${c}">${c}</button>`).join('')};
-  B.innerHTML=`<h3 class="cpc">video pembelajaran</h3><p class="mut cpc">Trik cepat jawab soal SKD. Tonton videonya, lalu kerjakan soal latihan yang mirip. Tautan video diisi lewat Admin → CPNS & PPPK.</p><p class="cpc" id="cpvc"></p><div class="cpchips" id="cpvch"></div><div id="cpvp"></div><div id="cpvl"></div>`;
+  B.innerHTML=`<h3 class="cpc">video pembelajaran</h3><p class="mut cpc">Trik cepat jawab soal SKD plus materi kisi-kisi 2026. Tonton videonya, baca materinya, lalu kerjakan soal latihan yang mirip. Tautan video diisi lewat Admin → CPNS & PPPK.</p><p class="cpc" id="cpvc"></p><div class="cpchips" id="cpvm"></div><div class="cpchips" id="cpvch"></div><div id="cpvp"></div><div id="cpvl"></div>`;
   $('#cpvch').onclick=e=>{const b=e.target.closest('button');if(b){f=b.dataset.c;draw()}};
+  $('#cpvm').onclick=e=>{const b=e.target.closest('button');if(b){md=b.dataset.m;draw()}};
   $('#cpvl').onclick=e=>{const b=e.target.closest('.cpvd');if(!b)return;const x=base.find(y=>key(y)==b.dataset.k),u=x.u;
     const yt=u.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
     $('#cpvp').innerHTML=`<div class="card"><b>${esc(x.t)}</b> <span class="mut">${esc(x.d)}</span>${!u?'<p class="mut">Video ini belum ditautkan. Admin dapat menambahkan tautannya.</p>':yt?`<div class="cpfr"><iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}" allowfullscreen loading="lazy" title="${esc(x.t)}"></iframe></div>`:/^https?:\/\//i.test(u)?`<video controls playsinline src="${esc(u)}" style="width:100%;max-height:60vh"></video>`:'<p class="mut">Tautan tidak valid.</p>'}<div class="pout"><button type="button" class="btn" id="cpdn">${dn.includes(key(x))?'↩️ Batal tandai':'✅ Sudah paham'}</button><button type="button" class="lk" data-go="try">📝 Latihan soal</button></div></div>`;
