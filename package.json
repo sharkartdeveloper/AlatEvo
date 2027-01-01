@@ -1,0 +1,22 @@
+{
+  "name": "alatevo",
+  "productName": "AlatEvo",
+  "version": "1.0.1",
+  "description": "AlatEvo oleh SharkArt.evo",
+  "author": "SharkArt.evo <sharkartdeveloper@users.noreply.github.com>",
+  "homepage": "https://github.com/sharkartdeveloper/AlatEvo",
+  "main": "electron/main.js",
+  "devDependencies": {
+    "@capacitor/core": "^7", "@capacitor/cli": "^7", "@capacitor/android": "^7",
+    "@capacitor/ios": "^7", "@capacitor/app": "^7", "@capacitor/assets": "^3",
+    "electron": "^37", "electron-builder": "^26"
+  },
+  "build": {
+    "appId": "alatevo.sharkart",
+    "files": ["electron/**", "www/**", "package.json"],
+    "directories": { "output": "dist" },
+    "win": { "target": "nsis", "icon": "assets/icon-only.png", "artifactName": "AlatEvo-${version}-windows.${ext}" },
+    "mac": { "target": "dmg", "icon": "assets/icon-only.png", "identity": null, "artifactName": "AlatEvo-${version}-macos.${ext}" },
+    "linux": { "target": ["AppImage", "deb", "rpm"], "icon": "assets/icon-only.png", "category": "Utility", "artifactName": "AlatEvo-${version}-linux.${ext}" }
+  }
+}
