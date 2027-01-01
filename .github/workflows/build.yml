@@ -1,0 +1,114 @@
+name: Build AlatEvo (semua platform)
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  versi:
+    runs-on: ubuntu-latest
+    outputs:
+      v: ${{ steps.v.outputs.v }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export LAST=$(gh release view --json tagName -q .tagName 2>/dev/null || true)
+          echo "v=$(node -p "const l=process.env.LAST.replace('v','');if(l){const a=l.split('.').map(Number);a[2]++;a.join('.')}else require('./package.json').version")" >> $GITHUB_OUTPUT
+      - run: node scripts/siapkan.mjs
+      - uses: actions/upload-artifact@v4
+        with: { name: web, path: www }
+
+  android:
+    needs: versi
+    runs-on: ubuntu-latest
+    env:
+      V: ${{ needs.versi.outputs.v }}
+      KS: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: actions/download-artifact@v4
+        with: { name: web, path: www }
+      - run: |
+          test -n "$KS" || { echo "Isi secret ANDROID_KEYSTORE_BASE64 dulu"; exit 1; }
+          mkdir -p ~/.android && echo "$KS" | base64 -d > ~/.android/debug.keystore
+          npm install && npm version $V --no-git-tag-version --allow-same-version
+          sed -i "s/const VERSI = '[^']*'/const VERSI = '$V'/" www/shell.js
+          npx cap add android
+          npx capacitor-assets generate --android
+          IFS=. read a b c <<< "$V"
+          sed -i "s/versionCode 1$/versionCode $((a*1000000+b*1000+c))/; s/versionName \"1.0\"/versionName \"$V\"/" android/app/build.gradle
+          sed -i 's#</manifest>#<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/><uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/></manifest>#' android/app/src/main/AndroidManifest.xml
+          npx cap sync android
+          cd android && chmod +x gradlew && ./gradlew assembleDebug
+          cp app/build/outputs/apk/debug/app-debug.apk ../AlatEvo-$V-android.apk
+      - uses: actions/upload-artifact@v4
+        with: { name: android, path: "*.apk" }
+
+  ios:
+    needs: versi
+    runs-on: macos-latest
+    env:
+      V: ${{ needs.versi.outputs.v }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: web, path: www }
+      - run: |
+          npm install
+          sed -i '' "s/const VERSI = '[^']*'/const VERSI = '$V'/" www/shell.js
+          npx cap add ios
+          npx capacitor-assets generate --ios
+          /usr/libexec/PlistBuddy -c "Add :NSLocationWhenInUseUsageDescription string Untuk menampilkan cuaca di lokasi Anda" ios/App/App/Info.plist
+          npx cap sync ios
+          xcodebuild -workspace ios/App/App.xcworkspace -scheme App -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO PRODUCT_BUNDLE_IDENTIFIER=alatevo.sharkart MARKETING_VERSION=$V build
+          mkdir Payload && cp -R build/Build/Products/Release-iphoneos/App.app Payload/
+          zip -qr AlatEvo-$V-ios.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with: { name: ios, path: "*.ipa" }
+
+  desktop:
+    needs: versi
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/download-artifact@v4
+        with: { name: web, path: www }
+      - shell: bash
+        env:
+          V: ${{ needs.versi.outputs.v }}
+        run: |
+          npm install && npm version $V --no-git-tag-version --allow-same-version
+          node -e "const f=require('fs'),p='www/shell.js';f.writeFileSync(p,f.readFileSync(p,'utf8').replace(/const VERSI = '[^']*'/,'const VERSI = \''+process.env.V+'\''))"
+          npx electron-builder --publish never
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ matrix.os }}
+          path: |
+            dist/*.exe
+            dist/*.dmg
+            dist/*.AppImage
+            dist/*.deb
+            dist/*.rpm
+
+  rilis:
+    needs: [versi, android, ios, desktop]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: out, pattern: "{android,ios,desktop-*}", merge-multiple: true }
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "v${{ needs.versi.outputs.v }}" out/* --repo "$GITHUB_REPOSITORY" --title "AlatEvo ${{ needs.versi.outputs.v }}" --generate-notes
